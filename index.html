@@ -105,13 +105,18 @@
             explorations into easily read documents, that are printable, playable and shareable with ease.
           </p>
 
-          <figure class="gallery-figure">
-            <img
-              src="/images/headliner.png"
-              alt="Frettler macOS workspace showing interactive guitar fretboards, scales, modes and chord diagrams"
-              class="gallery-image"
-              loading="lazy"
-            />
+          <figure class="gallery-figure hero-video-figure">
+            <video
+              class="hero-video"
+              controls
+              playsinline
+              preload="metadata"
+              poster="/images/headliner.png"
+              aria-label="Quick introduction to Frettler: create fretboards and chord organisers, and hear chord playback"
+            >
+              <source src="/images/quick-intro.mp4" type="video/mp4" />
+              <a href="/images/quick-intro.mp4">Watch the quick introduction to Frettler.</a>
+            </video>
 
             <figcaption>
               Explore scales, modes and chords in a persistent, document-based
@@ -286,6 +291,12 @@
       <script>
         document.getElementById("year").textContent =
           new Date().getFullYear();
+
+        const introVideo = document.querySelector(".hero-video");
+        introVideo.addEventListener("ended", () => {
+          // Reload restores the poster, rather than leaving the final frame.
+          introVideo.load();
+        });
       </script>
     </main>
   </body>

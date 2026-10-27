@@ -638,3 +638,13 @@ ul:not(.list) li {
 .tutorial-link { margin-top: auto; padding-top: 0.75rem; }
 .tutorial-pending { color: #9ca3af; font-size: 0.9rem; }
 .tutorial-guide { font-size: 0.9rem; margin-bottom: 0; }
+
+/* The homepage video uses its own class so image lightbox handlers do not intercept playback. */
+.hero-video-figure {
+  display: block;
+}
+.hero-video {
+  display: block;
+  width: 100%;
+  height: auto;
+}
