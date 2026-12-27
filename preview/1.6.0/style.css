@@ -1,0 +1,669 @@
+:root {
+  color-scheme: dark;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "SF Pro Text",
+    "Segoe UI", sans-serif;
+  background: radial-gradient(circle at top, #1f2937 0, #020617 55%, #000 100%);
+  color: #e5e7eb;
+}
+
+main {
+  width: 100%;
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 2.5rem 1.5rem 3rem;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+}
+.intro {
+  margin: 0 0 1.25rem;
+  font-size: 1.15rem;
+  line-height: 1.6;
+  font-weight: 500;
+}
+.intro-emphasis {
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+.right-column {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  min-width: 0;
+}
+
+.app-store-card {
+  width: 100%;
+}
+
+.app-store-card .app-store-cta {
+  margin-bottom: 0;
+}
+.app-store-cta {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+
+.app-store-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.app-store-badge-link {
+  display: inline-block;
+  line-height: 0;
+}
+
+.app-store-badge {
+  width: 180px;
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.app-store-placeholder-note {
+  font-size: 0.9rem;
+  opacity: 0.75;
+  text-align: center;
+  margin: 0;
+}
+.logo {
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  font-size: 0.95rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.logo-mark {
+  width: 24px;
+  height: 24px;
+  border-radius: 999px;
+  border: 1px solid rgba(248, 250, 252, 0.5);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.7rem;
+}
+.pill {
+  border-radius: 999px;
+  padding: 0.25rem 0.75rem;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  border: 1px solid rgba(148, 163, 184, 0.5);
+  color: #9ca3af;
+}
+
+/* simple top nav for future pages */
+.nav {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+  margin-bottom: 1.5rem;
+  font-size: 0.8rem;
+  color: #9ca3af;
+}
+.nav a {
+  color: #9ca3af;
+  text-decoration: none;
+  padding: 0.2rem 0.5rem;
+  border-radius: 999px;
+}
+.nav a:hover {
+  background: rgba(148, 163, 184, 0.15);
+  color: #e5e7eb;
+}
+.nav a[aria-current="page"] {
+  background: rgba(148, 163, 184, 0.25);
+  color: #f9fafb;
+}
+
+/* Temporary notice shown while Frettly is rebranded as Frettler */
+.rebrand-notice {
+  position: relative;
+  overflow: hidden;
+  display: grid;
+  gap: 0.85rem;
+  margin: 0 0 2rem;
+  padding: 1.25rem 1.4rem 1.35rem;
+  border: 1px solid rgba(251, 191, 36, 0.7);
+  border-radius: 1.25rem;
+  background:
+    radial-gradient(
+      circle at 100% 0,
+      rgba(250, 204, 21, 0.18),
+      transparent 45%
+    ),
+    linear-gradient(135deg, rgba(120, 53, 15, 0.45), rgba(15, 23, 42, 0.96));
+  box-shadow:
+    0 20px 45px rgba(0, 0, 0, 0.4),
+    inset 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+
+.rebrand-notice::after {
+  content: "F → F";
+  position: absolute;
+  right: -0.2rem;
+  bottom: -1.2rem;
+  color: rgba(254, 243, 199, 0.07);
+  font-size: 5.5rem;
+  font-weight: 800;
+  letter-spacing: -0.08em;
+  line-height: 1;
+  pointer-events: none;
+}
+
+.rebrand-notice__badge {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-self: start;
+  gap: 0.45rem;
+  padding: 0.35rem 0.7rem;
+  border: 1px solid rgba(253, 230, 138, 0.55);
+  border-radius: 999px;
+  background: rgba(120, 53, 15, 0.45);
+  color: #fef3c7;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+}
+
+.rebrand-notice__spark {
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 50%;
+  background: #facc15;
+  box-shadow: 0 0 0 0.25rem rgba(250, 204, 21, 0.14);
+}
+
+.rebrand-notice__content {
+  position: relative;
+  z-index: 1;
+  max-width: 46rem;
+}
+
+.rebrand-notice h2 {
+  margin: 0 0 0.4rem;
+  color: #f9fafb;
+  font-size: clamp(1.25rem, 3vw, 1.6rem);
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.rebrand-notice h2 strong {
+  color: #fde68a;
+  font-weight: 750;
+}
+
+.rebrand-notice p {
+  max-width: 42rem;
+  margin: 0;
+  color: #d1d5db;
+  font-size: 0.98rem;
+  line-height: 1.6;
+}
+
+@media (min-width: 640px) {
+  .rebrand-notice {
+    grid-template-columns: auto 1fr;
+    align-items: start;
+    gap: 1.15rem;
+    padding: 1.4rem 1.6rem 1.5rem;
+  }
+
+  .rebrand-notice__badge {
+    margin-top: 0.15rem;
+  }
+}
+
+h1 {
+  margin: 0 0 0.5rem;
+  font-size: clamp(2.2rem, 5vw, 3rem);
+}
+h2 {
+  margin: 0 0 1.1rem;
+  font-weight: 400;
+  font-size: 1rem;
+  color: #9ca3af;
+}
+p {
+  margin: 0 0 1rem;
+  line-height: 1.7;
+}
+.grid {
+  display: grid;
+  gap: 1.5rem;
+}
+@media (min-width: 720px) {
+  .grid {
+    grid-template-columns: minmax(0, 2.2fr) minmax(0, 1.8fr);
+    align-items: start;
+    gap: 2.75rem;
+  }
+}
+.card {
+  border-radius: 1.25rem;
+  border: 1px solid rgba(148, 163, 184, 0.35);
+  background: linear-gradient(
+    135deg,
+    rgba(15, 23, 42, 0.9),
+    rgba(17, 24, 39, 0.6)
+  );
+  padding: 1.5rem 1.75rem;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.5);
+}
+.cta-row {
+  margin-top: 1.75rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: center;
+}
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  padding: 0.7rem 1.4rem;
+  border-radius: 999px;
+  border: 1px solid rgba(148, 163, 184, 0.4);
+  background: rgba(15, 23, 42, 0.9);
+  color: #e5e7eb;
+  font-size: 0.95rem;
+  text-decoration: none;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.btn-primary {
+  background: linear-gradient(135deg, #f97316, #facc15);
+  border-color: transparent;
+  color: #111827;
+  font-weight: 600;
+}
+.email {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
+    "Liberation Mono", "Courier New", monospace;
+  font-size: 0.9rem;
+  padding: 0.45rem 0.7rem;
+  border-radius: 0.5rem;
+  background: rgba(15, 23, 42, 0.9);
+  border: 1px solid rgba(55, 65, 81, 0.9);
+  display: inline-block;
+  margin-top: 0.35rem;
+}
+.meta {
+  margin-top: 1.5rem;
+  font-size: 0.8rem;
+  color: #6b7280;
+}
+.meta strong {
+  color: #e5e7eb;
+  font-weight: 500;
+}
+.list {
+  margin: 0.5rem 0 0;
+  padding-left: 1.1rem;
+  font-size: 0.9rem;
+  color: #9ca3af;
+}
+.list li {
+  margin-bottom: 0.35rem;
+}
+footer {
+  margin-top: 2rem;
+  font-size: 0.75rem;
+  color: #4b5563;
+  text-align: center;
+}
+a.inline {
+  color: #93c5fd;
+  text-decoration: none;
+}
+a.inline:hover {
+  text-decoration: underline;
+}
+.icon-wrapper {
+  text-align: center;
+  margin: 1.25rem 0 1.5rem;
+}
+.icon-wrapper img {
+  max-width: 40vw;
+  height: auto;
+  border-radius: 24px;
+}
+
+/* Breadcrumb navigation (backwards nav) */
+.breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem;
+  margin: 0 0 1.25rem;
+  font-size: 0.8rem;
+  color: #6b7280;
+}
+
+.breadcrumb a {
+  color: #9ca3af;
+  text-decoration: none;
+}
+
+.breadcrumb a:hover {
+  color: #e5e7eb;
+  text-decoration: underline;
+}
+
+.breadcrumb span[aria-hidden="true"] {
+  opacity: 0.5;
+  padding: 0 0.1rem;
+}
+
+/* Feature list: panel-style items, not clickable */
+ul.list {
+  list-style: none;          /* no bullets */
+  margin: 1.25rem 0 0;
+  padding: 0;
+  font-size: 0.9rem;
+  color: #e5e7eb;            /* a bit brighter than #9ca3af */
+}
+
+ul.list li {
+  border-radius: 0.75rem;
+  padding: 0.65rem 0.9rem;
+  margin-bottom: 0.45rem;
+
+  /* Slightly lighter than the card/page background */
+  background: rgba(31, 41, 55, 0.9);      /* around #1f2937 */
+
+  /* Brighter, more visible border */
+  border: 1px solid rgba(148, 163, 184, 0.75);  /* ~slate-300/400 */
+
+  /* No hover-state: non-interactive */
+}
+
+/* Default unordered lists (non-feature lists) */
+ul:not(.list) {
+  margin: 0 0 1.1rem 1.25rem;  /* keep a nice left indent + bottom gap */
+  padding-left: 0;             /* rely on margin for indent */
+}
+
+ul:not(.list) li {
+  margin-bottom: 0.2rem;       /* extra vertical spacing between items */
+  line-height: 1.4;            /* match paragraph line height so it feels consistent */
+}
+
+/* Gallery layout */
+.gallery h1 {
+  margin-top: 0;
+  margin-bottom: 0.75rem;
+}
+
+.gallery p {
+  margin-bottom: 1.5rem;
+}
+
+.gallery-item {
+  margin-bottom: 1.75rem;
+}
+
+/* Make the figure shrink-wrap its contents, then center it */
+.gallery-figure {
+  display: table;     /* shrink to content width */
+  margin: 0.9rem auto 0;
+}
+
+/* Your image is already display:block; keep it */
+.gallery-image {
+  display: block;
+  width: 100%;
+  margin: 0 auto;
+}
+
+/* Caption aligns with image width */
+.gallery-figure figcaption {
+  display: block;
+  margin-top: 0.5rem;
+  text-align: center;
+  max-width: 100%;    /* match the figure/image width */
+}
+
+/* Lightbox overlay for gallery image preview */
+.lightbox {
+  position: fixed;
+  inset: 0;
+  padding: 1.5rem;
+  background: rgba(0, 0, 0, 0.85);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 50;
+
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 150ms ease-out;
+}
+
+.lightbox.is-open {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.lightbox-inner {
+  max-width: 100%;
+  max-height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.75rem;
+}
+
+.lightbox img {
+  max-width: 100%;
+  max-height: calc(100vh - 5rem);
+  border-radius: 0.75rem;
+  box-shadow:
+    0 20px 60px rgba(0, 0, 0, 0.9),
+    0 0 0 1px rgba(148, 163, 184, 0.6);
+}
+
+.lightbox-caption {
+  align-self: stretch;
+  text-align: left;
+  font-size: 0.85rem;
+  color: #e5e7eb;
+  opacity: 0.85;
+}
+
+.lightbox-close {
+  border: none;
+  border-radius: 999px;
+  width: 32px;
+  height: 32px;
+  font-size: 1.4rem;
+  line-height: 1;
+  padding: 0;
+  cursor: pointer;
+  background: rgba(15, 23, 42, 0.95);
+  color: #e5e7eb;
+  box-shadow:
+    0 3px 8px rgba(0, 0, 0, 0.6),
+    0 0 0 1px rgba(148, 163, 184, 0.7);
+}
+
+.lightbox-close:hover {
+  background: rgba(31, 41, 55, 0.95);
+}
+/* Let long buttons wrap inside CTA rows so they don't overflow */
+.cta-row .btn {
+  white-space: normal;
+  text-align: center;
+  max-width: 100%;
+}
+/* Wider layout on desktop */
+@media (min-width: 900px) {
+  main {
+    max-width: 980px;   /* try 960–1100 to taste */
+  }
+}
+
+@media (min-width: 1200px) {
+  main {
+    max-width: 1100px;  /* keeps it comfy on big monitors */
+  }
+}
+.gallery-image { width: 100%; margin: 0 auto; display: block; }
+
+.gallery-image.size-vvs { max-width: 320px; }
+.gallery-image.size-vs { max-width: 420px; }
+.gallery-image.size-s { max-width: 520px; }
+.gallery-image.size-m { max-width: 720px; }
+.gallery-image.size-l { max-width: 920px; }
+/* Multi-column list (semantic UL, no table) */
+.multi-col-list {
+  list-style: none;
+  padding: 0;
+  margin: 0.75rem 0 0;
+
+  column-width: 14rem;   /* target column width; browser chooses column count */
+  column-gap: 1.25rem;
+
+  /* optional, helps readability in long lists */
+  font-size: 0.9rem;
+  color: #e5e7eb;
+}
+
+.multi-col-list li {
+  break-inside: avoid;   /* don't split an item across columns */
+  padding: 0.25rem 0;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.25); /* optional */
+}
+
+/* Responsive tweak: fewer columns on small screens */
+@media (max-width: 520px) {
+  .multi-col-list {
+    column-width: auto;
+    columns: 1;
+  }
+}
+
+
+/* Release notes and the latest-release summary */
+.nav { flex-wrap: wrap; }
+.release-summary h2 {
+  margin-bottom: 0.65rem;
+  color: #f9fafb;
+  font-size: 1.15rem;
+  font-weight: 600;
+}
+.release-summary p { font-size: 0.9rem; }
+.release-summary ul { font-size: 0.9rem; }
+.release-summary li { margin-bottom: 0.5rem; }
+.release-summary p:last-child { margin-bottom: 0; }
+.release-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+.release-heading h2 {
+  margin: 0;
+  color: #f9fafb;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+.release-heading time { color: #9ca3af; font-size: 0.9rem; }
+.release { margin-top: 1.5rem; scroll-margin-top: 1.5rem; }
+.release h3 { font-size: 1.05rem; margin: 1.5rem 0 0.65rem; }
+.release li { margin-bottom: 0.65rem; }
+.release-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+  gap: 1.5rem;
+  margin: 1.5rem 0;
+}
+.release-gallery figure { margin: 0; }
+/* Set --image-width on an individual img (e.g. 650px or 80%).
+   Images stay centred and never exceed their gallery column's width. */
+.release-gallery img {
+  display: block;
+  width: min(100%, var(--image-width, 300px));
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;
+  border-radius: 0.75rem;
+}
+.release-gallery figcaption {
+  margin-top: 0.75rem;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: #9ca3af;
+  text-align: center;
+}
+
+/* Tutorial catalogue: linked videos can be added without embeds or tracking. */
+.tutorial-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+  gap: 1.5rem;
+  margin: 2rem 0;
+}
+.tutorial { display: flex; flex-direction: column; min-width: 0; }
+.tutorial-image {
+  width: 100%;
+  height: 200px;
+  object-fit: contain;
+  background: #111827;
+  border-radius: 0.65rem;
+}
+.tutorial-number { color: #9ca3af; font-size: 0.8rem; margin: 1.25rem 0 0.5rem; }
+.tutorial h2 { color: #f9fafb; font-size: 1.35rem; margin: 0 0 0.75rem; }
+.tutorial-link { margin-top: auto; padding-top: 0.75rem; }
+.tutorial-pending { color: #9ca3af; font-size: 0.9rem; }
+.tutorial-guide { font-size: 0.9rem; margin-bottom: 0; }
+
+/* The homepage video uses its own class so image lightbox handlers do not intercept playback. */
+.hero-video-figure {
+  display: block;
+}
+.hero-video {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* User guide pages with linked sections */
+.guide-article { line-height: 1.6; }
+.guide-article kbd { font: inherit; font-weight: 600; }
+.guide-article h1 { line-height: 1.15; }
+.guide-article h2 { margin: 0 0 .75rem; font-size: 1.45rem; font-weight: 600; color: inherit; }
+.guide-article h3, .guide-article caption { font-size: 1.08rem; font-weight: 600; margin: 1.25rem 0 .5rem; }
+.guide-article section { margin-top: 1.75rem; padding-top: 1.25rem; border-top: 1px solid #475569; }
+.guide-article nav { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: .4rem 1rem; margin-top: 1.25rem; }
+.guide-article a { color: #93c5fd; text-underline-offset: .18em; }
+.guide-article a:hover { color: white; }
+.guide-article ul, .guide-article ol { padding-left: 1.4rem; }
+.guide-article li { margin-bottom: .65rem; }
+.guide-article figure + p { margin-top: 1rem; }
+@media (max-width: 540px) {
+  .guide-article { padding: 1rem; }
+}

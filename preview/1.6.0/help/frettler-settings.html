@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="robots" content="noindex" />
+  <title>Frettler Settings and Preferences</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description"
+    content="Configure Frettler to match the way you play. Set instrument defaults, handedness, fretboard themes, chord voicing options and playback preferences." />
+  <link rel="stylesheet" href="../style.css" />
+    <link rel="canonical" href="https://frettler.app/help/frettler-settings.html" />
+</head>
+
+<body>
+  <main>
+    <header>
+      <div class="logo">
+        <span class="logo-mark">F</span>
+        Frettler
+      </div>
+      <div class="pill">macOS · 14.0.0+</div>
+    </header>
+
+    <nav class="nav">
+      <a href="/">Home</a>
+      <a href="/purchase-frettler.html">Purchase</a>
+        <a href="/changelog.html">Changelog</a>
+      <a href="/privacy.html">Privacy</a>
+      <a href="/help/index.html" aria-current="page">User Guide</a>
+        <a href="/tutorials.html">Tutorials</a>
+    </nav>
+
+    <article class="card guide-article">
+      <h1>Frettler Settings</h1>
+      <nav aria-label="On this page">
+        <a href="#introduction">Introduction</a>
+        <a href="#general">General</a>
+        <a href="#documents">Documents</a>
+        <a href="#instruments">Instruments</a>
+        <a href="#fretboards">Fretboards</a>
+        <a href="#chords">Chords</a>
+        <a href="#keyboard">Keyboard</a>
+        <a href="#support">Support</a>
+      </nav>
+
+      <section id="introduction">
+        <h2>Introduction</h2>
+        <p>While each fretboard has controls within it which determine the characteristics of just that
+          fretboard, and each document has document wide configuration (instrument, tuning and handedness)
+          which apply to all of the fretboards within it, Frettler has application wide settings, found in
+          menubar item “Frettler” -> “Settings”.</p>
+        <p>Settings are divided into tabs:</p>
+        <ul>
+          <li>General - Miscellaneous settings</li>
+          <li>Documents - Settings which affect document level functionality</li>
+          <li>Instruments - Settings for Frettlers supported instruments</li>
+          <li>Fretboards - Settings which affect fretboard level functionality</li>
+          <li>Chords - Chord diagrams, voicings and strumming</li>
+          <li>Keyboard - Keyboard shortcuts and bindings</li>
+          <li>Support - Help related</li>
+        </ul>
+      </section>
+
+      <section id="general">
+        <h2>General</h2>
+        <p>On first installation, Frettler presents an introductory welcome page, offering to create a new
+          document, open an existing one, or open the inbuilt example document. That welcome page can be
+          set to not re-appear on future application launch, but should you wish to have it re-appear, the
+          option is here.</p>
+        <p>Frettler uses graphics and audio resources from third parties, all of which are freely
+          available with permissive licenses. Full attribution, links to the sources and their licenses
+          can be found in the 'Credits'.</p>
+        <p>The change log detailing Frettler enhancements and improvements, release by release, can be
+          found under 'Changes'.</p>
+        <figure class="gallery-figure">
+          <img src="/images/help-settings-general.png"
+            alt="Frettler General settings showing the option to display the welcome page at launch"
+            class="gallery-image size-vs" loading="lazy" />
+          <figcaption class="meta">
+            Frettler Settings - General
+          </figcaption>
+        </figure>
+      </section>
+
+      <section id="documents">
+        <h2>Documents</h2>
+        <p>When creating a new document, you are prompted for instrument, tuning and handedness , with the
+          latter defaulting to right-handed, favouring the majority of players. If you are in the
+          minority, set the default to be left-handed here.</p>
+        <p>The play mode when clicking fretboard notes has three settings, sustained, single or pattern
+          run. The default mode for new documents can be set in this tab. The play mode can be changed
+          within the document at any time once it has at least one fretboard.</p>
+        <figure class="gallery-figure">
+          <img src="/images/help-settings-documents.png"
+            alt="Frettler Document settings for default handedness and fretboard play mode"
+            class="gallery-image size-vs" loading="lazy" />
+          <figcaption class="meta">
+            Frettler Settings - Documents
+          </figcaption>
+        </figure>
+      </section>
+
+      <section id="instruments">
+        <h2>Instruments</h2>
+        <p>The characteristics of the various Frettler instrument types can be customised in this
+          section.</p>
+        <p>When a note is played in a fretboard panel or a chord diagram is strummed in a chord organiser,
+          Frettler will use a sampled instrument, chosen in this settings page, for the document's
+          instrument. You can choose from 'Basic' samples which are macOS provided MIDI samples, or one of
+          the alternative real instrument samples built in to Frettler. The Basic samples will have a more
+          consistent and uniform sound, and the real samples, while sounding more authentic, may have
+          subtle variations in attack, sustain and decay between notes.</p>
+        <p>When selecting a sample for an instrument, the samples best suited to the instrument family are
+          highlighted with an asterix. You have the freedom to choose a non highlighted sample if you
+          wish, but samples from a different instrument family may not sound ideal due to the pitch range
+          of the sample and the tuning characteristics of the document's instrument.</p>
+        <h3>Guitar</h3>
+        <ul class="multi-col-list">
+          <li>Basic Guitar</li>
+          <li>Electric Guitar - Clean</li>
+          <li>Electric Guitar - Clean</li>
+          <li>Electric Guitar - Jazz</li>
+          <li>Electric Guitar - Hollowbody</li>
+          <li>Spanish Classical Guitar</li>
+          <li>Steel String Acoustic Guitar</li>
+        </ul>
+        <h3>Bass Guitar</h3>
+        <ul class="multi-col-list">
+          <li>Basic Bass Guitar</li>
+          <li>Electric Bass</li>
+        </ul>
+        <h3>Banjo</h3>
+        <ul class="multi-col-list">
+          <li>Basic Banjo</li>
+          <li>Banjo</li>
+        </ul>
+        <h3>Mandolin</h3>
+        <ul class="multi-col-list">
+          <li>Basic Mandolin</li>
+          <li>Mandolin</li>
+        </ul>
+        <h3>Ukulele</h3>
+        <ul class="multi-col-list">
+          <li>Basic Ukulele</li>
+          <li>Ukulele</li>
+        </ul>
+        <p>This section also gives you control over the default maximum number of frets Frettler uses for
+          each instrument type. That means fretboards can better reflect the instruments you actually
+          play, whether your guitar stops at 22 frets, your mandolin has a shorter fingerboard, or your
+          ukulele has a more compact range.</p>
+        <p>Use the sliders to choose the fret limit that best matches each of your own instruments.
+          Frettler will then use those values whenever it display a fretboard in a document of that
+          instrument type. Sliders shown in grey indicate instruments using Frettler’s built-in defaults,
+          while blue sliders indicate an instrument is using a default override.</p>
+        <figure class="gallery-figure">
+          <img src="/images/help-settings-instruments.png"
+            alt="Frettler Instrument settings with fret limit sliders for each supported instrument"
+            class="gallery-image size-vs" loading="lazy" />
+          <figcaption class="meta">
+            Frettler Settings - Instruments
+          </figcaption>
+        </figure>
+      </section>
+
+      <section id="fretboards">
+        <h2>Fretboards</h2>
+        <p>Highlight notes on hover - in fretboard panels, the default behaviour is to highlight the notes
+          on the fretboard with a transient blue halo, when you hover over that note's chip in the
+          fretboard header bar, or hover over a string control on the left of the fretboard (in which case
+          all notes on that string are haloed). This feature is to help you focus on notes or strings,
+          allowing you to see the wood for the trees, but if you instead find it distracting, you can
+          switch it off here.</p>
+        <p>Background - choose here which wood graphic you would like for all fretboards in all documents.
+          The choice you make is seen immediately in any open documents, so you can see the effect
+          straight away if you have open documents, but a preview is also shown in the dialog.</p>
+        <p>Note colours - depending on the background you choose, you may like to choose darker/lighter or
+          subdued/vibrant colours for the notes and intervals shown in fretboards. Again, your selection
+          is instantly applied to open documents and a preview is provided in the settings dialog.</p>
+        <p>The two Mono themes provide monochrome colouring for those who prefer uniform note
+          colouring.</p>
+        <figure class="gallery-figure">
+          <img src="/images/help-settings-fretboards.png"
+            alt="Frettler Fretboard settings for choosing fretboard backgrounds and note colour themes"
+            class="gallery-image size-vs" loading="lazy" />
+          <figcaption class="meta">
+            Frettler Settings - Fretboards
+          </figcaption>
+        </figure>
+      </section>
+
+      <section id="chords">
+        <h2>Chords</h2>
+        <p>Diagram appearance - by default in dark mode, the background is dark, in light mode it is
+          light. Here you have the choice of that system default, or you can choose light or dark
+          regardless of system light/dark mode.</p>
+        <p>Strum speed - when you press the <kbd>Space bar</kbd> with a chord voicing diagram selected, or if you
+          click it, Frettler will play that voicing, string by string as a strum. The speed of that strum
+          is set here.</p>
+        <p>Stereo strums - when chord diagrams in a chord organiser are strummed, the audio can if you
+          prefer, sweep from left to right channels, bass strings on the left across to treble strings on
+          the right.</p>
+        <p>Always right handed - the chord voicing diagrams will by default display their strings using
+          the orientation of the document instruments handedness. So if the instrument is right handed,
+          string six will be on the far left, but if left handed, it will be on the right. If as a left
+          handed player you prefer to see these chord diagrams in a right handed orientation, set the
+          option here.</p>
+        <p>Include muted interior strings - Frettler will filter out chord voicings having interior muted
+          strings, regarding them as not ideal. Allowing them with this setting will include them in the
+          list of candidate voicings, but they will always be ranked last and may still not make the
+          cut.</p>
+        <p>Include inversions - chord voicings that do not lead from the bass with the root note (aka
+          inversions) are shown by default, but if you wish to only see voicings leading with the root in
+          the bass, switch off inversions here.</p>
+        <p>Include voicings with omitted notes - by default, when Frettler calculates and shows voicings
+          for a chord, depending on the chord type, it will allow certain intervals to be omitted from
+          voicings. Which intervals can be omitted vary, because certain chords can still be 'carried'
+          without those intervals, makes the fingering playable, and omitting them allows for more voicing
+          permutations to be shown. Switch off this feature if you only want to see voicings which include
+          all of a chords intervals, but be warned, there are some chord types which when fully realised,
+          are unplayable due to the number of frettings required, and Frettler may not be able to show any
+          voicings for at all.</p>
+        <figure class="gallery-figure">
+          <img src="/images/help-settings-chords.png"
+            alt="Frettler Chord settings for strum speed, handedness and inner muted strings, inversions and omitted notes"
+            class="gallery-image size-vs" loading="lazy" />
+          <figcaption class="meta">
+            Frettler Settings - Chords
+          </figcaption>
+        </figure>
+      </section>
+
+      <section id="keyboard">
+        <h2>Keyboard</h2>
+        <p>The <a href="keyboard-mappings.html">Keyboard mappings</a> guide marks the shortcuts
+          you can change as <strong>Customisable</strong>. See
+          <a href="keyboard-mappings.html#panels">Panels</a>,
+          <a href="keyboard-mappings.html#tab-jotter">Tab Jotter</a>,
+          <a href="keyboard-mappings.html#chord-organiser">Chord Organiser</a> and
+          <a href="keyboard-mappings.html#scale-harmony">Scale Harmony</a>.</p>
+        <p>Each row shows its current binding and its default. Click the current binding, then press the
+          key combination you want to use. Modifier keys such as <kbd>Option</kbd> or <kbd>Command</kbd> are recorded
+          together with the main key. Press <kbd>Esc</kbd>, or click 'Cancel', to abandon recording.</p>
+        <p>Click 'Default' to restore that action’s original binding. This button is unavailable when the
+          action already uses its default. If another action now occupies that binding, change the other
+          action first. Frettler reports conflicts without replacing either assignment.</p>
+        <p>Changes take effect across open documents and are saved on this Mac. Text editing and dialogs
+          retain their normal keyboard behaviour.</p>
+        <p>A system-wide shortcut claimed by macOS or another application may prevent Frettler receiving
+          your chosen keys. If a binding appears correct but does nothing, check for such a conflict or
+          record a different combination.</p>
+        <figure class="gallery-figure">
+          <img src="/images/help-settings-keyboard.png"
+            alt="Frettler keyboard settings enabling re-binding of keyboard navigation keys"
+            class="gallery-image size-vs" loading="lazy" />
+          <figcaption class="meta">
+            Frettler Settings - Keyboard
+          </figcaption>
+        </figure>
+      </section>
+
+      <section id="support">
+        <h2>Support</h2>
+        <p>A link to this website is provided within this tab.</p>
+        <figure class="gallery-figure">
+          <img src="/images/help-settings-support.png" alt="Frettler Support settings showing the link to online help"
+            class="gallery-image size-vs" loading="lazy" />
+          <figcaption class="meta">
+            Frettler Settings - Support
+          </figcaption>
+        </figure>
+      </section>
+    </article>
+
+    <!-- Shared lightbox overlay -->
+    <div id="lightbox" class="lightbox" aria-hidden="true">
+      <div class="lightbox-inner">
+        <button class="lightbox-close" aria-label="Close">&times;</button>
+        <img id="lightbox-img" alt="" />
+        <p id="lightbox-caption"></p>
+      </div>
+    </div>
+
+
+    <footer>
+      &copy; <span id="year"></span> Efford Studio Limited. Frettler app and site content. All rights reserved.<br>
+      Registered in England and Wales • Company number 17037547<br>
+      Registered office: 128 City Road, London, United Kingdom, EC1V 2NX
+    </footer>
+    <script src="/lightbox.js"></script>
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </main>
+    <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "fde07d0eebe74c319cf50cc97c6c3ba8"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+
+</html>
