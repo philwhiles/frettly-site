@@ -1,39 +1,30 @@
 # Frettler
 
-> Frettler is a document-based macOS application for exploring scales, modes, chords and fretboard theory across guitar, bass, ukulele, mandolin and banjo.
+> Frettler is a macOS workbook for writing and practising tablature, exploring scales and organising chords on guitar, bass, ukulele, mandolin and banjo.
 
-Frettler combines interactive fretboards, chord organisers and persistent document-based workspaces. It is designed for musicians, teachers and students who want to explore music theory, organise ideas and save reusable learning documents.
-
-## Current features
-
-- **Favourite chord voicings:** Save a preferred voicing for each chord, instrument and tuning. Available favourites become the initial voicing when a diagram is created, its chord is changed, or the document's instrument or tuning changes. Favourites are stored locally across documents.
-- **Customisable keyboard bindings:** The Keyboard tab in Settings records replacement shortcuts and restores individual defaults. Changes apply across open documents and are saved on the Mac; conflicting Frettler assignments are reported.
-- **Collapsible panels:** Collapse or expand fretboards and chord organisers using the title control, a title double-click or a keyboard shortcut. Collapsed states are saved with the document; header chips retain a summary of the contents.
-- **Panel navigation:** Focus and reveal panels with keyboard shortcuts, jump to the first or last panel, and move panels up or down. Expanded chord organisers also support chord focus and reordering shortcuts.
-- **Printing:** Print fretboards, marked groups, chord organisers and full panel notepad text using the macOS print dialogue, or save a PDF. Vector layouts support colour, portrait, landscape and scaling.
-- **Chord inversions:** Slash-chord titles identify the bass note of inversions, with an information popover explaining them. Chords settings control whether inversions and voicings with omitted notes are included.
-- **Marquee play and marking:** Drag over visible fretboard notes to strum them, or to mark/unmark them in marking mode. Drag direction controls playback order or marking versus unmarking. Replay remembers the last played selection, respects current note/string filters and supports reverse playback.
+Combine Tab Jotters, fretboards and chord organisers in a single document. Each panel has its own notepad for lyrics, chord names and practice notes. Save a workbook for a song or lesson, print it or share it as a PDF.
 
 ## Product
 
-- [Frettler Home](https://frettler.app/): Product overview, features and App Store download.
-- [Changelog](https://frettler.app/changelog.html): Release history, new features, improvements and fixes, with additional details and screenshots.
-- [Mac App Store](https://apps.apple.com/gb/app/id6757320106): Download Frettler for macOS.
+- [Frettler](https://frettler.app/) is a native Mac app from Efford Studio Limited, an independent UK software studio.
+- [Mac App Store](https://apps.apple.com/gb/app/id6757320106) — Download Frettler for macOS.
+- [Free trial and Frettler Pro](https://frettler.app/purchase-frettler.html) — The full trial runs for 14 consecutive days from confirmation of the free in-app purchase. There is no automatic charge. Afterwards, open and play documents in read-only mode or buy Pro once to continue editing.
+- [Changelog](https://frettler.app/changelog.html) — Release notes and screenshots, including [version 1.6.0](https://frettler.app/changelog.html#release-1-6-0).
+- [Privacy](https://frettler.app/privacy.html) — Frettler’s privacy policy.
 
 ## User Guide
 
-- [Tutorials](https://frettler.app/tutorials.html): Video tutorial catalogue, ordered with Introduction to Frettler first, followed by Chord organisers. YouTube video links will be added when configured.
-
-- [Frettler User Guide](https://frettler.app/help/index.html): Guide index covering documents, fretboards, chord organisers, instruments and settings.
-
-- [Getting Started](https://frettler.app/help/getting-started.html): Creating documents, choosing instruments and adding panels.
-- [Supported Instruments](https://frettler.app/help/instruments.html): Guitar, bass, ukulele, mandolin and banjo support.
-- [Document Window Overview](https://frettler.app/help/document-window-overview.html): Documents, collapsible panels, keyboard navigation, panel reordering, play modes and printing.
-- [Fretboard Panels](https://frettler.app/help/fretboard-panels-overview.html): Working with scales, modes, chords, marking groups, collapsible panels and fretboard controls.
-- [Marquee Selections](https://frettler.app/help/marquee-selections.html): Directional marquee play, filtered replay and reverse replay, plus marking and unmarking visible notes.
-- [Chord Organiser Panels](https://frettler.app/help/chord-organiser-overview.html): Building chord collections, favourite voicings, inversions, omitted-note warnings and chord navigation.
-- [Settings](https://frettler.app/help/frettler-settings.html): General, Documents, Instruments, Fretboards, Chords, Keyboard and Support tabs, including customisable shortcuts and voicing preferences.
-
-## Company
-
-- [Efford Studio Limited](https://frettler.app/): Independent UK software studio developing Frettler.
+- [User Guide index](https://frettler.app/help/index.html) — Browse all help topics. In Frettler, right-click a control or panel and choose Quick Help for guidance.
+- [Getting started](https://frettler.app/help/getting-started.html) — Create a document, choose an instrument and tuning, and add a fretboard.
+- [Tab Jotters](https://frettler.app/help/tab-jotter.html) — Enter frets directly or Command-click the linked fretboard. Add symbols, select columns, set the tempo and loop a passage. Each jotter keeps its original instrument and tuning. Explore capo positions and relative or concert pitch.
+- [Notepads](https://frettler.app/help/notepads.html) — Show, hide and resize any panel’s notepad. Place chord names above lyrics, hover for a voicing diagram or click to hear a strum. A matching organiser diagram takes precedence over a favourite voicing.
+- [Fretboard panels](https://frettler.app/help/fretboard-panels-overview.html) — Explore scales, modes and chords, use a capo, filter notes and mark patterns.
+- [Scale Harmony sheet](https://frettler.app/help/scale-harmony-sheet.html) — Explore triads and tetrads on the Circle of Fifths, preview progressions and create fretboards, chord organisers and marking groups.
+- [Marquee selections](https://frettler.app/help/marquee-selections.html) — Drag across notes to play a sequence, replay it in reverse or mark and unmark notes.
+- [Chord organisers](https://frettler.app/help/chord-organiser-overview.html) — Compare voicings and inversions, save favourites for each instrument and tuning, select multiple diagrams and play them in sequence.
+- [Document window](https://frettler.app/help/document-window-overview.html) — Configure a workbook, add panels, adjust zoom and choose a play mode.
+- [Editing essentials](https://frettler.app/help/editing-essentials.html) — Navigate, collapse and rearrange panels, copy content between documents, undo changes and print.
+- [Instruments and tunings](https://frettler.app/help/instruments.html) — Find supported instruments, string configurations and tunings.
+- [Keyboard mappings](https://frettler.app/help/keyboard-mappings.html) — Keyboard shortcuts by task, including the defaults you can change in Settings.
+- [Settings](https://frettler.app/help/frettler-settings.html) — Choose sounds and colours, adjust chord voicing preferences and customise keyboard shortcuts.
+- [Video tutorials](https://frettler.app/tutorials.html) — Watch the introduction, chord organiser demonstrations and lessons on filtering, marking and marquee selections.

@@ -33,11 +33,174 @@
 
       <!-- -------------------------------------------------- -->
 
+      <article class="card release" id="release-1-6-0" aria-labelledby="release-1-6-0-title">
+        <div class="release-heading">
+          <h2 id="release-1-6-0-title">Version 1.6.0</h2>
+          <time datetime="2026-12-20">20 December 2026</time>
+          <span class="pill">Latest release</span>
+        </div>
+        <p>
+          A major release with the addition of new Tab Jotter panels, chord annotations in all notepads and the introduction of a Circle of Fifths view in the Scale Harmony sheet.
+        </p>
+
+        <h3>Tab Jotter panels</h3>
+        <ul>
+
+          <li>
+            Frettler now has a third panel type, Tab Jotter, which displays an editable tablature pane which scrolls horizontally. In that tab pane you can place fret numbers on the strings, and then have Frettler play the tab for you, with a variable BPM slider to control the speed.
+  
+
+        <!-- Adjust each image's --image-width below: use pixels (650px) or a percentage (80%). -->
+        <div class="release-gallery">
+          <figure>
+              <img src="/images/change-jotter.png" style="--image-width: 800px;" width="1068" height="766"
+                alt="Tab Jotter panel"
+                loading="lazy" />
+            <figcaption>Tab Jotter panel</figcaption>
+          </figure>
+        </div>
+          </li>
+
+          <li>
+Capo placement is supported in Tab Jotter panels, with the capo position selectable at panel creation time, and changeable within the panel modification dialog. 
+          </li>
+
+          <li>
+Each Tab Jotter retains the instrument and tuning used by the document when it was created. Unlike Fretboards and Chord Organisers, it does not follow later changes to the document’s instrument or tuning, as these could change the meaning of its recorded string and fret positions.
+          </li>
+
+        <li>
+Below the Jotter's editable area, an empty fretboard is displayed, and as you scroll through the tab, the notes in the current column will be highlighted on the fretboard. An optional control is provided in the Jotter's header bar to show all of the notes in the tab at once, and a second control is provided to hide the fretboard altogether.
+          </li>
+  
+          <li>
+Click a fret on the fretboard panel beneath the tab editor to hear a preview of the note, and ⌘-click that fret to add it to the current column in the editor (unless it was already in the column, in which case it is removed).
+          </li>
+        </ul>
+
+        <h3>Circle of Fifths added to Scale Harmony page</h3>
+        <ul>
+
+          <li>
+ The Scale Harmony page, openable from a heptatonic scale or chord, now has a visualisation of the key and the calculated chords highlighted. Each chord in the circle can be clicked for audio strum preview.
+  
+        <div class="release-gallery">
+          <figure>
+              <img src="/images/change-circle.png" style="--image-width: 800px;" width="860" height="766"
+                alt="Scale harmony sheet showing circle of fifths view"
+                loading="lazy" />
+            <figcaption>Scale harmony sheet showing circle of fifths view</figcaption>
+          </figure>
+        </div>
+          </li>
+
+
+          <li>
+ The Circle has two orientations, toggleable using the compass icon in its centre. One shows the circle with C at the north point, the common orientation for the circle. The other, places the key's chords in the north, with the keys root at due north.
+Capo placement is supported in Tab Jotter panels, with the capo position selectable at panel creation time, and changeable within the panel modification dialog. 
+          </li>
+        </ul>
+
+        <h3>Lyrics in panel's notepads can be annotated with chords</h3>
+        <ul>
+
+          <li>
+If a notepad's text is laid out for a song lyric, any line having only the names of chords will highlight each chord using the root notes colour, and is clickable for audio strum preview.
+          </li>
+  
+        <div class="release-gallery">
+          <figure>
+              <img src="/images/change-lyrics.png" style="--image-width: 800px;" width="860" height="766"
+                alt="Chord annotations for lyrics in panel's notepad"
+                loading="lazy" />
+            <figcaption>Chord annotations for lyrics in panel's notepad</figcaption>
+          </figure>
+        </div>
+          </li>
+
+
+          <li>
+Hover over a highlighted chord in a notepad to reveal a popover fingering diagram.
+          </li>
+
+          <li>
+Major chords in that annotation may be labelled without 'maj' for convenience, as pasting in such lyrics from online resources may use simply the root note for major chords.
+          </li>
+
+          <li>
+If you wish to have other text in the same line as highlighted chords, surround it with parentheses and the chord highlighter will excuse it, undertanding that it is not meant to identify a chord.
+          </li>
+
+        </ul>
+
+        <h3>Chord organisers now allow for multiple selection of chord diagrams</h3>
+        <ul>
+
+          <li>
+⇧-click a diagram to select the range from the focused diagram to the one you click.
+          </li>
+
+          <li>
+⌘-click a diagram to add it to or remove it from the selection.
+          </li>
+
+          <li>
+With multiple diagrams selected, press ␣ to play each in turn.
+          </li>
+
+          <li>
+Multiple diagrams may be moved with ⌥← or ⌥→.
+          </li>
+
+          <li>
+Multiple diagrams may be deleted together.
+          </li>
+  
+        </ul>
+
+
+        <h3>Primary focus colour is selectable in Settings</h3>
+        <ul>
+
+          <li>
+The colour used to show the Tab Jotter's current column and a ranged selection of columns, as well as the focus colour for diagrams in the Chord Organiser, is now selectable in Frettler's Settings panel. 
+          </li>
+        </ul>
+
+
+        <h3>Discrete 'Quick Help' added</h3>
+        <ul>
+
+          <li>
+Right click on screen areas in Frettler and use the 'Quick Help' menu option to open a discrete popover offering help about that specific part of Frettler.
+          </li>
+  
+        </ul>
+
+        <h3>Document opening view improved</h3>
+        <ul>
+
+          <li>
+On opening a document, the document window now appears with the last chosen size immediately, rather than first appearing as a smaller window before resizing.
+          </li>
+  
+        </ul>
+
+        <h3>Finder file selection no long appears behind the welcome page</h3>
+        <ul>
+
+          <li>
+When the Welcome page is set to show when Frettler first starts, there is no longer an inaccessible Finder shown behind it.
+          </li>
+  
+        </ul>
+      </article>
+
+
       <article class="card release" id="release-1-5-0" aria-labelledby="release-1-5-0-title">
         <div class="release-heading">
           <h2 id="release-1-5-0-title">Version 1.5.0</h2>
           <time datetime="2026-10-25">25 October 2026</time>
-          <span class="pill">Latest release</span>
         </div>
         <p>
           Huge improvements to the audio samples used and the note and strum playbacks.
@@ -52,7 +215,7 @@
 
         <div class="release-gallery">
           <figure>
-              <img src="/images/change-instrument-settings.png" width="860" height="766"
+              <img src="/images/change-instrument-settings.png" style="--image-width: 600px;" width="860" height="766"
                 alt="Instruments tab in settings"
                 loading="lazy" />
             <figcaption>Instruments tab in settings</figcaption>
@@ -103,13 +266,13 @@
           <li><strong>Voicing preferences.</strong> New Chords settings let you
             include or exclude inversions and voicings with omitted chord notes.
             A saved favourite remains stored if these settings make it unavailable.</li>
-          <li><strong>Reverse strumming.</strong> Hold Option while clicking a
+          <li><strong>Reverse strumming.</strong> Hold ⌥ while clicking a
             chord diagram to reverse the direction of its strum.</li>
         </ul>
 
         <div class="release-gallery">
           <figure>
-              <img src="/images/chord-favourited.png" width="560" height="666"
+              <img src="/images/chord-favourited.png" style="--image-width: 300px;" width="560" height="666"
                 alt="A favourite F major voicing with A in the bass, shown as Fmaj/A with a filled heart and inversion information icon"
                 loading="lazy" />
             <figcaption>A favourite voicing, with its inversion shown in the title.</figcaption>

@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <title>Scale Harmony and the Circle of Fifths in Frettler</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description"
+    content="Explore the chords in a scale or mode, use the Circle of Fifths, preview progressions and create chord organisers, fretboards and marking groups in Frettler." />
+  <link rel="stylesheet" href="../style.css" />
+    <link rel="canonical" href="https://frettler.app/help/scale-harmony-sheet.html" />
+</head>
+
+<body>
+  <main>
+    <header>
+      <div class="logo">
+        <span class="logo-mark">F</span>
+        Frettler
+      </div>
+      <div class="pill">macOS · 14.0.0+</div>
+    </header>
+
+    <nav class="nav">
+      <a href="/">Home</a>
+      <a href="/purchase-frettler.html">Purchase</a>
+        <a href="/changelog.html">Changelog</a>
+      <a href="/privacy.html">Privacy</a>
+      <a href="/help/index.html" aria-current="page">User Guide</a>
+        <a href="/tutorials.html">Tutorials</a>
+    </nav>
+
+    <article class="card guide-article">
+      <h1>Scale Harmony sheet</h1>
+      <nav aria-label="On this page">
+        <a href="#opening">Opening Scale Harmony</a>
+        <a href="#chords">Exploring the chords</a>
+        <a href="#circle-of-fifths">Circle of Fifths</a>
+        <a href="#progressions">Chord progressions</a>
+        <a href="#panels">Creating panels</a>
+        <a href="#marking-groups">Replacing marking groups</a>
+      </nav>
+
+      <section id="opening">
+        <h2>Opening Scale Harmony</h2>
+        <p>Which chords can you play using just the notes of a scale? Choose a seven-note
+          (heptatonic) scale or mode in a <a href="fretboard-panels-overview.html#configuration">fretboard panel</a>,
+          then click the <strong>Scale Harmony</strong> button beside the configuration button
+          in the panel header.</p>
+        <p>Try C major to follow the examples below. The sheet opens with one chord
+          for each of the seven notes in the scale.</p>
+        <figure class="gallery-figure">
+          <img src="/images/help-scale-harmony.png"
+            alt="Frettler Scale Harmony sheet showing derived chords, chord types and progression controls"
+            class="gallery-image size-s" loading="lazy" />
+          <figcaption class="meta">
+            Scale Harmony sheet
+          </figcaption>
+        </figure>
+      </section>
+
+      <section id="chords">
+        <h2>Exploring the chords</h2>
+        <p>Frettler starts with triads. Take a note of the scale as the root, skip
+          the next note, take the next and so on until you have three notes.
+          Starting on C gives you C, E and G (C major). Starting on D gives you
+          D, F and A (D minor).</p>
+        <p>Set <strong>Chord type</strong> to <strong>Tetrads</strong> to add a fourth
+          note in the same way. The C major triad gains a B, giving you C major seventh.
+          Click <strong>How these chords are derived</strong> to see how Frettler builds
+          each chord from your chosen scale.</p>
+        <p>Click the play button beside a chord to hear it strummed. Click the diagram
+          button to see the fingering used for the preview. Frettler uses your favourite
+          voicing if available, otherwise the first playable voicing. If no voicing is
+          available, the preview controls are disabled.</p>
+        <p>Use <kbd>Up Arrow</kbd> and <kbd>Down Arrow</kbd> to move through the list. By default,
+          the <kbd>Space bar</kbd> strums the selected chord and <kbd>Option-Space bar</kbd>
+          strums it in reverse.</p>
+      </section>
+
+      <section id="circle-of-fifths">
+        <h2>Circle of Fifths</h2>
+        <p>Click <strong>Circle of Fifths</strong> to see the chords in the list
+          arranged around two rings. With C major and <strong>Triads</strong> selected,
+          look for C on the outer ring. Its neighbours are F and G, the other two
+          major chords in the key.</p>
+        <figure class="gallery-figure">
+          <img src="/images/circle-of-fifths.png" alt="Scale Harmony sheet showing the circle of fifths view"
+            class="gallery-image size-l" loading="lazy" />
+          <figcaption class="meta"> Scale Harmony sheet showing the circle of fifths view. Click to enlarge.</figcaption>
+        </figure>
+        <p>Each step clockwise around the outer ring takes you up a perfect fifth,
+          from C to G, then D, then A and so on. Going anticlockwise takes you up
+          a perfect fourth.</p>
+        <p>The inner ring pairs each major chord with its relative minor. Look just
+          inside C and you’ll find Am. C major and A natural minor use the same seven
+          notes, but have different roots. Inside F and G you’ll find Dm and Em.</p>
+        <p>That accounts for six of the seven chords in C major. The seventh, Bdim,
+          appears on a separate tile connected to B. Frettler shows diminished and
+          augmented chords this way. Try a different scale, such as melodic minor,
+          and you may find the coloured tiles more widely scattered.</p>
+        <!-- Circle of Fifths screenshot -->
+        <h3>Matching the circle to the list</h3>
+        <p>Coloured tiles show the chords in your scale. The Roman numeral on each
+          tile gives its scale degree. The uncoloured outlines show where the other
+          chords sit on the circle.</p>
+        <p>Hover over a chord in either view to highlight it in the other. Click
+          a coloured tile to select the corresponding row and hear the chord if a
+          playable voicing is available. If a chord occurs more than once in a
+          progression, hovering highlights every occurrence and clicking selects
+          the first.</p>
+        <h3>Turning the circle</h3>
+        <p>The compass points to the root chord. Try switching the fretboard to
+          A major, then click the compass to put A at the top. Click again to put
+          C back at the top. Frettler remembers your preference. If the two positions
+          coincide, as they do for C major and A natural minor, the compass button
+          is disabled.</p>
+        <p>Click <strong>Explain…</strong> below the circle for an explanation
+          specific to the scale and progression you’ve chosen.</p>
+      </section>
+
+      <section id="progressions">
+        <h2>Chord progressions</h2>
+        <p>Use <strong>Diatonic progression</strong> to put the chords in playing order.
+          For example, choose <strong>3-chord</strong> in C major. The list now shows
+          C, F and G (I, IV and V). The other chords in the scale fade on the circle
+          and can’t be selected. Choose <strong>All chords</strong> to restore the full list.</p>
+        <p>The numbers below give the scale degrees. Frettler shows them as Roman numerals in the menu. The chord at each
+          degree depends on your choice of scale or mode.</p>
+        <ul class="multi-col-list">
+          <li>3-chord (1–4–5)</li>
+          <li>Pop (1–5–6–4)</li>
+          <li>Jazz cadence (2–5–1)</li>
+          <li>Turnaround (1–6–2–5)</li>
+          <li>Jazz turnaround (6–2–5–1)</li>
+          <li>Circle sequence (3–6–2–5)</li>
+          <li>Pop variant (6–4–1–5)</li>
+          <li>50s progression (1–6–4–5)</li>
+          <li>Canon (1–5–6–3–4–1–4–5)</li>
+          <li>Minor 3-chord (1–4–5)</li>
+          <li>Minor pop (1–6–3–7)</li>
+          <li>Blues-flavoured (1–4–1–5–4–1)</li>
+          <li>Minor descending (1–7–6–5)</li>
+          <li>Ascending pass (1–2–3–4)</li>
+        </ul>
+      </section>
+
+      <section id="panels">
+        <h2>Creating panels</h2>
+        <p>Click <strong>Create Fretboard</strong> beside a chord to see its notes
+          across a new fretboard.</p>
+        <p>Click <strong>Create Chord Organiser</strong> to add a
+          <a href="chord-organiser-overview.html">chord organiser</a> below the
+          original fretboard. You’ll get a diagram for each chord in the list,
+          in the order shown. Choose a progression first if you want just those chords.</p>
+        <p>Open the organiser’s <a href="notepads.html">notepad</a> to see the
+          original scale, the chord degrees and how the chords were derived.
+          You can edit this summary. Changing the diagrams later leaves it intact.</p>
+      </section>
+
+      <section id="marking-groups">
+        <h2>Replacing marking groups</h2>
+        <p>To see how each chord fits into the scale on the original fretboard,
+          click <strong>Replace Marked Groups</strong>. This replaces your existing
+          markings on that fretboard. If you want to keep them, duplicate the
+          fretboard first and work on the copy.</p>
+        <p>Frettler names each <a href="fretboard-panels-overview.html#marking">marking group</a>
+          after its chord and marks the chord tones. In C major, the first group
+          marks every C, E and G.</p>
+        <figure class="gallery-figure">
+          <img src="/images/chord-marked-group-all.png"
+            alt="Frettler fretboard showing the C Major scale with a Scale Harmony marked chord group"
+            class="gallery-image size-l"
+            loading="lazy" />
+          <figcaption class="meta">C major with the notes of Cmaj marked across the fretboard</figcaption>
+        </figure>
+        <p>Click the eye button to show only the marked notes. The note chips
+          change position to indicate that the group came from Scale Harmony.</p>
+        <figure class="gallery-figure">
+          <img src="/images/chord-marked-group-focused.png"
+            alt="Frettler fretboard showing the C Major scale with a Scale Harmony marked chord group focused"
+            class="gallery-image size-l"
+            loading="lazy" />
+          <figcaption class="meta">The same fretboard showing only the notes of Cmaj</figcaption>
+        </figure>
+        <p>While a group represents a chord, its name and individual markings are
+          locked. Use the eraser to clear one group or all of them. You can then
+          rename and mark the cleared groups yourself.</p>
+      </section>
+    </article>
+
+    <!-- Shared lightbox overlay -->
+    <div id="lightbox" class="lightbox" aria-hidden="true">
+      <div class="lightbox-inner">
+        <button class="lightbox-close" aria-label="Close">&times;</button>
+        <img id="lightbox-img" alt="" />
+        <p id="lightbox-caption"></p>
+      </div>
+    </div>
+
+    <footer>
+      &copy; <span id="year"></span> Efford Studio Limited. Frettler app and
+      site content. All rights reserved.<br />
+      Registered in England and Wales • Company number 17037547<br />
+      Registered office: 128 City Road, London, United Kingdom, EC1V 2NX
+    </footer>
+
+    <script src="/lightbox.js"></script>
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </main>
+    <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "fde07d0eebe74c319cf50cc97c6c3ba8"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+
+</html>

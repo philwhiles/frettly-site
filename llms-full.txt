@@ -1,13 +1,1757 @@
-Frettler
+Frettler 1.6.0
 
-This document aggregates the public Frettler User Guide and product
-information from frettler.app for AI assistants.
+Frettler is a macOS workbook for tabs, chords and scales from Efford Studio Limited.
+This reference covers the product, the User Guide, tutorials and release history.
+Keyboard shortcuts are the defaults. Check Frettler → Settings → Keyboard for
+customised bindings. For Quick Help, right-click a panel or control.
+
+Mac App Store: https://apps.apple.com/gb/app/id6757320106
 User Guide: https://frettler.app/help/index.html
 
-Current Frettler features
+Frettler - your workbook for tabs, chords and scales
+Source: https://frettler.app/
 
-These descriptions reflect current functionality. Keyboard combinations
-below are defaults; users can customise the supported actions in Settings.
+Frettler is a native macOS app for players of fretted instruments. Create workbooks
+combining interactive fretboards, chord organisers and tab jotters to explore scales
+and chords, capture musical ideas and practise passages.
+
+Designed by a player, for players, Frettler keeps your musical workings in documents
+you can save and return to. Whether you are jotting down a riff, teaching a student
+or exploring a new tuning on your banjo, you can organise your ideas, hear them
+played, and print or share your work.
+
+Supporting guitar, bass guitar, mandolin, banjo and ukulele, each document you create
+can show multiple scales, chords and modes for the document’s chosen instrument, and
+each instrument type supports multiple possible tunings.
+
+The roadmap for future Frettler enhancements is brimming with features. If you have
+suggestions for features or improvements, need support or advice, contact us at:
+
+hello@frettler.app
+
+Built for: teachers and players who want to explore relationships between notes and
+intervals, train their ears, and record and annotate their discoveries in reusable
+documents.
+
+What you can do with Frettler
+- Build musical workbooks combining interactive fretboards, chord organisers and tab
+  jotters
+- Capture riffs in tablature, edit directly or through the fretboard, and loop
+  selected passages at your chosen tempo
+- Switch instruments, tunings or handedness and watch fretboard and chord organiser
+  panels adapt. Tab jotters retain their original instrument and tuning
+- Keep separate documents for lessons, songs, theory explorations, practice routines,
+  alternate tunings or ideas you want to return to later
+- Listen to notes, scale patterns, strummed chords and tabs with instrument-specific
+  playback
+- Explore the chords belonging to a scale and see how keys and chords connect through
+  the Circle of Fifths
+- Focus your learning by displaying notes or intervals, marking patterns, and
+  filtering the tones and strings you want to study
+- Add notes and lyrics to any panel, annotate lyrics with chords, and preview chord
+  voicings as you work
+- Rearrange, duplicate, copy and move panels within and between documents, then print
+  or share your work
+- Personalise your workspace with fretboard backgrounds and note colour themes
+
+Feedback or ideas on Frettler workflows, visualisation, usability or improvements are
+very welcome — please drop us a line.
+
+See Frettler in action
+
+New to Frettler?
+
+What’s new in 1.6.0
+- New Tab Jotter panel type
+
+Create and preview tabs for practice using a flexible and instructive editor.
+- Chord annotations in notepads
+
+Annotate lyrics or practise instructions in notepads with clickable chord names which
+are previewable and show chord voicing diagrams.
+- Circle of fifths view
+
+The Scale Harmony page now has an interactive view of the chords in the key shown in
+the circle of fifths.
+
+Frettler is a product of Efford Studio Limited
+
+Efford Studio Limited is an independent UK software studio focused on thoughtfully
+crafted tools for musicians and creatives.
+
+Download: https://apps.apple.com/gb/app/id6757320106
+
+Try Frettler free for 14 days
+Source: https://frettler.app/purchase-frettler.html
+
+Download Frettler from the Mac App Store and try all its features for 14 days. If
+you’d like to keep creating and editing documents after the trial, you can buy
+Frettler Pro with a single in-app purchase.
+
+There’s no subscription and no automatic charge when the trial ends.
+
+When does the trial start?
+
+When you first open Frettler, choose Start 14 day free trial and confirm the free
+purchase through the App Store. Your 14 days start when you confirm and run
+continuously, including days when you don’t use Frettler.
+
+To check the date and time your trial ends, choose Frettler → Frettler Pro and Trial…
+from the menu bar.
+
+What can I do during the trial?
+
+You have the same features as a Pro user. For example, you could jot down a riff in a
+Tab Jotter, loop a tricky passage and use the fretboard to work out where to play it.
+Add a chord organiser and lyrics to the same document, then save it for your next
+practice session. All instruments and tunings are available.
+
+What happens after 14 days?
+
+Choose Continue Read-Only to open, view and play your documents for free. There’s
+nothing to cancel. If you buy Pro later, you can carry on editing those same
+documents.
+
+What does Frettler Pro include?
+
+Your purchase includes all current features, bug fixes, performance improvements and
+refinements to those features. You’ll also receive additions to the existing
+collections of scales, modes, chords and tunings at no extra cost.
+
+Substantial new modules may occasionally be offered separately. They’ll be clearly
+labelled and optional. You’ll keep everything you’ve already unlocked.
+
+Download Frettler for Mac
+
+Free download · 14-day trial
+
+How to buy Frettler Pro
+
+You can buy Pro straight away, during the trial or after it ends. Choose Frettler →
+Frettler Pro and Trial… to see the price in your local currency, then click Buy
+Frettler Pro and confirm the purchase through the App Store.
+
+Frettler Pro supports Family Sharing. Your purchase also helps fund the continued
+development of Frettler.
+
+Already bought Pro?
+
+If Frettler asks you to start a trial or buy Pro again, check that you’re signed in
+to the Mac App Store with the Apple Account you used to buy Pro. Then choose Frettler
+→ Restore Purchases.
+
+Questions or suggestions?
+
+Email us at hello@frettler.app
+
+Frettler User Guide
+Source: https://frettler.app/help/index.html
+
+This section collects short guides to key parts of Frettler. Each topic focuses on a
+specific scenario or feature, with a screenshot showing what you can expect to see in
+the app.
+- Getting started
+
+Creating your first document and fretboard
+- Editing essentials
+
+Pro tips for editing in Frettler
+- Document window overview
+
+An overview of the controls within the document window
+- Fretboard panels overview
+
+An overview of the controls within fretboard panels
+- Scale Harmony sheet
+
+Explore the chords in a scale or mode, the Circle of Fifths and chord progressions
+- Fretboard marquee selection
+
+How to use marquee selections to play notes and mark them
+- Chord organiser panels overview
+
+An overview of the controls within chord organiser panels
+- Tab Jotter panels overview
+
+An overview of the Tab Jotter panel functionality
+- Notepads
+
+Add notes and lyrics to any panel, annotate lyrics with chords and preview them
+- Instruments and tunings
+
+An overview of the instruments Frettler supports
+- Keyboard mappings
+
+Keyboard shortcuts by task, including the defaults you can change in Settings
+- Settings
+
+Application wide settings within Frettler
+
+Getting started
+Source: https://frettler.app/help/getting-started.html
+
+When you create a new document in Frettler, you’ll be asked to select an instrument
+type, its tuning, and whether you are right- or left-handed.
+- Select an instrument from:
+- Guitar
+- Guitar (Seven String)
+- Banjo
+- Banjo (Four String)
+- Bass Guitar
+- Bass Guitar (Five String)
+- Bass Guitar (Six String)
+- Mandolin
+- Ukulele
+- Choose a tuning for the instrument. All tunings are available during the 14-day
+  trial.
+- By default, all fretboards are for right-handed players, with the nut end on the
+  left. Select “Left-handed” in the document’s settings and all its fretboards will
+  display with the nut end on the right.
+- The defaulting to right-handed at document creation time can be changed to
+  left-handed in menubar Frettler -> Settings, Documents tab.
+
+The instrument/tuning/handedness selections made when the document is created will
+determine the appearance and layout of all fretboards created within it, and will be
+re-applied when the document is reloaded. The selections made are summarised in the
+top left of the document window.
+
+To change these settings later, click the controls button beside the instrument and
+tuning at the top of the document. When you click “Apply”, fretboards and chord
+organisers update to match. Each Tab Jotter keeps its original instrument and tuning
+so that the string and fret numbers still mean the same thing.
+
+Choose Add Panel in the document header to add a fretboard, chord organiser or Tab
+Jotter. The new panel follows the current panel. If none is selected, it goes at the
+end of the document.
+
+Give a chord organiser a title. For a Tab Jotter, choose a title and optional capo
+position. For a fretboard, choose the content type, root and pattern.
+- Select your fretboard's “Content type” from Scale, Mode or Chord.
+- Select the root note (P1) for the chosen content type.
+- Select the pattern to be used for this fretboard.
+
+For the “Scale” content type, the available patterns are:
+- Major
+- Minor
+- Melodic Minor
+- Harmonic Minor
+- Hungarian Major
+- Hungarian Minor
+- Byzantine
+- Major Pentatonic
+- Minor Pentatonic
+- Major Blues
+- Minor Blues
+- Bebop Major
+- Bebop Dominant
+- Whole Tone
+- Diminished (Half-Whole)
+- Diminished (Whole-Half)
+- Chromatic (all 12 notes)
+
+For the “Mode” content type, the available patterns are:
+- Ionian
+- Dorian
+- Dorian♭2
+- Phrygian
+- Phrygian Dominant
+- Lydian
+- Lydian Dominant
+- Lydian Augmented
+- Mixolydian
+- Mixolydian ♭6
+- Aeolian
+- Locrian
+- Locrian
+- Locrian ♯2
+- Altered (Super Locrian)
+
+For the “Chord” content type, the available patterns are:
+- maj
+- m
+- dim
+- aug
+- 5
+- sus2
+- sus4
+- add2
+- madd2
+- add9
+- madd9
+- add11
+- 6
+- m6
+- 6/9
+- m6/9
+- dim6
+- aug6
+- 7
+- maj7
+- m7
+- m(maj7)
+- 7sus4
+- 7sus2
+- m7b5
+- dim7
+- 7#5
+- 7b5
+- maj7#5
+- 9
+- maj9
+- m9
+- 9sus4
+- 7b9
+- 7#9
+- m7(add11)
+- m11
+- 11
+- 7#11
+- maj7#11
+- 7add13
+- 13
+- maj13
+- min13
+- 13sus4
+- 13b9
+- 13#11
+
+Frettler covers commonly used and practical scales, modes and chords. There are many
+more we could add - suggestions for additions are welcomed.
+
+You can add more fretboards and mix them with chord organisers and Tab Jotters. All
+three types of panel are saved with the document.
+
+Create a document for individual instruments or tunings, or for multiple lessons or
+projects for just one. How you organise your documents is entirely up to you!
+
+Tab Jotter panels
+Source: https://frettler.app/help/tab-jotter.html
+
+Introduction
+
+Use a Tab Jotter to jot down a riff, keep a record of a particular fingering or
+practise a passage a few columns at a time. You can enter fret numbers in the editor
+or pick out the notes on the fretboard below it.
+
+Choose your instrument and tuning in the document header, then click Add Panel and
+choose Tab Jotter. Give the jotter a name and set a capo if you use one. You can
+change the name and capo position later using the sliders button beside the panel
+title.
+
+The panel header shows the instrument and tuning the jotter was created with. These
+stay with the tab, even if you change the document settings. For example, if you
+write a riff in drop D and later switch the document to standard tuning, the jotter
+still plays the sixth string as you wrote it.
+
+Right-click the editor, fretboard or header controls and choose Quick Help for a
+reminder of what you can do there.
+
+Navigating the editor
+
+The tab runs from left to right in one continuous row. There’s a line for each
+string, with string one at the top. The ruler shows column numbers so you can find
+your place again in a long tab.
+
+Moving the cursor
+
+Click a cell, or select the expanded panel and press Right Arrow to enter the first
+column. Left Arrow and Right Arrow move between columns. Keep moving right to extend the
+tab. Up Arrow and Down Arrow move between strings and into the annotation rows above and
+below them.
+
+Selecting a passage
+
+Drag across the columns, or click the first column and Shift-click the last. Press Shift-Left Arrow or Shift-Right Arrow to adjust the selection. Press either arrow on its
+own to go to that end of the selection.
+
+To practise the next few notes, press Option-Shift-Right Arrow. The
+selection moves one column along without changing the tab. Option-Right Arrow moves
+the music itself.
+
+Press Esc to return to the column where you started the selection. Use
+Shift-Esc to leave the editor and return to the panel.
+
+Setting up a tab with the editor
+
+Entering notes
+
+Click a string cell and type the fret number. Use 0 for an open string or X for a
+muted string. Press Return to accept the entry or Esc to abandon the edit. To edit
+an existing value, double-click the cell or press Return.
+
+Put notes in successive columns to play them one after another. Put them on different
+strings in the same column to hear them together. If you’ve entered a fret on the
+wrong string, use Option-Up Arrow or Option-Down Arrow to move the number to an empty cell on the
+adjacent string. The pitch may change.
+
+Annotations and notes
+
+Each column has room for up to three characters above the strings and three below.
+Click either annotation cell and type a short reminder, a picking direction or a
+symbol. You can use emoji too.
+
+For longer notes or lyrics, open the panel’s Notepad. You can add chords above the
+lyrics, hover over a chord to see its voicing and click it to hear it.
+
+Inserting columns and chords
+
+Right-click in the grid and open Insert. Choose Column before or Column after to make
+room. To insert a chord, choose Chord before or Chord after, then choose the root,
+chord family and chord type.
+
+Frettler fills the new column with a playable voicing and adds a downstrum. Hover
+over or click the diagram icon at the foot of the column to see the fingering. You
+can change the strum under Tab Symbols.
+
+Reworking a passage
+- Cut and Copy take whole columns. Paste before or after the selection, or choose
+  Paste over selection to replace a range. To paste into another jotter, the
+  instrument and tuning must match and the frets must fit with its capo setting.
+- Clear empties the selected columns, including their annotations, symbols, chord
+  labels and repeat marks. The space remains available for you to rewrite the
+  passage.
+- Delete in the menu removes the columns and closes the gap. On the keyboard, Delete
+  clears just the current cell when one column is selected, but removes whole columns
+  when you select a range.
+
+Playing tabs
+
+Finish any cell edit with Return before you play. The two ways to start playback
+differ in where they stop.
+- Space bar previews just the current column. Select several columns and press the Space bar to
+  play the passage from left to right, stopping at the end of the selection.
+- Click Play in the jotter header or press Command-Return (Command-Enter on a keypad)
+  to play from the cursor to the end of the tab, even if you’ve selected a range.
+  With no column in focus, playback starts at the beginning.
+
+During playback, press the Space bar or Command-Return, or click the playback button, to
+pause and resume. Esc stops playback and restores your starting position and
+selection.
+
+Tempo and looping
+
+The jotter records fret positions and their order. Each column takes one beat,
+including empty columns between notes. There are no separate note lengths or time
+signatures. The BPM slider runs from 120 to 480 beats per minute in steps of 30.
+
+To practise a tricky passage, select it, switch on the circular arrow beside the BPM
+slider and press the Space bar. A short cue sounds before each new pass. With Command-Return
+or Play, the loop runs from the starting column to the end of the tab. Switch the
+circular arrow off to finish the current pass.
+
+Repeating a section a set number of times
+- Right-click the first column and choose Insert → Start repeat before.
+- Right-click the last column and choose Insert → End repeat after.
+- In the upper annotation cell of that last column, type x3 for three plays in total,
+  then press Return.
+
+Include both marks in the passage you play. Without a count the section plays once.
+You can nest one repeat inside another. A red mark has no partner. Select either end
+of a pair to see both marks highlighted in green. Right-click the corresponding
+column to remove a mark.
+
+Tab symbols
+
+Right-click a fret cell and open Tab Symbols. The available choices depend on the
+note and its neighbours. Strums affect playback. The other symbols are playing
+reminders and don’t change the sound.
+- Strum applies to a whole column. Choose Down or Up to hear the strings played in
+  that order. Choose the same direction again to remove the strum.
+- Hammer on and Slide → Up link to a higher fret in the next column on the same
+  string. Pull off, Slide → Down and Tap need a lower fret there. A ghost note or
+  harmonic can’t be the destination. If an edit breaks the link, Frettler removes the
+  symbol.
+- Bends apply to one note. Choose Bend, Bend and release, Pre-bend or Pre-bend and
+  release, then Full, Half or Quarter.
+- Ghost note, Harmonic, Vibrato and Let ring can each be added to an individual note.
+
+Use Tab Symbols → Clear to remove symbols from a cell or selected passage while
+keeping the fret numbers and annotations.
+
+Capo support
+
+Set the capo when you create the jotter or use the sliders button in its header. The
+tab counts frets from the capo. With a capo at fret 2, an open string is still
+written as 0 and a 3 means the fifth fret on the instrument.
+
+Moving the capo keeps your fret numbers and chord shapes. The notes you hear change
+accordingly. Chord names in the notepad are relative to the capo too. Frettler checks
+that the tab still fits on the fretboard before accepting a new capo position. Capos
+are unavailable on banjos.
+
+With a capo fitted, use the note and house button in the header to switch the
+fretboard display between two views.
+- Concert pitch is the default. Note names and colours show what you hear. With the
+  capo at fret 3 on a standard guitar, the open second string sounds and displays D.
+- Relative pitch treats the capo as the nut. The same string displays B and still
+  sounds D. The fretboard background changes colour to remind you which view you’re
+  using.
+
+Using the fretboard
+
+The fretboard below the editor lets you try a note before adding it to the tab. Click
+a string at any playable fret to hear it. To give the grid more room, click Hide
+fretboard in the header. Click the same button again to bring it back.
+
+Which notes are shown?
+
+By default, the fretboard shows the notes in the current column, or all the positions
+used in the selected range. With no active selection it shows no tab notes. During
+playback the cursor follows the music. If you selected a range, its notes stay
+visible as the individual notes sound.
+
+With the grid in focus, hover over a position on the fretboard to find the matching
+cells in your selection. This is useful when a note occurs several times in a
+passage.
+
+Click Show all notes to keep every position used in the tab visible, even when the
+editor loses focus. While playback is stopped, the selected positions are highlighted
+among them. Click the same button to return to the selection view.
+
+Entering notes from the fretboard
+
+Select a column in the grid and finish any cell edit. Command-click a
+fretboard position to enter it in that column. Command-click it again to remove it,
+or choose another fret on the same string to replace it. To build a chord,
+Command-click positions on several strings before moving to the next column.
+
+Keyboard shortcuts
+
+Tab Jotter navigation, editing and playback: https://frettler.app/help/keyboard-mappings.html#tab-jotter
+Panel shortcuts: https://frettler.app/help/keyboard-mappings.html#panels
+
+Notepads
+Source: https://frettler.app/help/notepads.html
+
+Introduction
+
+Each fretboard, chord organiser and tab jotter has its own notepad. You might use one
+to remind yourself which scale position to practise, jot down a fingering that works
+well or keep the words of a song alongside its tab.
+
+You can add chords above the lyrics in any notepad. Hover over a chord to see how to
+play it, or click it to hear it strummed.
+
+Showing and hiding a notepad
+
+Click the Notepad button on the right of the panel header to show the notepad. Click
+it again to hide it. Your text is saved with the panel, and a yellow outline around
+the button reminds you that the hidden notepad contains text.
+
+With the panel selected, press Tab to open its notepad and start typing. Press
+Shift-Esc to return to the panel.
+
+To clear the whole notepad, right-click the Notepad button and choose Erase notepad
+text.
+
+Resizing and scrolling
+
+The notepad grows as you type, then scrolls when full. Drag the handle at the bottom
+to adjust its height, or double-click the handle to restore automatic sizing.
+Frettler saves your chosen height with the panel.
+
+Click inside the notepad to scroll through the text. Click elsewhere to scroll the
+document again.
+
+Adding chords to lyrics
+
+Type the chord names on a line above the lyrics. Use spaces to line each chord up
+with the word where the chord changes.
+
+Frettler highlights each chord in the colour of its root note, using your current
+colour theme.
+- Use the chord names you see in Frettler, such as Am or Csus4. Capitalisation
+  matters. For a major chord, you can write C or Cmaj.
+- Put any instructions on the chord line in parentheses, for example Am (let ring).
+
+If a whole line stays uncoloured, check the spelling of each chord and look for any
+words outside parentheses. This is how Frettler knows to leave the word “Am” alone in
+a lyric such as “Am I the only one?”
+
+Previewing chords
+
+Hover over a coloured chord name to see a diagram of the voicing you’ll hear when you
+click it. You can adjust the strum speed under Chords in Frettler’s settings.
+
+Frettler uses your favourite voicing for the instrument and tuning if you’ve chosen
+one. Otherwise it uses the first available voicing.
+
+In a chord organiser, a matching diagram takes precedence. If the chord appears more
+than once, Frettler plays the voicing shown in the first matching diagram. You can
+try different voicings there and hear them by clicking the same chord in the lyrics.
+
+A tab jotter uses the instrument and tuning it had when you created it, even if
+you’ve since changed the document’s settings.
+
+Using a capo
+
+In a tab jotter, enter the chord shape you play relative to the capo. For example,
+with a capo at the second fret, type C for a C shape. You’ll hear D. Hover over the
+chord to see both the shape and the sounding chord.
+
+In a fretboard panel, enter the chord you want to hear. For the same example, type D.
+Frettler takes the capo position into account when choosing a fingering.
+
+Fretboard panels overview
+Source: https://frettler.app/help/fretboard-panels-overview.html
+
+Introduction
+
+Frettler is designed as a macOS document-based application. Rather than showing a
+single fretboard that resets the next time the app is opened, Frettler lets you
+collect many fretboards within each document.
+- Remember: all scales and chords shown by panels within the same document use that
+  document’s current instrument, tuning, and handedness. You can create multiple
+  documents, each for a different instrument or tuning, or create hundreds of
+  documents all for the same instrument.
+- New panels appear after the selected panel, or at the end if none is selected. Drag
+  a panel by its title or use Option-Up Arrow or Option-Down Arrow to move it.
+- Zoom panels within a document using the standard macOS Command-Plus Sign (+) and Command-Minus Sign (-) shortcuts, pinch
+  to zoom on the trackpad, menu options under “View”, or the zoom controls at the top
+  of each document.
+- If a fretboard extends off-screen horizontally, scroll it left and right with your
+  trackpad or mouse to bring hidden sections into view.
+- Clicking the title of a panel makes it the currently focused panel for navigation.
+  Up Arrow and Down Arrow move the focus while bringing the newly focused panel
+  into view.
+
+Fretboard configuration
+
+To edit the type, root, or pattern of a fretboard, click the configuration icon to
+the right of the panel title to open its edit sheet.
+
+Right-clicking the fretboard title reveals a context menu with two extra options. The
+first duplicates the current fretboard in its entirety, including its notepad and
+marking groups. The second deletes the fretboard, which can also be done by clicking
+the title to bring focus to it and pressing the Delete key.
+
+Scale Harmony sheet
+
+For a seven-note scale or mode, preview its chords and explore them on the Circle of Fifths.
+See https://frettler.app/help/scale-harmony-sheet.html
+
+Fretboard string controls
+
+To the left of each fretboard, regardless of its handedness, are small toggle buttons
+aligned with the strings. These can be used to hide all of the notes on individual
+instrument strings, allowing you to focus your learning on one or two strings without
+being distracted by notes on the other strings.
+
+Once one or more strings have been hidden, a reset button below the string controls
+is enabled. This resets all strings in the current fretboard to be visible again.
+Alternatively, you can toggle them back on individually.
+
+Paired with selectively hiding notes using the note or interval chips, described in
+the following section, and using the marking groups described later, these controls
+enable you to create customised views of the notes across a fretboard.
+
+Fretboard note/interval chips
+
+The notes in each fretboard’s scale, mode, or chord are shown as chips at the top of
+the panel:
+
+Each chip shows a note and its interval within the pattern, using the following
+notations:
+- P1 — Perfect unison (root)
+- m2 — Minor second
+- M2 — Major second
+- m3 — Minor third
+- M3 — Major third
+- P4 — Perfect fourth
+- d5 — Diminished fifth
+- A4 — Augmented fourth
+- P5 — Perfect fifth
+- A5 — Augmented fifth
+- m6 — Minor sixth
+- M6 — Major sixth
+- d7 — Diminished seventh
+- m7 — Minor seventh
+- M7 — Major seventh
+- P8 — Perfect octave
+- m9 — Minor ninth
+- M9 — Major ninth
+- m10 — Minor tenth
+- M10 — Major tenth
+- P11 — Perfect eleventh
+- A11 — Augmented eleventh
+- P12 — Perfect twelfth
+- m13 — Minor thirteenth
+- M13 — Major thirteenth
+
+Hovering over a chip highlights that note or interval across the fretboard.
+
+Clicking a chip toggles that note or interval between visible and hidden across the
+fretboard:
+
+Note: all notes can be re-enabled using the reset icon to the right of the chips.
+
+Note: hidden notes are not played when using “Pattern play”.
+
+Fretboard controls – marking
+
+To the right of the chips is a bank of additional fretboard controls. The first group
+of three buttons relates to marking notes.
+
+The notes can be manually marked individually, be marked due to their visibility (see
+note/interval chips and string controls) or be marked by the Scale Harmony sheet.
+There is a lot of flexibility and functionality in the marking system, and the number
+of controls has been designed to be minimal, rather than have a multitude of similar
+but confusing controls. But it does mean that some experimentation is required in
+order to work out its subtleties and how it might work best for your usage.
+
+You can mark individual notes on a fretboard. Marked notes are highlighted with a
+green dashed circle.
+
+Frettler supports up to nine marking groups and defaults to using group one,
+indicated to the left of the marking controls. The current group can be changed using
+the up and down controls. Clicking the group’s label opens a pop-up sheet that allows
+the label to be edited.
+
+To enable marking, click the first button, showing the marker pen. When marking is
+on, the button turns yellow. Click any note to toggle its mark. The marker button
+also shows how many notes are marked in the current group, including notes that may
+be off-screen.
+
+While marking is enabled, clicking notes only marks or unmarks them. The usual play
+interactions are paused until you turn marking off. Click the marker pen again to
+return to normal fretboard mode. Your chosen document play mode then applies as
+usual, and any marked notes remain visible alongside unmarked notes.
+
+To mark every occurrence of one or more notes across the fretboard, use a combination
+of hiding notes with the note chips at the top of the fretboard and hiding entire
+strings with the left-hand string controls. Then right-click the marker pen button
+and select either “Mark all shown notes” or “Unmark all shown notes”.
+
+The second button erases all marks within the current marking group. The erasure can
+be undone using Undo (Command-Z).
+
+Right-clicking the erase button reveals a context menu offering two options. The
+first erases the current group’s markings, and the second erases the markings from
+all nine groups.
+
+The third button is “View marked notes”. This toggles the fretboard’s display between
+marked notes only and all notes. This allows you to focus on a particular section or
+sequence of notes on the fretboard.
+
+When “View marked notes” is enabled, the button is coloured yellow. When it is not
+enabled but the current group contains marks, it has a yellow outline to remind you
+that the group has marks which can be viewed in isolation.
+
+Fretboard controls – notepad
+
+The fourth button is the notepad control. A new fretboard starts with an empty
+notepad, so the button appears plain. Clicking it toggles the notepad’s visibility.
+Once the notepad contains text, the button turns yellow to remind you that notes are
+present. Notepads are saved with their fretboards in the Frettler document.
+
+Fretboard controls – labelling mode
+
+The fifth button toggles between viewing notes and viewing intervals. By default,
+fretboards show note labels, and the tooltip shows the corresponding interval. When
+you switch to interval labels, the tooltip text changes accordingly.
+
+Scale Harmony sheet
+
+Source: https://frettler.app/help/scale-harmony-sheet.html
+
+Opening Scale Harmony
+
+Which chords can you play using just the notes of a scale? Choose a seven-note
+(heptatonic) scale or mode in a fretboard panel, then click the Scale Harmony button
+beside the configuration button in the panel header.
+
+Try C major to follow the examples below. The sheet opens with one chord for each of
+the seven notes in the scale.
+
+Exploring the chords
+
+Frettler starts with triads. Take a note of the scale as the root, skip the next
+note, take the next and so on until you have three notes. Starting on C gives you C,
+E and G (C major). Starting on D gives you D, F and A (D minor).
+
+Set Chord type to Tetrads to add a fourth note in the same way. The C major triad
+gains a B, giving you C major seventh. Click How these chords are derived to see how
+Frettler builds each chord from your chosen scale.
+
+Click the play button beside a chord to hear it strummed. Click the diagram button to
+see the fingering used for the preview. Frettler uses your favourite voicing if
+available, otherwise the first playable voicing. If no voicing is available, the
+preview controls are disabled.
+
+Use Up Arrow and Down Arrow to move through the list. By default, the Space bar strums the
+selected chord and Option-Space bar strums it in reverse.
+
+Circle of Fifths
+
+Click Circle of Fifths to see the chords in the list arranged around two rings. With
+C major and Triads selected, look for C on the outer ring. Its neighbours are F and
+G, the other two major chords in the key.
+
+Each step clockwise around the outer ring takes you up a perfect fifth, from C to G,
+then D, then A and so on. Going anticlockwise takes you up a perfect fourth.
+
+The inner ring pairs each major chord with its relative minor. Look just inside C and
+you’ll find Am. C major and A natural minor use the same seven notes, but have
+different roots. Inside F and G you’ll find Dm and Em.
+
+That accounts for six of the seven chords in C major. The seventh, Bdim, appears on a
+separate tile connected to B. Frettler shows diminished and augmented chords this
+way. Try a different scale, such as melodic minor, and you may find the coloured
+tiles more widely scattered.
+
+Matching the circle to the list
+
+Coloured tiles show the chords in your scale. The Roman numeral on each tile gives
+its scale degree. The uncoloured outlines show where the other chords sit on the
+circle.
+
+Hover over a chord in either view to highlight it in the other. Click a coloured tile
+to select the corresponding row and hear the chord if a playable voicing is
+available. If a chord occurs more than once in a progression, hovering highlights
+every occurrence and clicking selects the first.
+
+Turning the circle
+
+The compass points to the root chord. Try switching the fretboard to A major, then
+click the compass to put A at the top. Click again to put C back at the top. Frettler
+remembers your preference. If the two positions coincide, as they do for C major and
+A natural minor, the compass button is disabled.
+
+Click Explain… below the circle for an explanation specific to the scale and
+progression you’ve chosen.
+
+Chord progressions
+
+Use Diatonic progression to put the chords in playing order. For example, choose
+3-chord in C major. The list now shows C, F and G (I, IV and V). The other chords in
+the scale fade on the circle and can’t be selected. Choose All chords to restore the
+full list.
+
+The numbers below give the scale degrees. Frettler shows them as Roman numerals in
+the menu. The chord at each degree depends on your choice of scale or mode.
+- 3-chord (1–4–5)
+- Pop (1–5–6–4)
+- Jazz cadence (2–5–1)
+- Turnaround (1–6–2–5)
+- Jazz turnaround (6–2–5–1)
+- Circle sequence (3–6–2–5)
+- Pop variant (6–4–1–5)
+- 50s progression (1–6–4–5)
+- Canon (1–5–6–3–4–1–4–5)
+- Minor 3-chord (1–4–5)
+- Minor pop (1–6–3–7)
+- Blues-flavoured (1–4–1–5–4–1)
+- Minor descending (1–7–6–5)
+- Ascending pass (1–2–3–4)
+
+Creating panels
+
+Click Create Fretboard beside a chord to see its notes across a new fretboard.
+
+Click Create Chord Organiser to add a chord organiser below the original fretboard.
+You’ll get a diagram for each chord in the list, in the order shown. Choose a
+progression first if you want just those chords.
+
+Open the organiser’s notepad to see the original scale, the chord degrees and how the
+chords were derived. You can edit this summary. Changing the diagrams later leaves it
+intact.
+
+Replacing marking groups
+
+To see how each chord fits into the scale on the original fretboard, click Replace
+Marked Groups. This replaces your existing markings on that fretboard. If you want to
+keep them, duplicate the fretboard first and work on the copy.
+
+Frettler names each marking group after its chord and marks the chord tones. In C
+major, the first group marks every C, E and G.
+
+Click the eye button to show only the marked notes. The note chips change position to
+indicate that the group came from Scale Harmony.
+
+While a group represents a chord, its name and individual markings are locked. Use
+the eraser to clear one group or all of them. You can then rename and mark the
+cleared groups yourself.
+
+Fretboard marquee selection
+Source: https://frettler.app/help/marquee-selections.html
+
+Introduction
+
+Using the trackpad or mouse, you can click and drag over an area of the fretboard to
+define a marquee selection. Depending on the fretboard's current mode (play versus
+marking), Frettler will do one of two things with the notes which fall within the
+marquee area.
+
+Fretboard play mode (default)
+
+Use the mouse or trackpad to create a marquee around a set of notes. On release of
+the marquee selection, the notes will be played in order. That order is determined by
+how the marquee selection was created - if from left to right, play will be from the
+lowest tuned string ie the sixth string on a guitar to the highest tuned string,
+playing down each string from lowest pitch to highest, and if right to left, in the
+exact reverse of that order.
+
+Once a marquee for play has been used, the same note sequence can be replayed using
+the replay button at the top right in the fretboard header bar. Right click the
+replay button to put it into reverse play mode, after which each time replay is
+clicked the original selection will be played in reverse. Alternatively, hold the
+Option key when clicking the replay button, and only that replay will be reversed. If
+the right click option just mentioned had already put replay into reverse, Option-click to play the sequence forwards once.
+
+In the screenshots below showing marquee selections, the mouse pointer shows the end
+of the selection.
+
+Fretboard marking mode
+
+When marking mode is enabled, an alternative to marking notes by clicking them
+individually is to use the mouse to perform a marquee action around a set of notes.
+The direction of the marquee selection determines whether notes are marked (left to
+right) or unmarked (right to left).
+
+Chord organiser panels overview
+Source: https://frettler.app/help/chord-organiser-overview.html
+
+Introduction
+
+Just as a Frettler document can contain many fretboard and tab jotter panels, it can
+also contain chord organiser panels mixed with those panels. Whereas a fretboard
+panel is configured to show a specific scale, mode or chord, and provides a
+configuration panel to change its nature, chord organisers are generic containers for
+chords - they can contain whatever chords you choose, up to a maximum of twelve.
+
+Just as the other panels can be dragged within the same or another document, so too
+can chord organiser panels. And just as a fretboard dragged or copy/pasted into
+another document, changes to show the new documents instrument and/or tuning, so too
+do chord organisers.
+
+Organiser configuration
+
+Chord organiser panels have an edit config button, like fretboard panels, but the
+only thing that can be changed is the panels title.
+
+Chord diagrams within an organiser also have an edit config button, which opens an
+edit sheet within which the chords root note and pattern can be modified.
+
+Organiser panel controls
+
+Chord organiser panels have two controls on their top right, similar to those in
+fretboard panels:
+
+The first of those controls opens the 'Add chord' dialog, from where you choose the
+root note and pattern type for the new chord:
+
+Only twelve chords can be added per organiser panel - if more are needed, create
+another chord organiser panel and place chords in that.
+
+With chord organisers, either the organiser itself or one of its chord diagrams can
+have the focus. Click the title of either to give it focus. Either can be deleted
+with the Delete key (don't forget you have Undo), and chord diagrams can be dragged
+by their title to re-arrange them within the organiser, or even be dragged into
+another organiser, in the current document or another.
+
+The second control is the notepad button, opening an editable area in which text can
+be added for the panel. And like the fretboard panel notepad, it can then be hidden
+by clicking the notepad button a second time.
+
+Organiser navigation
+
+Clicking the title of a fretboard panel gives it the focus, and keyboard up/down
+navigation moves that focus to adjacent panels. That focus can transfer to a chord
+organiser panel, or it can be forced by clicking its title.
+
+Once a chord organiser has the focus, pressing Right Arrow will move the
+focus to the first chord diagram within it. Pressing Left Arrow instead
+would move the focus to the last chord diagram. Subsequent left/right key presses
+will move the focus as you would expect amongst the diagrams.
+
+Chord diagrams may be moved to the left or right using Option-Left Arrow or Option-Right Arrow.
+
+Clicking the diagram or pressing the Space bar plays a strummed preview of the
+focused chord. The speed of the strum can be changed in the Chords tab in menu item
+“Frettler” → “Settings”. The strum will default to play from the lowest pitched
+string to the highest, but can be reversed by holding down the Option key as you
+click the chord diagram, or by pressing Option-Space bar.
+
+Organiser chord diagrams
+
+When Frettler calculates the chord voicings shown in the diagrams within a chord
+organiser, it looks at all the permutations of the chords notes across the entire
+fretboard and runs each fingering through a complex scoring algorithm, trying to
+determine the merits of each ie would it require too many fingers, is the fret span
+too large, would fingers be too contorted etc as well as ranking the permutations by
+their musical correctness. It builds a list sorted by fret and ranked by what it
+considers to be the playability of the voicing.
+
+The diagrams will default to showing what Frettler considers to be the most
+appropriate voicing at the top of the fretboard, and provides navigation controls
+within the chord diagram to enable selection of alternative voicings.
+
+By default it will filter out voicings containing inner muted strings, but if you
+want those to be shown, there is an option to include them, within the Chords tab in
+menu item “Frettler” → “Settings”.
+
+Some voicings will naturally have a leading note other than the root. That leading
+note is still a valid part of the chord, but as the chord strummed will not start
+with the root, it will have a different audible characteristic. Those voicings are
+known as inversions and are identified by a blue info symbol to their left, which
+when clicked will explain the inversion. Note that the diagrams title changes to show
+the inversion also.
+
+In the title bar of each chord diagram is a heart icon.
+
+As Frettler can calculate so many variant voicings, and you may prefer one voicing
+over another, you can choose to favourite a specific voicing, by clicking the heart
+icon. Clicking an already favourited voicing will remove that favoured state.
+Frettler will remember your favourite voicings for any instrument/tuning combo
+wherever it is used. Favourites set on a guitar in standard tuning will be different
+to favourites on a guitar with drop D tuning, because the voicings for the same chord
+will themselves be different, using the same instrument and tuning combination. Each
+time a diagram is created for that chord, it will show your favoured voicing
+immediately.
+
+There are rare chords which to be musically faithful would require more frets to be
+fingered than are possible, and for those chords it will fallback to selecting
+voicings which contain what are considered to be the most important characteristics.
+i.e. it will sacrifice notes for intervals which are considered to be less important
+than others. When it does this it will display an orange warning '!' marker next to
+the diagram, and clicking that will show which intervals have been sacrificed.
+
+Document window overview
+Source: https://frettler.app/help/document-window-overview.html
+
+Introduction
+
+Frettler is built around the macOS document model — similar to Pages. Rather than
+showing a single fretboard that resets each time the app is opened, Frettler lets you
+create documents and collect your chosen fretboards inside them.
+
+These document files become your notebooks for learning, projects, and discovery:
+collect the blues scales you want to learn, the minor chords you want to practise,
+and so on. Because Frettler uses documents, they can be moved, duplicated, shared,
+and even reverted using Time Machine.
+
+If you create two documents — one for guitar and the other for bass — you can switch
+between them and Frettler will play notes using each document’s configured
+instrument. Don’t forget to explore the macOS menu bar’s File menu.
+
+Document-level controls
+
+The controls in the top of a document window affect Frettler’s overall behaviour and
+display throughout the current document, while fretboard controls are shown per
+fretboard.
+
+From left to right, the highlighted controls are described below.
+
+Document settings
+
+Change the document’s instrument, tuning and handedness here. Fretboards and chord
+organisers follow the document settings. Each Tab Jotter keeps the instrument and
+tuning it had when you created it.
+
+Print document
+
+Print either the entire document or individual fretboards, fretboard marking groups
+or chord organisers. The current view mode (notes or intervals will be echoed by the
+print screen).
+
+Document zoom
+
+As an alternative to keyboard zoom shortcuts (Command-Plus Sign (+) or Command-Minus Sign (-)) or the applications
+menu zoom.
+
+Editing undo and redo
+
+All documents edits can be undone and redone, which is why there are so few 'Are you
+sure?' questions in Frettler, because all edits are easily undone.
+
+Play mode
+
+Frettler has three different ways of playing notes you click within fretboards:
+- Sustained play — each clicked note plays for a few seconds before fading. Multiple
+  notes can be played in quick succession to get a feel for how they sound together,
+  helping you hear the relationship between intervals.
+- Single play — click and hold to hear a note; on release, the note stops. This mode
+  lets you train your ear to a single note or interval without other notes ringing.
+- Pattern play — click the root note of a pattern and Frettler plays the notes in
+  that fretboard’s pattern along the string. For a scale, you will hear seven notes
+  (assuming you have not hidden any — see the fretboard help for hiding notes). For a
+  chord, Frettler plays the chord tones in sequence (again, assuming none are
+  hidden), then finishes with a strum of all notes. So assuming the chord is Emaj and
+  you click the E on the nut of string 6, the sequence you hear will start with that
+  E, followed by the G# on fret 4 and B on fret 7, of the same string, followed by a
+  strum of those three together.
+
+The strum is not intended to represent a specific chord voicing/fingering, as no
+fingering is determined. To hear actual voicings strummed, see chord organisers.
+
+Delete favourites
+
+Chord diagrams in Chord Organiser panels present multiple voicings per chord. Those
+voicings may be favourited, meaning next time a chord diagram is created for that
+chord (for the same instrument/tuning combo, that will be the voicing initially
+shown. The Delete Favourites button allows you to delete all favourites for the
+current document's instrument/tuning combo.
+
+The deletion of favourites is an application wide deletion and cannot be undone as it
+is not deleting favourites from the document, but from the application, which is out
+of the undo scope. Because of this you are first shown the chords having favourites,
+and have the option to cancel the deletion.
+
+Add panel
+
+Click Add Panel to add a fretboard, chord organiser or Tab Jotter. The new panel
+appears immediately after the selected panel. If no panel is selected, it goes at the
+end of the document.
+
+Give a chord organiser a title. For a Tab Jotter, enter a
+title and choose a capo position if you use one. For a fretboard, choose a scale,
+mode or chord, then select a root note and pattern. Frettler uses these choices to
+name the fretboard automatically. You can’t edit its title.
+
+Help
+
+The Help button opens Frettler’s lightweight in-app help. The macOS menu bar “Help” →
+“Frettler Help” opens the content you are reading right now in your browser.
+
+Application settings
+
+Opens Frettler’s application settings, also accessible using Command-Comma (,) or from
+menu item "Frettler" → "Settings".
+
+Editing Essentials
+Source: https://frettler.app/help/editing-essentials.html
+
+Introduction
+
+Some of Frettler's most useful features are not obvious and are not visible in its
+user interface. They are features you are already used to from applications such as
+Pages and Numbers, and might not expect to see in an app like Frettler, so it is
+worth calling them out and explaining them here.
+
+The user interface of Frettler has been designed with a minimalist approach, with
+controls on screen having collaborating features carefully woven together, in the
+fretboard panels in particular. This was done to avoid cluttering the panels with too
+many buttons and controls, so some of the less frequently used features are not up
+front, but are instead behind right click context menus.
+
+As you explore Frettler, try right clicking on buttons and areas such as the title
+clusters to find those additional options.
+
+File menu
+
+Frettler is a document based app like Pages. Just as you create documents in Pages
+for specific purposes, Frettler documents can each be tailored for a specific
+learning exercise or fretboard exploration. One document might be for exploring blues
+scales, another for pentatonic explorations. The 'File' item in Frettler's menu gives
+you access to standard macOS file related operations.
+
+From this menu you may create new Frettler documents, open documents etc as well as
+use the macOS document revision system to revert to a previous version of your
+document.
+
+Edit menu
+
+When a fretboard panel title area is clicked, that fretboard becomes the
+current/focused fretboard. Use Up Arrow and Down Arrow to move the
+current focus. That currently focused fretboard will also be the target for the
+Cut/Copy/Delete options in the Edit menu.
+
+The Select All menu command will only work for text in fretboard noteboards ie it
+will not select all fretboards.
+
+The combination of Edit menu commands Cut/Copy/Paste/Delete/Undo/Redo provides a
+powerful way to edit and manage fretboards within a document, and also across
+documents.
+
+Undo/Redo works for all changes you can make to fretboard and chord organiser panels
+as well as to the panel order and population of the document. In fact the deletion of
+favourite voicings (see 'Document Window Overview') is the only change you can make
+that is not undoable. So don't be afraid to try out all of the on screen buttons and
+controls, as you can always revert your changes with Undo.
+
+Drag and drop
+
+Fretboards, chord organisers (and the chord diagrams within them) can be moved within
+a document by dragging them by their title area and dropping them in the upper or
+lower half of another panel (which determines whether they will be moved to before or
+after the fretboard they are dropped onto).
+
+A blue line will appear confirming the drop location. The target fretboard needs to
+be close when dragging like this, so with documents having many fretboards, moving
+fretboards is easier by first collapsing panels, either individually using the
+collapse icon in their title area or by using the menubar item "Panel" → "Collapse
+All Panels".
+
+Keyboard features
+
+When you click a control within a panel (including the title as it is passive), it
+becomes the current panel and is highlighted to stand out.
+
+You can collapse and expand all three panel types. Pressing Return toggles the
+collapsed state of the focused panel. Collapsing panels allows for quicker and easier
+navigation and re-ordering of panels, using either keyboard (see below) or drag and
+drop.
+
+Move the focus to another panel using Up Arrow / Down Arrow. Jump to the first or
+last panel using Command-Up Arrow / Command-Down Arrow.
+
+Move the currently focused panel using Option-Up Arrow / Option-Down Arrow to
+move it one position.
+
+Press Delete to delete the currently focused panel, or right click its
+title and use the delete panel option.
+
+Cross-document editing
+
+Fretboards can also be dragged from one Frettler document into another. When they
+are, the original fretboard remains in the source document, and a copy is placed in
+the destination document, following the pattern described above (upper/lower half of
+a fretboard determining before/after). If the destination document does not have any
+fretboards yet, simply drop into the 'Welcome to Frettler' introductory text panel.
+
+Copy/Paste between documents also works and is a useful way of replicating
+fretboards, even when the two documents are for different instruments/tunings - the
+fretboard added will automatically be adjusted to show the same scale/chord but in
+the context of that document's instrument/tuning.
+
+Notepad text is copied across, as is the nature of the scale/chord/mode. If the
+destination document's configuration (instrument/tuning) matches that of the source
+document, then marked notes will also be copied, else they will be cleared. ie
+Frettler will retain what makes sense in the fretboard copy within the target
+document.
+
+View menu
+
+The View menu item enables switching tabbed mode on/off. When tabbed mode is on, it
+is possible to open multiple Frettler documents within the same window, and switch
+between tabs using Control-Tab. Copy/Paste of fretboards works within tabbed mode,
+just as it does within separately windowed documents, as does drag and drop.
+
+Instruments and tunings
+Source: https://frettler.app/help/instruments.html
+
+Frettler can display scales, chords, and modes — and the notes within them — across
+the fretboards of different instrument types, each of which includes multiple
+tunings. When you click a note or interval on the fretboard, Frettler plays the note
+pitch-perfect, in the octave and string position you clicked, using
+instrument-specific samples.
+
+Guitar (six-string)
+- Standard (E, A, D, G, B, E)
+- Celtic (D, A, D, G, A, D)
+- Dobro (G, B, D, G, B, D)
+- Asus4 (E, A, D, E, A, E)
+- Half-step down (Eb, Ab, Db, Gb, Bb, Eb)
+- B modal (B, F#, C#, F#, B, D#)
+- Full step down (D, G, C, F, A, D)
+- 1.5 steps down (Db, Gb, B, E, Ab, Db)
+- Two steps down (C, F, Bb, Eb, G, C)
+- Baritone (B, E, A, D, F#, B)
+- Drop D (D, A, D, G, B, E)
+- Drop C# (C#, G#, C#, F#, A#, D#)
+- Drop C (C, G, C, F, A, D)
+- Drop B (B, F#, B, E, G#, C#)
+- Drop A# (A#, F, A#, D#, G, C)
+- Drop A (A, E, A, D, F#, B)
+- Drop G# (G#, D#, G#, C#, F, A#)
+- Drop E (E, B, E, A, C#, F#)
+- Double drop D (D, A, D, G, B, D)
+- Double drop C# (C#, G#, C#, F#, A#, C#)
+- Double drop C (C, G, C, F, A, C)
+- Double drop B (B, F#, B, E, G#, B)
+- Double drop A# (Bb, F, Bb, Eb, G, Bb)
+- Double drop A (A, E, A, D, F#, A)
+- Cross note C (C, G, C, G, C, Eb)
+- Cross note D (D, A, D, F, A, D)
+- Cross note E (E, B, E, G, B, E)
+- Cross note F (F, Ab, C, F, C, F)
+- Cross note G (D, G, D, G, Bb, D)
+- Cross note A (E, A, E, A, C, E)
+- Open A (E, A, C#, E, A, E)
+- Open B (B, F#, B, F#, B, D#)
+- Open C (C, G, C, G, C, E)
+- Open D (D, A, D, F#, A, D)
+- Open E (E, B, E, G#, B, E)
+- Open F (F, A, C, F, C, F)
+- Open G (D, G, D, G, B, D)
+- Math rock (F, A, C, G, C, E)
+
+Guitar (seven-string)
+- Standard (B, E, A, D, G, B, E)
+- Drop A (A, E, A, D, G, B, E)
+- High A (E, A, D, G, B, E, A)
+- A standard (A, D, G, C, F, A, D)
+
+Banjo (five-string)
+- Standard G (G, D, G, B, D)
+- Double C (G, C, G, C, D)
+- Sawmill / Mountain minor (G, D, G, C, D)
+- Open D (F#, D, F#, A, D)
+- C tuning (G, C, G, B, D)
+
+Banjo (four-string)
+- Tenor tuning (C, G, D, A)
+- Irish tuning (G, D, A, E)
+- Chicago tuning (D, G, B, E)
+- Plectrum tuning (C, G, B, D)
+
+Bass guitar (four-string)
+- Standard (E, A, D, G)
+- Half-step down (Eb, Ab, Db, Gb)
+- Full step down (D, G, C, F)
+- 1.5 steps down (Db, Gb, B, E)
+- Two steps down (C, F, Bb, Eb)
+- Drop D (D, A, D, G)
+- Drop C# (C#, G#, C#, F#)
+- Drop C (C, G, C, F)
+- Drop B (B, F#, B, E)
+- Drop A# (Bb, F, Bb, Eb)
+- Drop A (A, E, A, D)
+
+Bass guitar (five-string)
+- Standard (B, E, A, D, G)
+- High C (E, A, D, G, C)
+- Drop A (A, E, A, D, G)
+- Whole step down (A, D, G, C, F)
+
+Mandolin
+- Standard (G, D, A, E)
+- Cross G (G, D, G, D)
+- Old-time (A, D, A, E)
+- Fiddle cross (A, E, A, E)
+- Open G (G, D, G, B)
+- Open D (D, A, D, F#)
+- Open A (A, E, A, C#)
+- Lowered F (F, C, G, D)
+- Lowered E (E, B, F#, C#)
+
+Ukulele
+- Standard (G, C, E, A)
+- Baritone (D, G, B, E)
+- Open G (G, B, D, G)
+- Open A (A, C, E, A)
+- Open D (D, A, D, F#)
+- Open C (C, G, C, E)
+- Low A (A, C, E, A)
+- Low G (G, C, E, A)
+- D tuning (A, D, F#, B)
+- Slack key D (D, A, D, A)
+
+Is your favourite tuning missing? Drop us a line and we’ll add it to the next release
+of Frettler:
+
+hello@frettler.app
+
+Keyboard mappings
+Source: https://frettler.app/help/keyboard-mappings.html
+
+These are Frettler’s default shortcuts. A key can have different effects depending on
+what has focus. For example, Option-Up Arrow moves a panel up the document, but in the Tab Jotter
+grid it moves a fret number to the string above.
+To change a shortcut marked Customisable, open Frettler → Settings → Keyboard.
+Changes apply across documents and wherever the same action is used. For example,
+changing Preview / play selection changes the playback key in Tab Jotters, chord
+organisers and Scale Harmony.
+⌘ Command  ⌥ Option  ⇧ Shift  ⌃ Control  ⇥ Tab  ↩ Return  ⌤ Keypad Enter  ⎋ Escape  ␣ Space  ⌫ Delete  ⌦ Forward Delete
+
+General
+
+Documents and windows
+
+- Command-N — Create a new document.
+- Command-O — Open an existing document.
+- Command-S — Save the document. If you’re working on the example document, choose where to
+  save your own copy.
+- Command-P — Print the document or save it as a PDF.
+- Command-W — Close the current window or document tab.
+- Command-Comma (,) — Open Frettler Settings.
+- Command-Q — Quit Frettler.
+
+Zoom and editing
+
+- Command-Plus Sign (+) / Command-Minus Sign (-) — Zoom in or out.
+- Command-0 — Return to actual size (100%).
+- Command-Z / Shift-Command-Z — Undo or redo a change.
+- Command-X / Command-C — Cut or copy the focused panel, selected chord diagrams, tab columns or
+  text.
+- Command-V — Paste the clipboard contents where the current selection allows.
+- Command-A — Select all text, chord diagrams or tab columns, depending on focus. Panels can
+  only be selected individually.
+
+Panels
+
+Click a panel title to give the panel focus. If you’re editing a tab, working with
+chord diagrams or typing in a notepad, press Shift-Esc to return to the panel first.
+
+- Up Arrow / Down Arrow — Focus the previous or next panel and bring it into view. Collapsed panels
+  are included.
+- Command-Up Arrow / Command-Down Arrow — Focus the first or last panel.
+- Option-Up Arrow / Option-Down Arrow (customisable) — Move the focused panel up or down one place.
+- Return / Enter (customisable) — Expand or collapse the focused panel.
+- Tab — Open the panel’s notepad and move into it.
+- Right Arrow — Enter the editor of an expanded Tab Jotter or focus the first diagram in an
+  expanded chord organiser.
+- Left Arrow — Focus the last diagram in an expanded chord organiser.
+- Esc / Shift-Esc — Deselect the panel. With no panel selected, Add Panel places the
+  next panel at the end of the document.
+- Delete — Delete the focused panel and its contents. Press Command-Z to undo.
+
+Tab Jotter
+
+With the Tab Jotter panel selected and expanded, press Right Arrow to enter the grid.
+
+Moving and selecting
+
+- Left Arrow / Right Arrow — Move one column left or right. With a range selected, go to its left or
+  right edge.
+- Up Arrow / Down Arrow — Move between strings and the annotation rows above and below them.
+- Command-Left Arrow / Command-Right Arrow — Jump to the first column or the last column containing a fret number or
+  X.
+- Shift-Left Arrow / Shift-Right Arrow — Extend or reduce the selection one column at a time.
+- Shift-Command-Left Arrow / Shift-Command-Right Arrow — Extend the selection to the start or end of the tab.
+- Shift-click — Extend the selection to the column you click.
+- Command-A — Select all columns.
+- Option-Shift-Left Arrow / Option-Shift-Right Arrow (customisable) — Slide a selected range one column left or right. The
+  music stays where it is.
+
+Editing
+
+- 0–9 / X — Start entering a fret number or mark a muted string. Use 0 for an open
+  string.
+- Return / Enter — Edit the current cell or confirm your entry. In an annotation row
+  you can also start typing directly.
+- Command-click — Click a fret on the linked fretboard to add or replace a note in the
+  current column. Command-click the same fret again to remove it.
+- Option-Up Arrow / Option-Down Arrow (customisable) — Move a fret number to an empty cell on the adjacent string
+  in the same column.
+- Option-Left Arrow / Option-Right Arrow (customisable) — Move the selected columns and their contents one place
+  left or right.
+- Command-X / Command-C — Cut or copy the selected columns.
+- Command-V — Paste after a single column or replace the selected range.
+- Delete — Clear the current cell if one column is selected. With several columns
+  selected, delete those columns and close the gap.
+- Fn-Delete / Forward Delete — Delete whole columns, even when only one is selected. On a full-size keyboard, use the Forward Delete key.
+
+Playback and leaving the editor
+
+- Space bar (customisable) — Preview one column or play just the selected range. During
+  playback, pause or resume.
+- Command-Return / Command-Enter (customisable) — Play from the cursor to the end, even with a
+  range selected. With no column focused, start at the beginning. Press again to
+  pause or resume.
+- Esc — Close a chord popover, cancel a cell edit, stop playback and restore the
+  starting selection, or reduce a range to its starting cell. Focus stays in the
+  grid.
+- Shift-Esc — Leave the grid and return to the panel. This cancels any unfinished cell
+  edit and stops playback.
+
+Chord Organiser
+
+In an expanded chord organiser, press Right Arrow to start at the first diagram or Left Arrow to start
+at the last.
+
+Selecting diagrams
+
+- Left Arrow / Right Arrow — Focus the previous or next diagram.
+- Command-Left Arrow / Command-Right Arrow — Jump to the first or last diagram.
+- Shift-Left Arrow / Shift-Right Arrow — Extend or reduce the selection by one diagram.
+- Shift-Command-Left Arrow / Shift-Command-Right Arrow — Extend the selection to the first or last diagram.
+- Shift-click — Select a range of diagrams up to the one you click.
+- Command-click — Add a diagram to the selection or remove it.
+- Command-A — With a diagram focused, select all diagrams in this organiser.
+
+Playing and editing
+
+- Space bar (customisable) — Strum the focused chord or play the selected diagrams in
+  order.
+- Option-Space bar (customisable) — Reverse the direction of each strum. The chords play in the
+  same order.
+- Option-click — Strum the diagram you click in reverse.
+- Option-Left Arrow / Option-Right Arrow (customisable) — Move the selected diagrams one place left or right.
+- Command-X / Command-C / Command-V — Cut, copy or paste chord diagrams.
+- Delete — Delete the selected diagrams.
+- Esc — Stop a playing sequence. When stopped, reduce a multiple selection to the
+  focused diagram.
+- Shift-Esc — Stop playback and return focus to the organiser panel.
+
+Fretboard
+
+- Esc — Cancel a marquee selection while dragging.
+- Option-click Replay — Reverse the direction of the last marquee sequence for this replay
+  only. If reverse playback is already on, play it forwards once.
+
+Scale Harmony
+
+These shortcuts apply while the Scale Harmony sheet is open, including when you’re
+using the Circle of Fifths.
+
+- Up Arrow / Down Arrow — Move through the chord list.
+- Space bar (customisable) — Preview the selected chord if a playable voicing is
+  available.
+- Option-Space bar (customisable) — Preview the chord with the strum reversed.
+- Esc — Close the sheet.
+
+Notepads
+
+- Tab — With a panel focused, show its notepad and start editing.
+- Command-A — Select all the text in the notepad.
+- Command-X / Command-C / Command-V — Cut, copy or paste text.
+- Return — Start a new line. Put chord names on their own line above the lyrics.
+- Esc — Dismiss a chord diagram popover. Focus stays in the notepad.
+- Shift-Esc — Finish editing and return focus to the panel.
+
+Help, settings and dialogues
+
+- Control-click — Open a context menu. Choose Quick Help where available.
+- Esc — Close Quick Help or the built-in Help window, cancel shortcut recording or
+  cancel a dialogue that offers Cancel.
+- Return / Enter — Activate the default button in a dialogue, such as Create or
+  Apply.
+- Option — Hold Option while opening the Help menu to reveal Diagnostics Log.
+- Esc in the trial offer — On the initial offer, activate Quit Frettler. After the
+  trial expires, continue in read-only mode.
+
+Frettler Settings
+Source: https://frettler.app/help/frettler-settings.html
+
+Introduction
+
+While each fretboard has controls within it which determine the characteristics of
+just that fretboard, and each document has document wide configuration (instrument,
+tuning and handedness) which apply to all of the fretboards within it, Frettler has
+application wide settings, found in menubar item “Frettler” -> “Settings”.
+
+Settings are divided into tabs:
+- General - Miscellaneous settings
+- Documents - Settings which affect document level functionality
+- Instruments - Settings for Frettlers supported instruments
+- Fretboards - Settings which affect fretboard level functionality
+- Chords - Chord diagrams, voicings and strumming
+- Keyboard - Keyboard shortcuts and bindings
+- Support - Help related
+
+General
+
+On first installation, Frettler presents an introductory welcome page, offering to
+create a new document, open an existing one, or open the inbuilt example document.
+That welcome page can be set to not re-appear on future application launch, but
+should you wish to have it re-appear, the option is here.
+
+Frettler uses graphics and audio resources from third parties, all of which are
+freely available with permissive licenses. Full attribution, links to the sources and
+their licenses can be found in the 'Credits'.
+
+The change log detailing Frettler enhancements and improvements, release by release,
+can be found under 'Changes'.
+
+Documents
+
+When creating a new document, you are prompted for instrument, tuning and handedness,
+with the latter defaulting to right-handed, favouring the majority of players. If you
+are in the minority, set the default to be left-handed here.
+
+The play mode when clicking fretboard notes has three settings, sustained, single or
+pattern run. The default mode for new documents can be set in this tab. The play mode
+can be changed within the document at any time once it has at least one fretboard.
+
+Instruments
+
+The characteristics of the various Frettler instrument types can be customised in
+this section.
+
+When a note is played in a fretboard panel or a chord diagram is strummed in a chord
+organiser, Frettler will use a sampled instrument, chosen in this settings page, for
+the document's instrument. You can choose from 'Basic' samples which are macOS
+provided MIDI samples, or one of the alternative real instrument samples built in to
+Frettler. The Basic samples will have a more consistent and uniform sound, and the
+real samples, while sounding more authentic, may have subtle variations in attack,
+sustain and decay between notes.
+
+When selecting a sample for an instrument, the samples best suited to the instrument
+family are highlighted with an asterisk. You have the freedom to choose a non
+highlighted sample if you wish, but samples from a different instrument family may
+not sound ideal due to the pitch range of the sample and the tuning characteristics
+of the document's instrument.
+
+Guitar
+- Basic Guitar
+- Electric Guitar - Clean
+- Electric Guitar - Clean
+- Electric Guitar - Jazz
+- Electric Guitar - Hollowbody
+- Spanish Classical Guitar
+- Steel String Acoustic Guitar
+
+Bass Guitar
+- Basic Bass Guitar
+- Electric Bass
+
+Banjo
+- Basic Banjo
+- Banjo
+
+Mandolin
+- Basic Mandolin
+- Mandolin
+
+Ukulele
+- Basic Ukulele
+- Ukulele
+
+This section also gives you control over the default maximum number of frets Frettler
+uses for each instrument type. That means fretboards can better reflect the
+instruments you actually play, whether your guitar stops at 22 frets, your mandolin
+has a shorter fingerboard, or your ukulele has a more compact range.
+
+Use the sliders to choose the fret limit that best matches each of your own
+instruments. Frettler will then use those values whenever it display a fretboard in a
+document of that instrument type. Sliders shown in grey indicate instruments using
+Frettler’s built-in defaults, while blue sliders indicate an instrument is using a
+default override.
+
+Fretboards
+
+Highlight notes on hover - in fretboard panels, the default behaviour is to highlight
+the notes on the fretboard with a transient blue halo, when you hover over that
+note's chip in the fretboard header bar, or hover over a string control on the left
+of the fretboard (in which case all notes on that string are haloed). This feature is
+to help you focus on notes or strings, allowing you to see the wood for the trees,
+but if you instead find it distracting, you can switch it off here.
+
+Background - choose here which wood graphic you would like for all fretboards in all
+documents. The choice you make is seen immediately in any open documents, so you can
+see the effect straight away if you have open documents, but a preview is also shown
+in the dialog.
+
+Note colours - depending on the background you choose, you may like to choose
+darker/lighter or subdued/vibrant colours for the notes and intervals shown in
+fretboards. Again, your selection is instantly applied to open documents and a
+preview is provided in the settings dialog.
+
+The two Mono themes provide monochrome colouring for those who prefer uniform note
+colouring.
+
+Chords
+
+Diagram appearance - by default in dark mode, the background is dark, in light mode
+it is light. Here you have the choice of that system default, or you can choose light
+or dark regardless of system light/dark mode.
+
+Strum speed - when you press the Space bar with a chord voicing diagram selected, or
+if you click it, Frettler will play that voicing, string by string as a strum. The
+speed of that strum is set here.
+
+Stereo strums - when chord diagrams in a chord organiser are strummed, the audio can
+if you prefer, sweep from left to right channels, bass strings on the left across to
+treble strings on the right.
+
+Always right handed - the chord voicing diagrams will by default display their
+strings using the orientation of the document instruments handedness. So if the
+instrument is right handed, string six will be on the far left, but if left handed,
+it will be on the right. If as a left handed player you prefer to see these chord
+diagrams in a right handed orientation, set the option here.
+
+Include muted interior strings - Frettler will filter out chord voicings having
+interior muted strings, regarding them as not ideal. Allowing them with this setting
+will include them in the list of candidate voicings, but they will always be ranked
+last and may still not make the cut.
+
+Include inversions - chord voicings that do not lead from the bass with the root note
+(aka inversions) are shown by default, but if you wish to only see voicings leading
+with the root in the bass, switch off inversions here.
+
+Include voicings with omitted notes - by default, when Frettler calculates and shows
+voicings for a chord, depending on the chord type, it will allow certain intervals to
+be omitted from voicings. Which intervals can be omitted vary, because certain chords
+can still be 'carried' without those intervals, makes the fingering playable, and
+omitting them allows for more voicing permutations to be shown. Switch off this
+feature if you only want to see voicings which include all of a chords intervals, but
+be warned, there are some chord types which when fully realised, are unplayable due
+to the number of frettings required, and Frettler may not be able to show any
+voicings for at all.
+
+Keyboard
+
+Each row shows its current binding and its default. Click the current binding, then
+press the key combination you want to use. Modifier keys such as Option or
+Command are recorded together with the main key. Press Esc, or click 'Cancel',
+to abandon recording.
+
+Click 'Default' to restore that action’s original binding. This button is unavailable
+when the action already uses its default. If another action now occupies that
+binding, change the other action first. Frettler reports conflicts without replacing
+either assignment.
+
+Changes take effect across open documents and are saved on this Mac. Text editing and
+dialogs retain their normal keyboard behaviour.
+
+A system-wide shortcut claimed by macOS or another application may prevent Frettler
+receiving your chosen keys. If a binding appears correct but does nothing, check for
+such a conflict or record a different combination.
+The Keyboard mappings guide marks the shortcuts you can change as Customisable.
+Panels: https://frettler.app/help/keyboard-mappings.html#panels
+Tab Jotter: https://frettler.app/help/keyboard-mappings.html#tab-jotter
+Chord Organiser: https://frettler.app/help/keyboard-mappings.html#chord-organiser
+Scale Harmony: https://frettler.app/help/keyboard-mappings.html#scale-harmony
+
+Support
+
+A link to this website is provided within this tab.
+
+Frettler Tutorials
+Source: https://frettler.app/tutorials.html
+
+See Frettler in action with short video tutorials on YouTube.
+
+Getting started with fretboard panels
+
+Introduction to Frettler
+
+Meet Frettler’s document-based workspace for exploring scales, modes and chords on
+fretted instruments.
+
+https://www.youtube.com/watch?v=dt-b5CLMYTg
+Chord organiser panels
+
+Chord organisers
+
+Take a closer look at chord organisers and how they bring chord diagrams and voicings
+together in your workspace.
+
+https://www.youtube.com/watch?v=47Gc9iB1UFI
+Chord organiser panels
+
+Chord organiser navigation and favourites
+
+How to make the most of Frettler keyboard navigations available for managing,
+favouriting and previewing voicings in chord organisers.
+
+https://www.youtube.com/watch?v=NP4lZmOFD-Q
+Fretboard panel features
+
+Fretboard filtering
+
+Note and string filtering in fretboard panels for focused practice
+
+https://www.youtube.com/watch?v=n1vuzfPAkjc
+Fretboard panel features
+
+Fretboard marking
+
+Marking notes on a fretboard allows you to focus on patterns and sequences
+
+https://www.youtube.com/watch?v=oxT2B7LvrWw
+Fretboard panel features
+
+Fretboard marquee selection
+
+Fretboard marquee selection for play and marking
+
+https://www.youtube.com/watch?v=sFMQhso2OZw
+Looking for a particular control or setting? The Frettler User Guide provides written
+reference material alongside these tutorials.
+
+Additional feature details
 
 Favourite chord voicings
 Source: https://frettler.app/help/chord-organiser-overview.html
@@ -31,7 +1775,7 @@ Source: https://frettler.app/help/frettler-settings.html
 
 The Keyboard tab in Frettler Settings shows supported actions and their
 current bindings. Click a binding and press the desired key combination
-to record a replacement. Escape or Cancel abandons recording; Default
+to record a replacement. Esc or Cancel abandons recording; Default
 restores that action's original shortcut. Conflicts with another Frettler
 action are reported without replacing either assignment. Changes take
 effect across open documents and persist locally. macOS or another app
@@ -44,9 +1788,9 @@ current bindings for supported configurable actions.
 Collapsible panels and panel navigation
 Source: https://frettler.app/help/document-window-overview.html
 
-Both fretboards and chord organisers can be collapsed to a compact header.
+Fretboards, chord organisers and Tab Jotters can be collapsed to a compact header.
 Use the collapse/expand icon, double-click anywhere in the title area,
-or press Return/Enter with the panel focused. The collapsed state is saved
+or press Return / Enter with the panel focused. The collapsed state is saved
 and restored with the document; changing instrument or tuning does not
 automatically expand a collapsed panel. Collapsing removes the panel's
 main contents from the view and reduces rendering work.
@@ -57,19 +1801,19 @@ note filters. Expanding restores the original interactive presentation.
 Chord organiser headers summarise their diagrams with chord-title chips;
 when expanded, these chips can focus their corresponding diagrams.
 
-Click a panel title to focus it. By default, Up/Down focus the previous
+Click a panel title to focus it. By default, Up Arrow / Down Arrow focus the previous
 or next panel and bring its header into view, positioned at the top when
-space permits. Command-Up/Down focus and reveal the first/last panel.
-Option-Up/Down move the focused panel within the document. Panels can also
+space permits. Command-Up Arrow / Command-Down Arrow focus and reveal the first/last panel.
+Option-Up Arrow / Option-Down Arrow move the focused panel within the document. Panels can also
 be reordered by dragging their title areas; a blue insertion line shows
 the destination. These actions include collapsed panels. Panel menu
 commands provide equivalents for panel operations.
 
-In an expanded chord organiser, Left/Right move chord focus and
-Option-Left/Right reorder the focused chord. Space strums the focused
-chord; Option-Space strums it in reverse. Escape returns focus to the
-organiser. These configurable shortcuts use their current user bindings
-when changed in Settings.
+In an expanded chord organiser, Left Arrow / Right Arrow move chord focus and
+Option-Left Arrow / Option-Right Arrow reorder the focused chord. Space bar strums the focused
+chord; Option-Space bar strums it in reverse. Shift-Esc returns focus to the
+organiser. You can customise the movement and strum bindings in Settings.
+The navigation and focus keys are fixed.
 
 Printing
 Source: https://frettler.app/help/editing-essentials.html
@@ -85,7 +1829,7 @@ filters. Groups with no visible marked notes are skipped. Hidden string
 notes stay hidden, while the string itself remains drawn. Full panel
 notepad text is included. Portrait has its own layout; scaling is applied.
 
-Chord organisers print the displayed voicings, their inversion titles,
+Tab Jotters print as tablature. Chord organisers print the displayed voicings, their inversion titles,
 chord notes, voicing numbers, barres and favourite status. Trial output
 has an unavoidable trial watermark; Frettler Pro output has no trial
 watermark.
@@ -130,1892 +1874,257 @@ two operations. Option is not used to switch marking/unmarking. Marking
 is unavailable in the focused "View marked notes" mode; leaving that view
 restores marking if it was enabled before entering it.
 
-Frettler – Guitar Scales & Chords Companion
-
-Frettler - the interactive fretboard explorer and notebook
-
-Frettler is a macOS application dedicated to enabling players of fretted
-instruments to visualise, experiment, and explore scales, modes and
-chords using a document-based canvas.
-
-Think of Frettler as Pages, not for text but for fretboards.
-
-Frettler isn’t just a scale and chord library - it’s a persistent,
-document-based workspace designed by a player, for players. Whether you
-are composing a complex jazz piece, teaching a student, or exploring a
-new tuning on your banjo, Frettler organises your theory explorations
-into easily read, playable, shareable and saveable documents.
-
-Explore scales, modes and chords in a persistent, document-based macOS
-workspace.
-
-Supporting guitar, bass guitar, mandolin, banjo and ukulele , each document you create can show multiple scales, chords and modes for the document’s chosen instrument, and each instrument type supports multiple possible tunings.
-
-The roadmap for future Frettler enhancements is brimming with features.
-If you have suggestions for features or improvements, need support or
-advice, contact us at:
-
-hello@frettler.app
-
-What you can do with Frettler
-
--   Build visual music documents from fretboards, scales, modes, chords
-    and chord organisers, all arranged on a flexible document canvas
-
--   Switch instruments, tunings or handedness at any time and watch
-    every fretboard and chord panel adapt to the new context
-
--   Keep separate documents for lessons, songs, theory explorations,
-    practice routines, alternate tunings or ideas you want to return to
-    later
-
--   Listen to notes, scale patterns, modes and strummed chords with
-    pitch-perfect, instrument-specific playback as you explore the
-    fretboard
-
--   Drag a marquee over visible fretboard notes to hear a strummed
-    sequence, then replay it, reverse it, or filter out notes to compare
-    how the remaining notes sound together
-
--   Mark or unmark several fretboard notes at once with directional
-    marquee selection
-
--   Print fretboards, marked groups and chord organisers in clear,
-    colour vector layouts, or save the output as a PDF
-
--   Focus your learning by showing notes, intervals, marked notes, or
-    only the parts of a pattern you want to study right now
-
--   Highlight important notes and intervals, add your own panel notes,
-    and capture teaching points, discoveries, reminders and practice
-    ideas
-
--   Rearrange, duplicate, copy and move musical ideas freely, both
-    within a single Frettler document and between different documents
-
--   Personalise the look of your workspace with fretboard backgrounds
-    and note colour themes, making documents clearer and more enjoyable
-    to use
-
-Frettler is a product of Efford Studio Limited
-
-Efford Studio Limited is an independent UK software studio focused on
-thoughtfully crafted tools for musicians and creatives.
-
-Frettler Changelog
+Changelog
 Source: https://frettler.app/changelog.html
 
-Release notes are listed newest first and may include additional details
-and screenshots. The homepage summarises only the latest release.
+New features, improvements and fixes in Frettler, with the newest release first.
 
-Version 1.4.0 — latest release
+https://frettler.app/changelog.html#release-1-6-0
+Version 1.6.0
+
+20 December 2026 Latest release
+
+A major release with the addition of new Tab Jotter panels, chord annotations in all
+notepads and the introduction of a Circle of Fifths view in the Scale Harmony sheet.
+
+Tab Jotter panels
+- Frettler now has a third panel type, Tab Jotter, which displays an editable
+  tablature pane which scrolls horizontally. In that tab pane you can place fret
+  numbers on the strings, and then have Frettler play the tab for you, with a
+  variable BPM slider to control the speed.
+- Capo placement is supported in Tab Jotter panels, with the capo position selectable
+  at panel creation time, and changeable within the panel modification dialog.
+- Each Tab Jotter retains the instrument and tuning used by the document when it was
+  created. Unlike Fretboards and Chord Organisers, it does not follow later changes
+  to the document’s instrument or tuning, as these could change the meaning of its
+  recorded string and fret positions.
+- The linked fretboard shows the selected column or range. You can also show all
+  notes used in the tab or hide the fretboard.
+- Click a fret on the fretboard panel beneath the tab editor to hear a preview of the
+  note, and ⌘-click that fret to add it to the current column in the editor
+  (unless it was already in the column, in which case it is removed).
+
+Circle of Fifths added to Scale Harmony page
+- Scale Harmony displays the chords derived from a seven-note scale on the Circle of
+  Fifths. Select a chord and press ␣ to hear it.
+- Use the compass to place C or the scale root at the top of the circle.
+
+Chord annotations in all panel notepads
+- If a notepad's text is laid out for a song lyric, any line having only the names of
+  chords will highlight each chord using the root notes colour, and is clickable for
+  audio strum preview.
+- Hover over a highlighted chord in a notepad to reveal a popover fingering diagram.
+- Major chords in that annotation may be labelled without 'maj' for convenience, as
+  pasting in such lyrics from online resources may use simply the root note for major
+  chords.
+- Put instructions on a chord line in parentheses so that Frettler recognises the
+  chords.
+
+Chord organisers now allow for multiple selection of chord diagrams
+- ⇧-click a diagram to select the range from the focused diagram to the one you click.
+- ⌘-click a diagram to add it to or remove it from the selection.
+- When multiple diagrams are selected pressing ␣ (the default strum shortcut)
+  will play each in turn.
+- Multiple diagrams may be moved with ⌥← or ⌥→.
+- Multiple diagrams may be deleted together.
+
+Primary focus colour is selectable in Settings
+- The colour used to show the Tab Jotter's current column and a ranged selection of
+  columns, as well as the focus colour for diagrams in the Chord Organiser, is now
+  selectable in Frettler's Settings panel.
+
+Quick Help
+- Right-click controls and panels in Frettler and use the 'Quick Help' menu option to
+  open a popover offering help about that specific part of Frettler.
+
+Document opening view improved
+- On opening a document, the document window now appears with the last chosen size
+  immediately, rather than first appearing as a smaller window before resizing.
+
+Finder file selection no longer appears behind the welcome page
+- When the Welcome page is set to show when Frettler first starts, there is no longer
+  an inaccessible Finder shown behind it.
+
+https://frettler.app/changelog.html#release-1-5-0
+Version 1.5.0
+
+25 October 2026
+
+Huge improvements to the audio samples used and the note and strum playbacks.
+
+Instrument sounds
+- Stereo strums. Audio strum of chord diagrams now supports stereo panning, enabled
+  in Settings -> Chords
+- Authentic Instrument Samples.Frettler now contains real instrument samples for
+  audio playback, accessible from Settings -> Instruments:
+
+Improvements and fixes
+- Fixed undo of chord diagram modifications.
+- Integral change log in Settings -> General -> Changes
+- Attributions for audio samples and graphics added to Settings -> General -> Credits
+- Sizing of unresolvable chord diagrams fixed
+- Welcome sheet iconography fixes.
+- Factory reset option for fretboard panels added to the fretboard panel title's
+  context menu.
+
 https://frettler.app/changelog.html#release-1-4-0
+Version 1.4.0
 
-- Collapsible fretboard and chord organiser panels make larger documents
-  easier to scan and rearrange.
-- Keyboard panel navigation includes shortcuts for moving panels and
-  opening or collapsing them.
-- Favourite chord voicings are saved for each chord, instrument and tuning.
-  Available favourites are used when creating diagrams or changing their
+9 October 2026
+
+More ways to organise and navigate your workspace and favour preferred chord
+voicings, with multiple usability enhancements.
+
+Workspace and navigation
+- Collapsible panels. Collapse fretboards and chord organisers to keep larger
+  documents easy to scan and rearrange. Their contents remain available when you
+  reopen them.
+- Keyboard panel navigation. Navigate between panels using the keyboard, with
+  shortcuts for moving panels and opening or collapsing them.
+
+Chords and voicings
+- Favourite voicings. Save a preferred voicing for a chord, instrument and tuning.
+  Frettler uses an available favourite when you create a chord diagram or change its
   chord, including diagrams created from the Scale Harmony sheet.
-- Chord organiser diagrams identify inversions, showing the bass note in
-  slash-chord titles and explaining the inversion in an information popover.
-- Chords settings let users include or exclude inversions and voicings with
-  omitted chord notes. Unavailable favourites remain stored.
-- Option-clicking a chord diagram reverses its strum direction.
-- Print scaling and portrait layouts have been fixed.
-- Banjo chord diagrams respect the shortened fifth string.
-- Chord voicing calculations have been further improved.
+- Chord inversions. Chord organiser diagrams identify inversions, with slash-chord
+  titles showing the bass note and an information popover explaining the inversion.
+- Voicing preferences. New Chords settings let you include or exclude inversions and
+  voicings with omitted chord notes. A saved favourite remains stored if these
+  settings make it unavailable.
+- Reverse strumming. Hold ⌥ while clicking a chord diagram to reverse the
+  direction of its strum.
 
-Frettler Pro – One-Time Purchase
+Improvements and fixes
+- Fixed print scaling so the selected scale is applied correctly.
+- Fixed portrait printing to use a layout suited to the page orientation.
+- Corrected banjo chord diagrams to respect the shortened fifth string.
+- Further improvements to chord voicing calculations.
 
-Unlock Frettler Pro
+https://frettler.app/changelog.html#release-1-3-0
+Version 1.3.0
 
-Unlock Frettler Pro with a one-time purchase on the Mac App Store.
+21 September 2026
 
-Explore the complete collection of scales, modes, chords and tunings,
-create richly interactive fretboards and chord organisers, and save your
-work in reusable Frettler documents.
+New - Marquees
+- Support added to allow selection of multiple notes for Play and Marking, using
+  marquee selection with mouse or trackpad.
 
-There are no monthly or annual subscriptions, and Family Sharing is
-supported.
+New - Print support
+- It is now possible to print a document's fretboards and chord organisers.
 
-Why Go Pro?
+https://frettler.app/changelog.html#release-1-2-0
+Version 1.2.0
 
-Frettler began as a personal project for exploring the guitar through
-clear visualisation, practical music theory and interactive sound.
+16 August 2026
 
-With Frettler Pro, you can combine multiple scale, mode and chord
-fretboards within reusable documents, create chord organisers, explore
-different tunings and build a personal library that supports your
-playing, learning and songwriting.
+Improvements and fixes
+- New fretboard theme
+- New note colour theme
+- Fixed Example document (opened from 'Welcome to Frettler')
 
-Your purchase unlocks the complete current feature set while also
-supporting the continued development of Frettler.
+https://frettler.app/changelog.html#release-1-1-0
+Version 1.1.0
 
-When you go Pro, you’re getting more than just the current feature set —
-you’re also supporting ongoing development and helping to shape where
-Frettler goes next.
+23 July 2026
 
-What You Get with Frettler Pro
+Rebranded as 'Frettler' to avoid brand confusion.
 
--   Create fretboards using all 14 scale types, 9 modes and 44 chord
-    types currently included with Frettler.
+https://frettler.app/changelog.html#release-1-0-0
+Version 1.0.0
 
--   Use the complete collection of instrument tunings.
+12 July 2026
 
--   Create and save documents containing multiple fretboards and chord
-    organisers.
-
--   Explore patterns interactively with note marking, interval display
-    and audio playback.
-
--   Receive bug fixes, performance improvements and refinements to
-    existing features at no additional cost.
-
--   Benefit from future additions to the existing scale, mode, chord and
-    tuning collections.
-
-There are no subscriptions — just a straightforward, one-time purchase
-on the Mac App Store.
-
-Occasionally, substantial new modules may be available separately. If
-that happens, they’ll be clearly labelled and entirely optional — you’ll
-always keep what you’ve already unlocked.
-
-How to Purchase
-
-Frettler is available from the Mac App Store. Download Frettler, then
-unlock Frettler Pro from within the app with a one-time purchase.
-
-No monthly or annual subscription is required, and Family Sharing is
-enabled.
-
-Download Frettler free from the Mac App Store, then unlock Frettler Pro
-with a one-time in-app purchase.
-
-Feedback
-
-If you have suggestions for improvements or new features, we’d love to
-hear from you. Feedback from guitarists will help shape future Frettler
-improvements.
-
-Email us at: hello@frettler.app
-
-Frettler User Guide
-
-Frettler User Guide
-
-This section collects short guides to key parts of Frettler. Each topic
-focuses on a specific scenario or feature, with a screenshot showing
-what you can expect to see in the app.
-
--   Getting started Creating your first document and fretboard
-
--   Editing essentials Pro tips for editing in Frettler
-
--   Document window overview An overview of the controls within the
-    document window
-
--   Fretboard panels overview An overview of the controls within
-    fretboard panels
-
--   Chord organiser panels overview An overview of the controls within
-    chord organiser panels
-
--   Instruments and tunings An overview of the instruments Frettler
-    supports
-
--   Marquee play and replay Play a selection of visible fretboard notes
-    and replay it with different filters or in reverse
-
--   Printing Print fretboards, marked groups and chord organisers, or
-    save them as a PDF using the macOS print dialogue
-
--   Settings Application wide settings within Frettler
-
-Getting Started with Frettler
-
-Getting started
-
-When you create a new document in Frettler, you’ll be asked to select an
-instrument type, its tuning, and whether you are right- or left-handed.
-
-The initial document settings dialog presented on creating a new
-document
-
--   Select an instrument from: Guitar Guitar (Seven String) Banjo Banjo
-    (Four String) Bass Guitar Bass Guitar (Five String) Bass Guitar (Six
-    String) Mandolin Ukulele
-
--   Guitar
-
--   Guitar (Seven String)
-
--   Banjo
-
--   Banjo (Four String)
-
--   Bass Guitar
-
--   Bass Guitar (Five String)
-
--   Bass Guitar (Six String)
-
--   Mandolin
-
--   Ukulele
-
--   Select a tuning for that instrument - Frettler comes with multiple
-    instrument-specific tunings. Note that in the free version of
-    Frettler, the choice of tuning is limited to the standard tuning for
-    the selected instrument.
-
--   By default, all fretboards are for right-handed players, with the
-    nut end on the left. Select “Left-handed” in the document’s settings
-    and all its fretboards will display with the nut end on the right.
-
--   The defaulting to right-handed at document creation time can be
-    changed to left-handed in menubar Frettler -> Settings, Documents
-    tab.
-
-The instrument/tuning/handedness selections made when the document is
-created will determine the appearance and layout of all fretboards
-created within it, and will be re-applied when the document is reloaded.
-The selections made are summarised in the top left of the document
-window.
-
-Document title showing instrument and tuning
-
-However, you can change any of these choices later using the controls
-icon to the right of the instrument/tuning title at the top of the
-document. When you click “Apply”, all fretboards and chord organisers in
-the document update to match the new settings. For example: start with
-guitar, standard tuning, right-handed — then switch to a left-handed
-bass guitar with Drop D tuning, and all panels adjust automatically.
-
-Once you have made that selection and clicked “Apply”, you will be
-presented with your new but still empty document. Add a fretboard or
-chord organiser panel using the buttons in the new document welcome page
-or use the ‘Add Panel’ button in the top right of the document:
-
-Document controls showing “Add Panel”
-
-Selecting “Add Chord Organiser” will simply prompt you for the new
-panels title, whereas “Add Fretboard” will open the fretboard config
-dialog:
-
-Add fretboard dialog
-
--   Select your fretboard’s “Content type” from Scale, Mode or Chord.
-
--   Select the root note (P1) for the chosen content type.
-
--   Select the pattern to be used for this fretboard.
-
-For the “Scale” content type, the available patterns are:
-
--   Major
-
--   Minor
-
--   Melodic Minor
-
--   Harmonic Minor
-
--   Hungarian Major
-
--   Hungarian Minor
-
--   Byzantine
-
--   Major Pentatonic
-
--   Minor Pentatonic
-
--   Major Blues
-
--   Minor Blues
-
--   Bebop Major
-
--   Bebop Dominant
-
--   Whole Tone
-
--   Diminished (Half-Whole)
-
--   Diminished (Whole-Half)
-
--   Chromatic (all 12 notes)
-
-For the “Mode” content type, the available patterns are:
-
--   Ionian
-
--   Dorian
-
--   Dorian♭2
-
--   Phrygian
-
--   Phrygian Dominant
-
--   Lydian
-
--   Lydian Dominant
-
--   Lydian Augmented
-
--   Mixolydian
-
--   Mixolydian ♭6
-
--   Aeolian
-
--   Locrian
-
--   Locrian
-
--   Locrian ♯2
-
--   Altered (Super Locrian)
-
-For the “Chord” content type, the available patterns are:
-
--   maj
-
--   m
-
--   dim
-
--   aug
-
--   5
-
--   sus2
-
--   sus4
-
--   add2
-
--   madd2
-
--   add9
-
--   madd9
-
--   add11
-
--   6
-
--   m6
-
--   6/9
-
--   m6/9
-
--   dim6
-
--   aug6
-
--   7
-
--   maj7
-
--   m7
-
--   m(maj7)
-
--   7sus4
-
--   7sus2
-
--   m7b5
-
--   dim7
-
--   7#5
-
--   7b5
-
--   maj7#5
-
--   9
-
--   maj9
-
--   m9
-
--   9sus4
-
--   7b9
-
--   7#9
-
--   m7(add11)
-
--   m11
-
--   11
-
--   7#11
-
--   maj7#11
-
--   7add13
-
--   13
-
--   maj13
-
--   min13
-
--   13sus4
-
--   13b9
-
--   13#11
-
-Once your fretboard is created, you can others or mix them with chord
-organiser panels. All the fretboards and chord organisers you create are
-stored in the current document. Open it tomorrow and they’ll still be
-there waiting for you.
-
-Create a document for individual instruments or tunings, or for multiple
-lessons or projects for just one. How you organise your documents is
-entirely up to you!
-
-Frettler – Instruments and tunings
-
-Instruments and tunings
-
-Frettler can display scales, chords, and modes — and the notes within
-them — across the fretboards of different instrument types, each of
-which includes multiple tunings. When you click a note or interval on
-the fretboard, Frettler plays the note pitch-perfect, in the octave and
-string position you clicked, using instrument-specific samples.
-
--   Guitar (six-string) Standard (E, A, D, G, B, E) Celtic (D, A, D, G,
-    A, D) Dobro (G, B, D, G, B, D) Asus4 (E, A, D, E, A, E) Half-step
-    down (Eb, Ab, Db, Gb, Bb, Eb) B modal (B, F#, C#, F#, B, D#) Full
-    step down (D, G, C, F, A, D) 1.5 steps down (Db, Gb, B, E, Ab, Db)
-    Two steps down (C, F, Bb, Eb, G, C) Baritone (B, E, A, D, F#, B)
-    Drop D (D, A, D, G, B, E) Drop C# (C#, G#, C#, F#, A#, D#) Drop C
-    (C, G, C, F, A, D) Drop B (B, F#, B, E, G#, C#) Drop A# (A#, F, A#,
-    D#, G, C) Drop A (A, E, A, D, F#, B) Drop G# (G#, D#, G#, C#, F, A#)
-    Drop E (E, B, E, A, C#, F#) Double drop D (D, A, D, G, B, D) Double
-    drop C# (C#, G#, C#, F#, A#, C#) Double drop C (C, G, C, F, A, C)
-    Double drop B (B, F#, B, E, G#, B) Double drop A# (Bb, F, Bb, Eb, G,
-    Bb) Double drop A (A, E, A, D, F#, A) Cross note C (C, G, C, G, C,
-    Eb) Cross note D (D, A, D, F, A, D) Cross note E (E, B, E, G, B, E)
-    Cross note F (F, Ab, C, F, C, F) Cross note G (D, G, D, G, Bb, D)
-    Cross note A (E, A, E, A, C, E) Open A (E, A, C#, E, A, E) Open B
-    (B, F#, B, F#, B, D#) Open C (C, G, C, G, C, E) Open D (D, A, D, F#,
-    A, D) Open E (E, B, E, G#, B, E) Open F (F, A, C, F, C, F) Open G
-    (D, G, D, G, B, D) Math rock (F, A, C, G, C, E)
-
-Guitar (six-string)
-
--   Standard (E, A, D, G, B, E)
-
--   Celtic (D, A, D, G, A, D)
-
--   Dobro (G, B, D, G, B, D)
-
--   Asus4 (E, A, D, E, A, E)
-
--   Half-step down (Eb, Ab, Db, Gb, Bb, Eb)
-
--   B modal (B, F#, C#, F#, B, D#)
-
--   Full step down (D, G, C, F, A, D)
-
--   1.5 steps down (Db, Gb, B, E, Ab, Db)
-
--   Two steps down (C, F, Bb, Eb, G, C)
-
--   Baritone (B, E, A, D, F#, B)
-
--   Drop D (D, A, D, G, B, E)
-
--   Drop C# (C#, G#, C#, F#, A#, D#)
-
--   Drop C (C, G, C, F, A, D)
-
--   Drop B (B, F#, B, E, G#, C#)
-
--   Drop A# (A#, F, A#, D#, G, C)
-
--   Drop A (A, E, A, D, F#, B)
-
--   Drop G# (G#, D#, G#, C#, F, A#)
-
--   Drop E (E, B, E, A, C#, F#)
-
--   Double drop D (D, A, D, G, B, D)
-
--   Double drop C# (C#, G#, C#, F#, A#, C#)
-
--   Double drop C (C, G, C, F, A, C)
-
--   Double drop B (B, F#, B, E, G#, B)
-
--   Double drop A# (Bb, F, Bb, Eb, G, Bb)
-
--   Double drop A (A, E, A, D, F#, A)
-
--   Cross note C (C, G, C, G, C, Eb)
-
--   Cross note D (D, A, D, F, A, D)
-
--   Cross note E (E, B, E, G, B, E)
-
--   Cross note F (F, Ab, C, F, C, F)
-
--   Cross note G (D, G, D, G, Bb, D)
-
--   Cross note A (E, A, E, A, C, E)
-
--   Open A (E, A, C#, E, A, E)
-
--   Open B (B, F#, B, F#, B, D#)
-
--   Open C (C, G, C, G, C, E)
-
--   Open D (D, A, D, F#, A, D)
-
--   Open E (E, B, E, G#, B, E)
-
--   Open F (F, A, C, F, C, F)
-
--   Open G (D, G, D, G, B, D)
-
--   Math rock (F, A, C, G, C, E)
-
--   Guitar (seven-string) Standard (B, E, A, D, G, B, E) Drop A (A, E,
-    A, D, G, B, E) High A (E, A, D, G, B, E, A) A standard (A, D, G, C,
-    F, A, D)
-
-Guitar (seven-string)
-
--   Standard (B, E, A, D, G, B, E)
-
--   Drop A (A, E, A, D, G, B, E)
-
--   High A (E, A, D, G, B, E, A)
-
--   A standard (A, D, G, C, F, A, D)
-
--   Banjo (five-string) Standard G (G, D, G, B, D) Double C (G, C, G,
-    C, D) Sawmill / Mountain minor (G, D, G, C, D) Open D (F#, D, F#,
-    A, D) C tuning (G, C, G, B, D)
-
-Banjo (five-string)
-
--   Standard G (G, D, G, B, D)
-
--   Double C (G, C, G, C, D)
-
--   Sawmill / Mountain minor (G, D, G, C, D)
-
--   Open D (F#, D, F#, A, D)
-
--   C tuning (G, C, G, B, D)
-
--   Banjo (four-string) Tenor tuning (C, G, D, A) Irish tuning (G, D,
-    A, E) Chicago tuning (D, G, B, E) Plectrum tuning (C, G, B, D)
-
-Banjo (four-string)
-
--   Tenor tuning (C, G, D, A)
-
--   Irish tuning (G, D, A, E)
-
--   Chicago tuning (D, G, B, E)
-
--   Plectrum tuning (C, G, B, D)
-
--   Bass guitar (four-string) Standard (E, A, D, G) Half-step down (Eb,
-    Ab, Db, Gb) Full step down (D, G, C, F) 1.5 steps down (Db, Gb,
-    B, E) Two steps down (C, F, Bb, Eb) Drop D (D, A, D, G) Drop C# (C#,
-    G#, C#, F#) Drop C (C, G, C, F) Drop B (B, F#, B, E) Drop A# (Bb, F,
-    Bb, Eb) Drop A (A, E, A, D)
-
-Bass guitar (four-string)
-
--   Standard (E, A, D, G)
-
--   Half-step down (Eb, Ab, Db, Gb)
-
--   Full step down (D, G, C, F)
-
--   1.5 steps down (Db, Gb, B, E)
-
--   Two steps down (C, F, Bb, Eb)
-
--   Drop D (D, A, D, G)
-
--   Drop C# (C#, G#, C#, F#)
-
--   Drop C (C, G, C, F)
-
--   Drop B (B, F#, B, E)
-
--   Drop A# (Bb, F, Bb, Eb)
-
--   Drop A (A, E, A, D)
-
--   Bass guitar (five-string) Standard (B, E, A, D, G) High C (E, A, D,
-    G, C) Drop A (A, E, A, D, G) Whole step down (A, D, G, C, F)
-
-Bass guitar (five-string)
-
--   Standard (B, E, A, D, G)
-
--   High C (E, A, D, G, C)
-
--   Drop A (A, E, A, D, G)
-
--   Whole step down (A, D, G, C, F)
-
--   Mandolin Standard (G, D, A, E) Cross G (G, D, G, D) Old-time (A, D,
-    A, E) Fiddle cross (A, E, A, E) Open G (G, D, G, B) Open D (D, A, D,
-    F#) Open A (A, E, A, C#) Lowered F (F, C, G, D) Lowered E (E, B, F#,
-    C#)
-
-Mandolin
-
--   Standard (G, D, A, E)
-
--   Cross G (G, D, G, D)
-
--   Old-time (A, D, A, E)
-
--   Fiddle cross (A, E, A, E)
-
--   Open G (G, D, G, B)
-
--   Open D (D, A, D, F#)
-
--   Open A (A, E, A, C#)
-
--   Lowered F (F, C, G, D)
-
--   Lowered E (E, B, F#, C#)
-
--   Ukulele Standard (G, C, E, A) Baritone (D, G, B, E) Open G (G, B,
-    D, G) Open A (A, C, E, A) Open D (D, A, D, F#) Open C (C, G, C, E)
-    Low A (A, C, E, A) Low G (G, C, E, A) D tuning (A, D, F#, B) Slack
-    key D (D, A, D, A)
-
-Ukulele
-
--   Standard (G, C, E, A)
-
--   Baritone (D, G, B, E)
-
--   Open G (G, B, D, G)
-
--   Open A (A, C, E, A)
-
--   Open D (D, A, D, F#)
-
--   Open C (C, G, C, E)
-
--   Low A (A, C, E, A)
-
--   Low G (G, C, E, A)
-
--   D tuning (A, D, F#, B)
-
--   Slack key D (D, A, D, A)
-
--   Is your favourite tuning missing? Drop us a line and we’ll add it to
-    the next release of Frettler: hello@frettler.app
-
-Is your favourite tuning missing? Drop us a line and we’ll add it to the
-next release of Frettler:
-
-Frettler – Document window overview
-
-Document window overview
-
-Frettler is built around the macOS document model — similar to Pages.
-Rather than showing a single fretboard that resets each time the app is
-opened, Frettler lets you create documents and collect your chosen
-fretboards inside them.
-
-These document files become your notebooks for learning, projects, and
-discovery: collect the blues scales you want to learn, the minor chords
-you want to practise, and so on. Because Frettler uses documents, they
-can be moved, duplicated, shared, and even reverted using Time Machine.
-
-If you create two documents — one for guitar and the other for bass —
-you can switch between them and Frettler will play notes using each
-document’s configured instrument. Don’t forget to explore the macOS menu
-bar’s File menu.
-
--   Document level controls The controls in the top-right of a document
-    window affect Frettler’s overall behaviour and display throughout the
-    current document, while fretboard controls are shown per fretboard.
-    Frettler document-level controls From left to right, the highlighted
-    controls are described below.
-
-Document level controls
-
-The controls in the top-right of a document window affect Frettler’s
-overall behaviour and display throughout the current document, while
-fretboard controls are shown per fretboard.
-
-Frettler document-level controls
-
-From left to right, the highlighted controls are described below.
-
--   Play mode Frettler has three different ways of playing notes you
-    click within fretboards: Sustained play — each clicked note plays
-    for a few seconds before fading. Multiple notes can be played in
-    quick succession to get a feel for how they sound together, helping
-    you hear the relationship between intervals. Single play — click and
-    hold to hear a note; on release, the note stops. This mode lets you
-    train your ear to a single note or interval without other notes
-    ringing. Pattern play — click the root note of a pattern and Frettler
-    plays the notes in that fretboard’s pattern along the string. For a
-    scale, you will hear seven notes (assuming you have not hidden any —
-    see the fretboard help for hiding notes). For a chord, Frettler plays
-    the chord tones in sequence (again, assuming none are hidden), then
-    finishes with a strum of all notes. So assuming the chord is Emaj
-    and you click the E on the nut of string 6, the sequence you hear
-    will start with that E, followed by the G# on fret 4 and B on fret
-    7, of the same string, followed by a strum of those three together.
-    The strum is not intended to represent a specific chord
-    voicing/fingering, as no fingering is determined. To hear actual
-    voicings strummed, see chord organisers.
-
-Play mode
-
-Frettler has three different ways of playing notes you click within
-fretboards:
-
--   Sustained play — each clicked note plays for a few seconds before
-    fading. Multiple notes can be played in quick succession to get a
-    feel for how they sound together, helping you hear the relationship
-    between intervals.
-
--   Single play — click and hold to hear a note; on release, the note
-    stops. This mode lets you train your ear to a single note or
-    interval without other notes ringing.
-
--   Pattern play — click the root note of a pattern and Frettler plays
-    the notes in that fretboard’s pattern along the string. For a scale,
-    you will hear seven notes (assuming you have not hidden any — see
-    the fretboard help for hiding notes). For a chord, Frettler plays the
-    chord tones in sequence (again, assuming none are hidden), then
-    finishes with a strum of all notes. So assuming the chord is Emaj
-    and you click the E on the nut of string 6, the sequence you hear
-    will start with that E, followed by the G# on fret 4 and B on fret
-    7, of the same string, followed by a strum of those three together.
-    The strum is not intended to represent a specific chord
-    voicing/fingering, as no fingering is determined. To hear actual
-    voicings strummed, see chord organisers.
-
-Marquee play is also available in all three document play modes when
-marking is off. Drag over visible notes to play them as a strummed
-sequence on release, independently of the click-to-play mode selected
-above. See “Marquee play and replay” below.
-
-Panel navigation and organisation
-
-Panels are focused, revealed, moved and collapsed directly in the document
-using title controls, drag and drop, keyboard bindings and the Panel menu.
-See "Collapsible panels and panel navigation" above for current behaviour
-and default bindings.
-
--   Add Panel Mentioned in the “Getting started” section of this site,
-    the “Add panel” button opens an inline menu offering the choice of
-    “Add Fretboard” and “Add Chord Organiser”. When adding a chord
-    organiser you will simply be prompted for the title of that new
-    panel only, but on adding a fretboard panel you will be presented
-    with a dialog where you choose a content type (scale/mode/chord), a
-    root note, and a pattern for the new fretboard panel. A fretboard
-    panel’s title will always describe those choices and is not
-    editable. Add fretboard dialog
-
-Add Panel
-
-Mentioned in the “Getting started” section of this site, the “Add panel”
-button opens an inline menu offering the choice of “Add Fretboard” and
-“Add Chord Organiser”. When adding a chord organiser you will simply be
-prompted for the title of that new panel only, but on adding a fretboard
-panel you will be presented with a dialog where you choose a content
-type (scale/mode/chord), a root note, and a pattern for the new
-fretboard panel. A fretboard panel’s title will always describe those
-choices and is not editable.
-
-Add fretboard dialog
-
--   Help The Help button opens Frettler’s lightweight in-app help dialog.
-    The macOS menu bar “Help” → “Frettler Help” opens the content you are
-    reading right now in your browser.
-
-Help
-
-The Help button opens Frettler’s lightweight in-app help dialog. The
-macOS menu bar “Help” → “Frettler Help” opens the content you are reading
-right now in your browser.
-
-Fretboard Panels in Frettler
-
-Fretboard panels overview
-
-Frettler is designed as a macOS document-based application. Rather than
-showing a single fretboard that resets the next time the app is opened,
-Frettler lets you collect many fretboards within each document.
-
--   Remember: all scales and chords shown by panels within the same
-    document use that document’s current instrument, tuning, and
-    handedness. You can create multiple documents, each for a different
-    instrument or tuning, or create hundreds of documents all for the
-    same instrument.
-
--   New fretboards or chord organisers are added to the bottom of the
-    document. You can reorder them by dragging and dropping a panel
-    before or after another, or using the panel-movement shortcuts
-    (Option-Up/Down by default).
-
--   Zoom panels within a document using the standard macOS ⌘+ and ⌘-
-    shortcuts, pinch to zoom on the trackpad, menu options under “View”,
-    or the zoom controls at the top of each document.
-
--   If a fretboard extends off-screen horizontally, scroll it left and
-    right with your trackpad or mouse to bring hidden sections into
-    view.
-
--   Clicking the title of a panel makes it the currently focused panel
-    for navigation. The Up and Down arrow keys move the focus while
-    bringing the newly focused panel into view.
-
--   Fretboard configuration To edit the type, root, or pattern of a
-    fretboard, click the configuration icon to the right of the panel
-    title to open its edit sheet. Fretboard controls (top left)
-    Right-clicking the fretboard title reveals a context menu with two
-    extra options. The first duplicates the current fretboard in its
-    entirety, including its notepad and marking groups. The second
-    deletes the fretboard, which can also be done by clicking the title
-    to bring focus to it and pressing the Delete key. Fretboard title
-    context menu
-
-Fretboard configuration
-
-To edit the type, root, or pattern of a fretboard, click the
-configuration icon to the right of the panel title to open its edit
-sheet.
-
-Fretboard controls (top left)
-
-Right-clicking the fretboard title reveals a context menu with two extra
-options. The first duplicates the current fretboard in its entirety,
-including its notepad and marking groups. The second deletes the
-fretboard, which can also be done by clicking the title to bring focus
-to it and pressing the Delete key.
-
-Fretboard title context menu
-
--   Scale Harmony sheet For fretboards with a content type of Scale or
-    Mode that supports diatonic chord derivation—that is, heptatonic
-    patterns—the button to the right of the configuration icon opens a
-    sheet showing the diatonic chords in that key. This single sheet is
-    a nexus for useful scale-related actions, as they all pivot on the
-    chords derived from a scale. Scale Harmony sheet By default, the
-    triad notes are shown for each diatonic chord. Each chord can be
-    previewed using the play button to hear it strummed. The voicing
-    used is the first resolved voicing that would be shown for that
-    chord in a chord organiser. Switch the derived chords to tetrads
-    using the “Chord type” control at the top right. All chords derived
-    from the scale are shown by default, but the “Progression” picker at
-    the top allows you to filter and rearrange the chords using a
-    selection of progressions: All chords 3-chord (I-IV-V) Pop
-    (I-V-vi-IV) Jazz cadence (ii-V-I) Turnaround (I-vi-ii-V) Jazz
-    turnaround (vi-ii-V-I) Circle sequence (iii-vi-ii-V) Pop variant
-    (vi-IV-I-V) 50s progression (I-vi-IV-V) Canon (I-V-vi-iii-IV-I-IV-V)
-    Minor cadence (I-IV-V) Minor pop (I-vi-iii-vii°) This sheet has a
-    help feature which, when selected, slides out a side panel
-    explaining how each chord in the list has been derived from its
-    parent scale and key. A fretboard panel can be created from each of
-    the chords individually. The “Create Chord Organiser” button creates
-    a new panel below the parent fretboard panel, containing a chord
-    card for each of the chords shown, in the order in which they
-    appear. These may be all of the default diatonic chords derived from
-    the scale, or only the chords from a selected progression. Each
-    fretboard panel has up to nine marking groups, described below,
-    which can be used to focus on only the notes that you have marked
-    across the fretboard. “Replace Marked Groups” replaces any markings
-    you have made in those groups with markings for the notes within
-    these chords, and renames each marking group to match its chord.
-
-Scale Harmony sheet
-
-For fretboards with a content type of Scale or Mode that supports
-diatonic chord derivation—that is, heptatonic patterns—the button to the
-right of the configuration icon opens a sheet showing the diatonic
-chords in that key. This single sheet is a nexus for useful
-scale-related actions, as they all pivot on the chords derived from a
-scale.
-
-Scale Harmony sheet
-
-By default, the triad notes are shown for each diatonic chord. Each
-chord can be previewed using the play button to hear it strummed. The
-voicing used is the first resolved voicing that would be shown for that
-chord in a chord organiser.
-
-Switch the derived chords to tetrads using the “Chord type” control at
-the top right.
-
-All chords derived from the scale are shown by default, but the
-“Progression” picker at the top allows you to filter and rearrange the
-chords using a selection of progressions:
-
--   All chords
-
--   3-chord (I-IV-V)
-
--   Pop (I-V-vi-IV)
-
--   Jazz cadence (ii-V-I)
-
--   Turnaround (I-vi-ii-V)
-
--   Jazz turnaround (vi-ii-V-I)
-
--   Circle sequence (iii-vi-ii-V)
-
--   Pop variant (vi-IV-I-V)
-
--   50s progression (I-vi-IV-V)
-
--   Canon (I-V-vi-iii-IV-I-IV-V)
-
--   Minor cadence (I-IV-V)
-
--   Minor pop (I-vi-iii-vii°)
-
-This sheet has a help feature which, when selected, slides out a side
-panel explaining how each chord in the list has been derived from its
-parent scale and key.
-
-A fretboard panel can be created from each of the chords individually.
-
-The “Create Chord Organiser” button creates a new panel below the parent
-fretboard panel, containing a chord card for each of the chords shown,
-in the order in which they appear. These may be all of the default
-diatonic chords derived from the scale, or only the chords from a
-selected progression.
-
-Each fretboard panel has up to nine marking groups, described below,
-which can be used to focus on only the notes that you have marked across
-the fretboard. “Replace Marked Groups” replaces any markings you have
-made in those groups with markings for the notes within these chords,
-and renames each marking group to match its chord.
-
--   Fretboard string controls To the left of each fretboard, regardless
-    of its handedness, are small toggle buttons aligned with the
-    strings. These can be used to hide all of the notes on individual
-    instrument strings, allowing you to focus your learning on one or
-    two strings without being distracted by notes on the other strings.
-    Fretboard string controls, defaulted Once one or more strings have
-    been hidden, a reset button below the string controls is enabled.
-    This resets all strings in the current fretboard to be visible
-    again. Alternatively, you can toggle them back on individually.
-    Fretboard string controls, after selections Paired with selectively
-    hiding notes using the note or interval chips, described in the
-    following section, and using the marking groups described later,
-    these controls enable you to create customised views of the notes
-    across a fretboard.
-
-Fretboard string controls
-
-To the left of each fretboard, regardless of its handedness, are small
-toggle buttons aligned with the strings. These can be used to hide all
-of the notes on individual instrument strings, allowing you to focus
-your learning on one or two strings without being distracted by notes on
-the other strings.
-
-Fretboard string controls, defaulted
-
-Once one or more strings have been hidden, a reset button below the
-string controls is enabled. This resets all strings in the current
-fretboard to be visible again. Alternatively, you can toggle them back
-on individually.
-
-Fretboard string controls, after selections
-
-Paired with selectively hiding notes using the note or interval chips,
-described in the following section, and using the marking groups
-described later, these controls enable you to create customised views of
-the notes across a fretboard.
-
--   Fretboard note/interval chips The notes in each fretboard’s scale,
-    mode, or chord are shown as chips at the top of the panel: Fretboard
-    note and interval chips Each chip shows a note and its interval
-    within the pattern, using the following notations: P1 — Perfect
-    unison (root) m2 — Minor second M2 — Major second m3 — Minor third
-    M3 — Major third P4 — Perfect fourth d5 — Diminished fifth A4 —
-    Augmented fourth P5 — Perfect fifth A5 — Augmented fifth m6 — Minor
-    sixth M6 — Major sixth d7 — Diminished seventh m7 — Minor seventh M7
-    — Major seventh P8 — Perfect octave m9 — Minor ninth M9 — Major
-    ninth m10 — Minor tenth M10 — Major tenth P11 — Perfect eleventh A11
-    — Augmented eleventh P12 — Perfect twelfth m13 — Minor thirteenth
-    M13 — Major thirteenth Hovering over a chip highlights that note or
-    interval across the fretboard. Clicking a chip toggles that note or
-    interval between visible and hidden across the fretboard: Example of
-    hidden notes Note: all notes can be re-enabled using the reset icon
-    to the right of the chips. Note: hidden notes are not played when
-    using “Pattern play”.
-
-Fretboard note/interval chips
-
-The notes in each fretboard’s scale, mode, or chord are shown as chips
-at the top of the panel:
-
-Fretboard note and interval chips
-
-Each chip shows a note and its interval within the pattern, using the
-following notations:
-
--   P1 — Perfect unison (root)
-
--   m2 — Minor second
-
--   M2 — Major second
-
--   m3 — Minor third
-
--   M3 — Major third
-
--   P4 — Perfect fourth
-
--   d5 — Diminished fifth
-
--   A4 — Augmented fourth
-
--   P5 — Perfect fifth
-
--   A5 — Augmented fifth
-
--   m6 — Minor sixth
-
--   M6 — Major sixth
-
--   d7 — Diminished seventh
-
--   m7 — Minor seventh
-
--   M7 — Major seventh
-
--   P8 — Perfect octave
-
--   m9 — Minor ninth
-
--   M9 — Major ninth
-
--   m10 — Minor tenth
-
--   M10 — Major tenth
-
--   P11 — Perfect eleventh
-
--   A11 — Augmented eleventh
-
--   P12 — Perfect twelfth
-
--   m13 — Minor thirteenth
-
--   M13 — Major thirteenth
-
-Hovering over a chip highlights that note or interval across the
-fretboard.
-
-Clicking a chip toggles that note or interval between visible and hidden
-across the fretboard:
-
-Example of hidden notes
-
-Note: all notes can be re-enabled using the reset icon to the right of
-the chips.
-
-Note: hidden notes are not played when using “Pattern play”.
-
-Marquee play and replay
-
-With marking turned off, click and drag a rectangular marquee around
-notes or intervals on a fretboard. Release the mouse to hear the
-contained notes played in sequence, like a strum. Each note receives a
-yellow fading halo as it plays.
-
-You can start the marquee on a note or in the surrounding blank space
-within the fretboard area, including the string show/hide controls area.
-Only currently visible notes are included. Dragging beyond the left or
-right edge does not automatically scroll the fretboard.
-
-The horizontal direction of the drag determines playback order:
-
--   Drag from left to right to play selected notes on string six of a
-    standard guitar first, from lowest to highest fret, then those on
-    string five and onwards towards string one. Strings with no selected
-    notes are skipped. Other instruments follow the corresponding order.
-
--   Drag from right to left to reverse that sequence: start with the
-    highest selected fret on the first string with selected notes,
-    working from string one towards string six. The marquee changes colour to indicate reverse playback.
-
-This is a string-by-string order, not a global sort by pitch. Marquee
-play uses the Strum speed setting under Frettler -> Settings -> Chords
-and is available in Sustained, Single and Pattern play modes.
-
-The Replay icon in each fretboard’s header remembers that fretboard’s
-last marquee play sequence and direction. It is disabled until there is
-a stored sequence. Click it to play the sequence again.
-
-Replay respects the current note/interval and string filters. Hide an
-interval or a string, then replay to hear the remaining notes without
-drawing another marquee. Filtering does not add new notes to the stored
-selection.
-
-Hold Option while clicking Replay to reverse that one playback without
-changing its usual direction. The icon reverses while you hover over it
-with Option held. Alternatively, use the Replay button’s context menu
-to switch its direction for subsequent clicks; the icon reflects that
-choice. The context menu also offers “Reset play history”.
-
-Replay history and its direction are temporary and are not saved in the
-document. Drawing another play marquee replaces the stored sequence.
-
--   Fretboard controls – marking To the right of the chips is a bank of
-    additional fretboard controls. The first group of three buttons
-    relates to marking notes. The notes can be manually marked
-    individually, be marked due to their visibility (see note/interval
-    chips and string controls) or be marked by the Scale Harmony sheet.
-    There is a lot of flexibility and functionality in the marking
-    system, and the number of controls has been designed to be minimal,
-    rather than have a multitude of similar but confusing controls. But
-    it does mean that some experimentation is required in order to work
-    out its subtleties and how it might work best for your usage.
-    Fretboard controls (top right) You can mark individual notes on a
-    fretboard. Marked notes are highlighted with a green dashed circle.
-    Frettler supports up to nine marking groups and defaults to using
-    group one, indicated to the left of the marking controls. The
-    current group can be changed using the up and down controls.
-    Clicking the group’s label opens a pop-up sheet that allows the
-    label to be edited. To enable marking, click the first button,
-    showing the marker pen. When marking is on, the button turns yellow.
-    Click any note to toggle its mark. The marker button also shows how
-    many notes are marked in the current group, including notes that may
-    be off-screen. Fretboard in marking mode While marking is enabled,
-    clicking notes only marks or unmarks them. The usual play
-    interactions are paused until you turn marking off. Click the marker
-    pen again to return to normal fretboard mode. Your chosen document
-    play mode then applies as usual, and any marked notes remain visible
-    alongside unmarked notes. To mark every occurrence of one or more
-    notes across the fretboard, use a combination of hiding notes with
-    the note chips at the top of the fretboard and hiding entire strings
-    with the left-hand string controls. Then right-click the marker pen
-    button and select either “Mark all shown notes” or “Unmark all shown
-    notes”. Fretboard marking context menu The second button erases all
-    marks within the current marking group. The erasure can be undone
-    using Undo (⌘Z). Right-clicking the erase button reveals a context
-    menu offering two options. The first erases the current group’s
-    markings, and the second erases the markings from all nine groups.
-    Fretboard marking erasure context menu The third button is “View
-    marked notes”. This toggles the fretboard’s display between marked
-    notes only and all notes. This allows you to focus on a particular
-    section or sequence of notes on the fretboard. When “View marked
-    notes” is enabled, the button is coloured yellow. When it is not
-    enabled but the current group contains marks, it has a yellow
-    outline to remind you that the group has marks which can be viewed
-    in isolation. Fretboard showing only marked notes Scale Harmony
-    marked chords The Scale Harmony sheet launched from a fretboard
-    offers the option to “Replace Marked Groups” with groups constructed
-    from the chords shown in Scale Harmony. For example, it can mark
-    every occurrence of the notes C, E, and G for a Cmaj chord, and
-    label that group “Cmaj”. When marking groups have been set up in
-    this way, their marks cannot be edited: you cannot add or remove
-    marks. This ensures that a marking group labelled as representing a
-    chord remains accurate. You cannot edit the title of such a group
-    either. To reclaim a chord-based marking group, erase it, after
-    which it reverts to being an ordinary marking group. When might you
-    want to use marked notes and view only marked notes? Perhaps when
-    you want to focus on a specific chord fingering, or break down a
-    scale into playable positions along the fretboard, as is commonly
-    done for pentatonic scales: Viewing marked notes on a fretboard
-
-Fretboard controls – marking
-
-To the right of the chips is a bank of additional fretboard controls.
-The first group of three buttons relates to marking notes.
-
-The notes can be manually marked individually, be marked due to their
-visibility (see note/interval chips and string controls) or be marked by
-the Scale Harmony sheet. There is a lot of flexibility and functionality
-in the marking system, and the number of controls has been designed to
-be minimal, rather than have a multitude of similar but confusing
-controls. But it does mean that some experimentation is required in
-order to work out its subtleties and how it might work best for your
-usage.
-
-Fretboard controls (top right)
-
-You can mark individual notes on a fretboard. Marked notes are
-highlighted with a green dashed circle.
-
-Frettler supports up to nine marking groups and defaults to using group
-one, indicated to the left of the marking controls. The current group
-can be changed using the up and down controls. Clicking the group’s
-label opens a pop-up sheet that allows the label to be edited.
-
-To enable marking, click the first button, showing the marker pen. When
-marking is on, the button turns yellow. Click any note to toggle its
-mark. The marker button also shows how many notes are marked in the
-current group, including notes that may be off-screen.
-
-Fretboard in marking mode
-
-While marking is enabled, clicking notes only marks or unmarks them. The
-usual play interactions are paused until you turn marking off. Click the
-marker pen again to return to normal fretboard mode. Your chosen
-document play mode then applies as usual, and any marked notes remain
-visible alongside unmarked notes.
-
-Marquee marking and unmarking
-
-With marking enabled, drag a marquee from left to right to add the
-contained visible notes to the current marking group. Drag from right
-to left to remove their marks instead. The marquee changes colour to
-indicate unmarking. Direction controls the action; the Option key is
-not required to unmark.
-
-As with marquee play, the drag can start in blank space around the
-fretboard or in the string show/hide controls area. It affects visible
-notes only and does not scroll to include off-screen notes. In marking
-mode, releasing the marquee changes marks rather than playing notes;
-individual clicks still toggle a note’s mark.
-
-Marquee marking is unavailable while “View marked notes” is enabled and
-cannot alter chord-based groups created by the Scale Harmony sheet.
-When you leave “View marked notes”, Frettler restores marking mode if it
-was enabled before you entered that focused view.
-
-To mark every occurrence of one or more notes across the fretboard, use
-a combination of hiding notes with the note chips at the top of the
-fretboard and hiding entire strings with the left-hand string controls.
-Then right-click the marker pen button and select either “Mark all shown
-notes” or “Unmark all shown notes”.
-
-Fretboard marking context menu
-
-The second button erases all marks within the current marking group. The
-erasure can be undone using Undo (⌘Z).
-
-Right-clicking the erase button reveals a context menu offering two
-options. The first erases the current group’s markings, and the second
-erases the markings from all nine groups.
-
-Fretboard marking erasure context menu
-
-The third button is “View marked notes”. This toggles the fretboard’s
-display between marked notes only and all notes. This allows you to
-focus on a particular section or sequence of notes on the fretboard.
-
-When “View marked notes” is enabled, the button is coloured yellow. When
-it is not enabled but the current group contains marks, it has a yellow
-outline to remind you that the group has marks which can be viewed in
-isolation.
-
-Fretboard showing only marked notes
-
-Scale Harmony marked chords
-
-The Scale Harmony sheet launched from a fretboard offers the option to
-“Replace Marked Groups” with groups constructed from the chords shown in
-Scale Harmony. For example, it can mark every occurrence of the notes C,
-E, and G for a Cmaj chord, and label that group “Cmaj”.
-
-When marking groups have been set up in this way, their marks cannot be
-edited: you cannot add or remove marks. This ensures that a marking
-group labelled as representing a chord remains accurate. You cannot edit
-the title of such a group either. To reclaim a chord-based marking
-group, erase it, after which it reverts to being an ordinary marking
-group.
-
-When might you want to use marked notes and view only marked notes?
-Perhaps when you want to focus on a specific chord fingering, or break
-down a scale into playable positions along the fretboard, as is commonly
-done for pentatonic scales:
-
-Viewing marked notes on a fretboard
-
--   Fretboard controls – notepad The fourth button is the notepad
-    control. A new fretboard starts with an empty notepad, so the button
-    appears plain. Clicking it toggles the notepad’s visibility. Once
-    the notepad contains text, the button turns yellow to remind you
-    that notes are present. Notepads are saved with their fretboards in
-    the Frettler document. Fretboard notepad
-
-Fretboard controls – notepad
-
-The fourth button is the notepad control. A new fretboard starts with an
-empty notepad, so the button appears plain. Clicking it toggles the
-notepad’s visibility. Once the notepad contains text, the button turns
-yellow to remind you that notes are present. Notepads are saved with
-their fretboards in the Frettler document.
-
-Fretboard notepad
-
--   Fretboard controls – labelling mode The fifth button toggles between
-    viewing notes and viewing intervals. By default, fretboards show
-    note labels, and the tooltip shows the corresponding interval. When
-    you switch to interval labels, the tooltip text changes accordingly.
-    Fretboard showing note labels Fretboard showing interval labels
-
-Fretboard controls – labelling mode
-
-The fifth button toggles between viewing notes and viewing intervals. By
-default, fretboards show note labels, and the tooltip shows the
-corresponding interval. When you switch to interval labels, the tooltip
-text changes accordingly.
-
-Fretboard showing note labels
-
-Fretboard showing interval labels
-
-Chord organiser panels | Frettler User Guide
-
-Chord organiser panels overview
-
-Just as a Frettler document can contain many fretboard panels, it can
-also contain chord organiser panels mixed with those fretboard panels.
-Whereas a fretboard panel is configured to show a specific scale, mode
-or chord, and provides a configuration panel to change its nature, chord
-organisers are generic containers for chords - they can contain whatever
-chords you choose, up to a maximum of twelve.
-
-Just as fretboard panels can be dragged within the same or another
-document, so too can chord organiser panels. And just as a fretboard
-dragged or copy/pasted into another document, changes to show the new
-documents instrument and/or tuning, so too do chord organisers.
-
--   Organiser configuration Chord organiser panels have an edit config
-    button, like fretboard panels, but the only thing that can be
-    changed is the panels title. Chord diagrams within an organiser also
-    have an edit config button, which opens an edit sheet within which
-    the chords root note and pattern can be modified.
-
-Organiser configuration
-
--   Organiser panel controls Chord organiser panels have two controls on
-    their top right, similar to those in fretboard panels: Chord
-    organiser controls The first of those controls opens the ‘Add chord’
-    dialog, from where you choose the root note and pattern type for the
-    new chord: Chord organiser add chord dialog Only twelve chords can
-    be added per organiser panel - if more are needed, create another
-    chord organiser panel and place chords in that. The chord cards in
-    an organiser can be dragged from one organiser to another, and can
-    be copied and pasted. Click a chord cards title to give it focus,
-    then use ⌘C to copy it. Pasting with ⌘V will place the copy into a
-    focused organiser panel, or after whichever chord chip within an
-    organiser has the focus. The second control is the notepad button,
-    opening an editable area in which text can be added for the panel.
-    And like the fretboard panel notepad, it can then be hidden by
-    clicking the notepad button a second time.
-
-Organiser panel controls
-
-Chord organiser panels have two controls on their top right, similar to
-those in fretboard panels:
-
-Chord organiser controls
-
-The first of those controls opens the ‘Add chord’ dialog, from where you
-choose the root note and pattern type for the new chord:
-
-Chord organiser add chord dialog
-
-Only twelve chords can be added per organiser panel - if more are
-needed, create another chord organiser panel and place chords in that.
-The chord cards in an organiser can be dragged from one organiser to
-another, and can be copied and pasted. Click a chord cards title to give
-it focus, then use ⌘C to copy it. Pasting with ⌘V will place the copy
-into a focused organiser panel, or after whichever chord chip within an
-organiser has the focus.
-
-The second control is the notepad button, opening an editable area in
-which text can be added for the panel. And like the fretboard panel
-notepad, it can then be hidden by clicking the notepad button a second
-time.
-
--   Organiser navigation Clicking the title of a fretboard panel gives
-    it the focus, and keyboard up/down navigation moves that focus to
-    adjacent panels. That focus can transfer to a chord organiser panel,
-    or it can be forced by clicking its title. Once a chord organiser
-    has the focus, pressing the right arrow key will move the focus to
-    the first chord diagram within it. Pressing the left arrow key
-    instead would move the focus to the last chord diagram. Subsequent
-    left/right key presses will move the focus as you would expect
-    amongst the diagrams. Clicking the diagram or pressing the space key
-    gives a preview of the focused chord. The speed of the strum can be
-    changed in the Chords tab in menu item “Frettler” → “Settings”.
-
-Organiser navigation
-
-Clicking the title of a fretboard panel gives it the focus, and keyboard
-up/down navigation moves that focus to adjacent panels. That focus can
-transfer to a chord organiser panel, or it can be forced by clicking its
-title.
-
-Once a chord organiser has the focus, pressing the right arrow key will
-move the focus to the first chord diagram within it. Pressing the left
-arrow key instead would move the focus to the last chord diagram.
-Subsequent left/right key presses will move the focus as you would
-expect amongst the diagrams.
-
-Clicking the diagram or pressing the space key gives a preview of the
-focused chord. The speed of the strum can be changed in the Chords tab
-in menu item “Frettler” → “Settings”.
-
--   Organiser chord diagrams When Frettler calculates the chord voicings
-    shown in the diagrams within a chord organiser, it looks at all the
-    permutations of the chords notes across the entire fretboard and
-    runs each fingering through a complex scoring algorithm, trying to
-    determine the merits of each ie would it require too many fingers,
-    is the fret span too large, would fingers be too contorted etc as
-    well as ranking the permutations by their musical correctness. It
-    builds a list sorted by fret and ranked by what it considers to be
-    the playability of the voicing. The diagrams will default to showing
-    what Frettler considers to be the most appropriate voicing at the top
-    of the fretboard, and provides navigation controls within the chord
-    diagram to enable selection of alternative voicings. By default it
-    will filter out voicings containing inner muted strings, but if you
-    want those to be shown, there is an option to include them, within
-    the Chords tab in menu item “Frettler” → “Settings”. There are rare
-    chords which to be musically faithful would require more frets to be
-    fingered than are possible, and for those chords it will fallback to
-    selecting voicings which contain what are considered to be the most
-    important characteristics. i.e. it will sacrifice notes for
-    intervals which are considered to be less important than others.
-    When it does this it will display a yellow ‘i’ marker next to the
-    diagram, and clicking that will show which intervals have been
-    sacrificed.
-
-Organiser chord diagrams
-
-When Frettler calculates the chord voicings shown in the diagrams within
-a chord organiser, it looks at all the permutations of the chords notes
-across the entire fretboard and runs each fingering through a complex
-scoring algorithm, trying to determine the merits of each ie would it
-require too many fingers, is the fret span too large, would fingers be
-too contorted etc as well as ranking the permutations by their musical
-correctness. It builds a list sorted by fret and ranked by what it
-considers to be the playability of the voicing.
-
-The diagrams will default to showing what Frettler considers to be the
-most appropriate voicing at the top of the fretboard, and provides
-navigation controls within the chord diagram to enable selection of
-alternative voicings.
-
-By default it will filter out voicings containing inner muted strings,
-but if you want those to be shown, there is an option to include them,
-within the Chords tab in menu item “Frettler” → “Settings”.
-
-There are rare chords which to be musically faithful would require more
-frets to be fingered than are possible, and for those chords it will
-fallback to selecting voicings which contain what are considered to be
-the most important characteristics. i.e. it will sacrifice notes for
-intervals which are considered to be less important than others. When it
-does this it will display a yellow ‘i’ marker next to the diagram, and
-clicking that will show which intervals have been sacrificed.
-
-Editing Essentials in Frettler
-
-Editing Essentials
-
-Some of Frettler’s most useful features are not obvious and are not
-visible in its user interface. They are features you are already used to
-from applications such as Pages and Numbers, and might not expect to see
-in an app like Frettler, so it is worth calling them out and explaining
-them here.
-
--   File Menu Frettler is a document based app like Pages. Just as you
-    create documents in Pages for specific purposes, Frettler documents
-    can each be tailored for a specific learning exercise or fretboard
-    exploration. One document might be for exploring blues scales,
-    another for pentatonic explorations. The ‘File’ item in Frettler’s
-    menu gives you access to standard macOS file related operations.
-    From this menu you may create new Frettler documents, open documents
-    etc as well as use the macOS document revision system to revert to a
-    previous version of your document.
-
-File Menu
-
-Printing
-
-Choose File -> Print… (Command-P) to open the standard macOS print
-dialogue. Preview the document, choose a printer and page range, change
-paper size, orientation or scaling, and print. Use the dialogue’s PDF
-menu to save a PDF instead.
-
-Frettler creates a simplified vector layout for printing, without the
-on-screen fretboard backgrounds. Landscape is the initial orientation.
-Portrait uses its own layout with shorter horizontal fretboard sections
-and fewer chord-diagram columns, rather than rotating the landscape
-artwork. Scaling changes the size of the printed content.
-
-Each panel starts on a new page. Large chord organisers and long panel
-notes continue onto additional pages as needed; the full notepad text is
-included rather than an excerpt.
-
-For each fretboard, the output contains:
-
--   An overview showing the notes allowed by the panel’s filters,
-    without marking halos.
-
--   A separate view for each marking group that has notes to show,
-    as if “View marked notes” were enabled. Groups whose marks are all
-    hidden by their filters are skipped. The group’s name or number
-    appears beside the fretboard title.
-
-Printed fretboards cover the full configured fret range, regardless of
-which frets are currently scrolled into view on screen. Note/interval
-and string filters are respected, but hiding a string’s notes does not
-remove the string itself from the diagram.
-
-Note names appear in circles and intervals in rectangular labels,
-matching the panel’s display mode and note colour scheme. A key in the
-header pairs the displayed notes with their intervals. Fret numbers
-appear below the fretboard, and the nut and outer edges are distinct.
-
-Chord organisers print the currently selected voicing for each chord,
-with its inversion title, chord notes, voicing number, barres and
-favourite status. Trial output
-includes a “Frettler · Trial version” watermark; it is not a print-sheet
-option that can be turned off. Frettler Pro output has no trial watermark.
-
--   Edit Menu When a fretboard panel title area is clicked, that
-    fretboard becomes the current/focussed fretboard. Use
-    keyboard up and down arrows to move the current focus. That
-    currently focussed fretboard will also be the target for the
-    Cut/Copy/Delete options in the Edit menu. A Cut or Delete of a
-    fretboard can be undone from the Edit menu using Undo and re-applied
-    with Redo. Marking of notes and selection of fretboard
-    notes/intervals using the centre top ‘chips’ can also be reverted or
-    re-applied using Undo/Redo The Select All menu command will only
-    work for text in fretboard noteboards ie it will not select all
-    fretboards. The combination of Edit menu commands
-    Cut/Copy/Paste/Delete/Undo/Redo provides a powerful way to edit and
-    manage fretboards within a document, and also across documents.
-
-Edit Menu
-
--   Drag And Drop Fretboards and chord organisers can be reordered by
-    dragging their title areas. Chord diagrams can also be dragged within
-    or between organisers. A blue insertion line identifies the drop
-    destination, including gaps between panels and the end of the list.
-    Collapsing panels makes large documents easier to rearrange. Panel
-    and chord movement shortcuts provide keyboard alternatives.
-
-Drag And Drop
-
--   Cross Document Editing Fretboards can also be dragged from one
-    Frettler document into another. When they are, the original fretboard
-    remains in the source document, and a copy is placed in the
-    destination document, following the pattern described above
-    (upper/lower half of a fretboard determining before/after). If the
-    destination document does not have any fretboards yet, simply drop
-    into the ‘Welcome to Frettler’ introductory text panel. Copy/Paste
-    between documents also works and is a useful way of replicating
-    fretboards, even when the two documents are for different
-    instruments/tunings - the fretboard added will automatically be
-    adjusted to show the same scale/chord but in the context of that
-    document’s instrument/tuning. Notepad text is copied across, as is
-    the nature of the scale/chord/mode. If the destination document’s
-    configuration (instrument/tuning) matches that of the source
-    document, then marked notes will also be copied, else they will be
-    cleared. ie Frettler will retain what makes sense in the fretboard
-    copy within the target document.
-
-Cross Document Editing
-
--   View Menu The View menu item enables switching tabbed mode on/off.
-    When tabbed mode is on, it is possible to open multiple Frettler
-    documents within the same window, and switch between tabs using Ctrl
-    Tab. Copy/Paste of fretboards works within tabbed mode, just as it
-    does within separately windowed documents, but drag and drop cannot.
-
-View Menu
-
-Frettler Settings and Preferences
-
-Frettler Settings
-
-While each fretboard has controls within it which determine the
-characteristics of just that fretboard, and each document has document
-wide configuration (instrument, tuning and handedness) which apply to
-all of the fretboards within it, Frettler has application wide settings,
-found in menubar item “Frettler” -> “Settings”.
-
-Settings tabs are General, Documents, Instruments, Fretboards, Chords,
-Keyboard and Support. Keyboard contains configurable shortcuts; Chords
-contains diagram appearance, playback and voicing options.
-
--   General - Miscellaneous settings
-
--   Documents - Settings which affect document level functionality
-
--   Instruments - Settings for Frettlers supported instruments
-
--   Fretboards - Settings which affect fretboard level functionality
-
--   Chords - Diagram appearance, strumming and voicing options
-
--   Keyboard - Customisable action bindings
-
--   Support - Help related
-
--   General On first installation, Frettler presents an introductory
-    welcome page, offering to create a new document, open an existing
-    one, or open the inbuilt example document. That welcome page can be
-    set to not re-appear on future application launch, but should you
-    wish to have it re-appear, the option is here. Frettler Settings -
-    General
-
-General
-
--   On first installation, Frettler presents an introductory welcome
-    page, offering to create a new document, open an existing one, or
-    open the inbuilt example document. That welcome page can be set to
-    not re-appear on future application launch, but should you wish to
-    have it re-appear, the option is here.
-
-Frettler Settings - General
-
--   Documents When creating a new document, you are prompted for
-    instrument, tuning and handedness , with the latter defaulting to
-    right-handed, favouring the majority of players. If you are in the
-    minority, set the default to be left-handed here. The play mode when
-    clicking fretboard notes has three settings, sustained, single or
-    pattern run. The default mode for new documents can be set in this
-    tab. The play mode can be changed within the document at any time
-    once it has at least one fretboard. Frettler Settings - Documents
-
-Documents
-
--   When creating a new document, you are prompted for instrument,
-    tuning and handedness , with the latter defaulting to right-handed,
-    favouring the majority of players. If you are in the minority, set
-    the default to be left-handed here.
-
--   The play mode when clicking fretboard notes has three settings,
-    sustained, single or pattern run. The default mode for new documents
-    can be set in this tab. The play mode can be changed within the
-    document at any time once it has at least one fretboard.
-
-Frettler Settings - Documents
-
--   Instruments This section gives you control over the default maximum
-    number of frets Frettler uses for each instrument type. That means
-    fretboards can better reflect the instruments you actually play,
-    whether your guitar stops at 22 frets, your mandolin has a shorter
-    fingerboard, or your ukulele has a more compact range. Use the
-    sliders to choose the fret limit that best matches each of your own
-    instruments. Frettler will then use those values whenever it display
-    a fretboard in a document of that instrument type. Sliders shown in
-    grey indicate instruments using Frettler’s built-in defaults, while
-    blue sliders indicate an instrument is using a default override.
-    Frettler Settings - Instruments
-
-Instruments
-
--   This section gives you control over the default maximum number of
-    frets Frettler uses for each instrument type. That means fretboards
-    can better reflect the instruments you actually play, whether your
-    guitar stops at 22 frets, your mandolin has a shorter fingerboard,
-    or your ukulele has a more compact range.
-
--   Use the sliders to choose the fret limit that best matches each of
-    your own instruments. Frettler will then use those values whenever it
-    display a fretboard in a document of that instrument type. Sliders
-    shown in grey indicate instruments using Frettler’s built-in
-    defaults, while blue sliders indicate an instrument is using a
-    default override.
-
-Frettler Settings - Instruments
-
--   Fretboards Background - choose here which wood graphic you would
-    like for all fretboards in all documents. The choice you make is
-    seen immediately in any open documents, so you can see the effect
-    straight away if you have open documents, but a preview is also
-    shown in the dialog. Note colours - depending on the background you
-    choose, you may like to choose darker/lighter or subdued/vibrant
-    colours for the notes and intervals shown in fretboards. Again, your
-    selection is instantly applied to open documents and a preview is
-    provided in the settings dialog. The two Mono themes provide
-    monochrome colouring for those who prefer uniform note colouring.
-    Frettler Settings - Fretboards
-
-Fretboards
-
--   Background - choose here which wood graphic you would like for all
-    fretboards in all documents. The choice you make is seen immediately
-    in any open documents, so you can see the effect straight away if
-    you have open documents, but a preview is also shown in the dialog.
-
--   Note colours - depending on the background you choose, you may like
-    to choose darker/lighter or subdued/vibrant colours for the notes
-    and intervals shown in fretboards. Again, your selection is
-    instantly applied to open documents and a preview is provided in the
-    settings dialog. The two Mono themes provide monochrome colouring
-    for those who prefer uniform note colouring.
-
-Frettler Settings - Fretboards
-
-Chords
-
-- Diagram appearance: follow system appearance, prefer light or prefer dark.
-- Strum speed: controls chord diagrams and fretboard marquee play/replay.
-- Always right handed: optionally display diagrams in right-handed orientation.
-- Voicing options: include interior muted strings, inversions and voicings
-  with omitted chord notes. Changing these options recalculates candidates
-  across open documents and can temporarily exclude saved favourites.
-
-Keyboard
-
-Record replacement bindings or restore an action's default. Supported
-commands cover panel focus and movement, panel collapse/expand, chord
-focus and movement, forward/reverse strumming, clearing chord focus,
-deletion, and first/last-panel navigation. See "Customisable keyboard
-bindings" above for recording, conflicts and persistence.
-
--   Support A link to this website is provided within this tab. Frettler
-    Settings - Support
-
-Support
-
--   A link to this website is provided within this tab.
-
-Frettler Settings - Support
-
-Frettler – Privacy
+First release on the Apple AppStore as 'Frettly'.
 
 Privacy
+Source: https://frettler.app/privacy.html
 
-frettler.app is a simple informational site. It does not use custom analytics or tracking.
+frettler.app is a simple informational site. It does not use custom analytics or
+tracking.
 
 Overview
 
-This page explains what data may be processed when you visit
-frettler.app, and what happens if you choose to contact us by email.
+This page explains what data may be processed when you visit frettler.app, and what
+happens if you choose to contact us by email.
 
-Last updated: 26th January 2026 Controller / contact: Data Controller —
-data.controller@frettler.app
+Last updated: 26th January 2026
+
+Controller / contact: Data Controller — data.controller@frettler.app
 
 Frettler (the app)
 
 Overview
 
-Frettler is designed to work without collecting personal information.
-Your fretboards/documents are stored locally on your Mac (and only sync
-if you choose to store them in a cloud location such as iCloud Drive via
-Finder/Files).
+Frettler is designed to work without collecting personal information. Your
+fretboards/documents are stored locally on your Mac (and only sync if you choose to
+store them in a cloud location such as iCloud Drive via Finder/Files).
 
 Data the app collects
-
--   No personal data is collected by the app.
-
--   The app does not include advertising, third-party analytics, or
-    tracking.
+- No personal data is collected by the app.
+- The app does not include advertising, third-party analytics, or tracking.
 
 In-App Purchases
 
-If you purchase Frettler Pro, the transaction is processed by Apple. We
-do not receive your payment details. Apple may associate purchases with
-your Apple ID according to Apple’s policies.
+If you purchase Frettler Pro, the transaction is processed by Apple. We do not
+receive your payment details. Apple may associate purchases with your Apple ID
+according to Apple’s policies.
 
 Support
 
-If you contact us for support, we will receive your email address and
-the contents of your message. We use that information only to respond
-and improve Frettler.
+If you contact us for support, we will receive your email address and the contents of
+your message. We use that information only to respond and improve Frettler.
 
 frettler.app (this site)
 
-We do not intentionally collect personal data through this website and
-we do not run our own analytics. However, like most websites, some
-technical data may be processed to deliver pages reliably and securely.
+We do not intentionally collect personal data through this website and we do not run
+our own analytics. However, like most websites, some technical data may be processed
+to deliver pages reliably and securely.
 
 Basic technical data
-
--   Your IP address (or a portion of it), browser type, device details,
-    and request metadata may appear in access logs.
-
--   This information is typically used for security, performance, and
-    troubleshooting (for example, protecting the site from abuse).
+- Your IP address (or a portion of it), browser type, device details, and request
+  metadata may appear in access logs.
+- This information is typically used for security, performance, and troubleshooting
+  (for example, protecting the site from abuse).
 
 Hosting and delivery providers
 
-frettler.app is hosted using GitHub Pages and delivered via Cloudflare
-(DNS/CDN). These providers may process technical data (including IP
-address and request information) when you access the site.
+frettler.app is hosted using GitHub Pages and delivered via Cloudflare (DNS/CDN).
+These providers may process technical data (including IP address and request
+information) when you access the site.
 
 Cookies
 
-frettler.app does not intentionally set non-essential cookies for
-advertising or analytics. However, GitHub and/or Cloudflare may set
-cookies or similar technologies that are strictly necessary for site
-delivery and security.
+frettler.app does not intentionally set non-essential cookies for advertising or
+analytics. However, GitHub and/or Cloudflare may set cookies or similar technologies
+that are strictly necessary for site delivery and security.
 
 Email contact
 
-If you email us with feedback, feature requests, or support questions,
-we will receive your email address and the contents of your message.
-
--   We use this information only to respond and to improve Frettler.
-
--   We do not sell your email address or message content.
+If you email us with feedback, feature requests, or support questions, we will
+receive your email address and the contents of your message.
+- We use this information only to respond and to improve Frettler.
+- We do not sell your email address or message content.
 
 Data retention
-
--   Emails are kept only as long as needed to respond and to maintain
-    reasonable support history.
-
--   Website technical logs are retained according to the policies of the
-    hosting/CDN providers (GitHub / Cloudflare).
+- Emails are kept only as long as needed to respond and to maintain reasonable
+  support history.
+- Website technical logs are retained according to the policies of the hosting/CDN
+  providers (GitHub / Cloudflare).
 
 Sharing
 
-We do not share personal data with third parties except where required
-to operate the site (GitHub Pages and Cloudflare), or where required by
-law.
+We do not share personal data with third parties except where required to operate the
+site (GitHub Pages and Cloudflare), or where required by law.
 
 Your rights
 
-Depending on your location (for example, under UK GDPR), you may have
-rights to request access to, correction of, or deletion of personal data
-we hold about you (such as support emails). To make a request, contact:
+Depending on your location (for example, under UK GDPR), you may have rights to
+request access to, correction of, or deletion of personal data we hold about you
+(such as support emails). To make a request, contact:
+
+data.controller@frettler.app
 
 Changes to this policy
 
-We may update this privacy notice from time to time. The “Last updated”
-date at the top of this page will reflect the most recent change.
-
-
-
-Frettler Tutorials
-Source: https://frettler.app/tutorials.html
-
-The Tutorials page accompanies the written User Guide with a video
-catalogue in learning order: Introduction to Frettler, then Chord organisers.
-The introduction presents Frettler's document-based workspace for scales,
-modes and chords; the chord organiser tutorial explores chord diagrams
-and voicings. Each entry includes a summary and a related written guide.
-YouTube video links are awaiting configuration on the page.
-The homepage links to the catalogue, and Tutorials follows User Guide
-in the website navigation.
+We may update this privacy notice from time to time. The “Last updated” date at the
+top of this page will reflect the most recent change.

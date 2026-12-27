@@ -602,10 +602,12 @@ ul:not(.list) li {
   margin: 1.5rem 0;
 }
 .release-gallery figure { margin: 0; }
+/* Set --image-width on an individual img (e.g. 650px or 80%).
+   Images stay centred and never exceed their gallery column's width. */
 .release-gallery img {
   display: block;
-  width: 100%;
-  max-width: 300px;
+  width: min(100%, var(--image-width, 300px));
+  max-width: 100%;
   height: auto;
   margin: 0 auto;
   border-radius: 0.75rem;
@@ -647,4 +649,21 @@ ul:not(.list) li {
   display: block;
   width: 100%;
   height: auto;
+}
+
+/* User guide pages with linked sections */
+.guide-article { line-height: 1.6; }
+.guide-article kbd { font: inherit; font-weight: 600; }
+.guide-article h1 { line-height: 1.15; }
+.guide-article h2 { margin: 0 0 .75rem; font-size: 1.45rem; font-weight: 600; color: inherit; }
+.guide-article h3, .guide-article caption { font-size: 1.08rem; font-weight: 600; margin: 1.25rem 0 .5rem; }
+.guide-article section { margin-top: 1.75rem; padding-top: 1.25rem; border-top: 1px solid #475569; }
+.guide-article nav { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: .4rem 1rem; margin-top: 1.25rem; }
+.guide-article a { color: #93c5fd; text-underline-offset: .18em; }
+.guide-article a:hover { color: white; }
+.guide-article ul, .guide-article ol { padding-left: 1.4rem; }
+.guide-article li { margin-bottom: .65rem; }
+.guide-article figure + p { margin-top: 1rem; }
+@media (max-width: 540px) {
+  .guide-article { padding: 1rem; }
 }

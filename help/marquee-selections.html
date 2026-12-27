@@ -30,94 +30,86 @@
         <a href="/tutorials.html">Tutorials</a>
     </nav>
 
-    <section class="card">
+    <article class="card guide-article">
       <h1>Fretboard marquee selection</h1>
+      <nav aria-label="On this page">
+        <a href="#introduction">Introduction</a>
+        <a href="#play-mode">Fretboard play mode (default)</a>
+        <a href="#marking-mode">Fretboard marking mode</a>
+      </nav>
 
-      <p>
-          Using the trackpad or mouse, you can click and drag over an area of the fretboard to define a marquee selection.
-          Depending on the fretboard's current mode (play versus marking), Frettler will do one of two things with the notes
-          which fall within the marquee area.
-      </p>
+      <section id="introduction">
+        <h2>Introduction</h2>
+        <p>Using the trackpad or mouse, you can click and drag over an area of the fretboard to define a
+          marquee selection. Depending on the fretboard's current mode (play versus marking), Frettler
+          will do one of two things with the notes which fall within the marquee area.</p>
+      </section>
 
-      <ul class="list">
-        <li>
-          <h2 style="margin-top: 0;">Fretboard play mode (default)</h2>
+      <section id="play-mode">
+        <h2>Fretboard play mode (default)</h2>
+        <p>Use the mouse or trackpad to create a marquee around a set of notes. On release of the
+          marquee selection, the notes will be played in order. That order is determined by how the
+          marquee selection was created - if from left to right, play will be from the lowest tuned
+          string ie the sixth string on a guitar to the highest tuned string, playing down each string
+          from lowest pitch to highest, and if right to left, in the exact reverse of that order.</p>
+        <p>Once a marquee for play has been used, the same note sequence can be replayed using the
+          replay button at the top right in the fretboard header bar. Right click the replay button to
+          put it into reverse play mode, after which each time replay is clicked the original selection
+          will be played in reverse. Alternatively, hold the <kbd>Option</kbd> key when clicking the replay button,
+          and only that replay will be reversed. If the right click option just mentioned had already
+          put replay into reverse, <kbd>Option-click</kbd> to play the sequence forwards once.</p>
+        <figure class="gallery-figure">
+          <img src="/images/fretboard-replay-control.png"
+            alt="Frettler fretboard panel showing the Replay button"
+            class="gallery-image size-s" loading="lazy" />
+          <figcaption class="meta">
+            Fretboard header bar showing the Replay button
+          </figcaption>
+        </figure>
+        <p>In the screenshots below showing marquee selections, the mouse pointer shows the end of the
+          selection.</p>
+        <figure class="gallery-figure">
+          <img src="/images/help-marquee-play-left.png"
+            alt="Frettler fretboard panel in play mode showing marquee selection with origin on the left"
+            class="gallery-image size-s" loading="lazy" />
+          <figcaption class="meta">
+            Fretboard play mode - marquee selection with left hand origin. Play order will be G,C,F,D,G.
+          </figcaption>
+        </figure>
+        <figure class="gallery-figure">
+          <img src="/images/help-marquee-play-right.png"
+            alt="Frettler fretboard panel in play mode showing marquee selection with origin on the right"
+            class="gallery-image size-s" loading="lazy" />
+          <figcaption class="meta">
+            Fretboard play mode - marquee selection with right hand origin. Play order will be G,D,F,C,G.
+          </figcaption>
+        </figure>
+      </section>
 
-          <p>
-          Use the mouse or trackpad to create a marquee around a set of notes. On release of the marquee selection, the notes will be played in order.
-          That order is determined by how the marquee selection was created - if from left to right, play will be from the lowest tuned string
-          ie the sixth string on a guitar to the highest tuned string, playing down each string from lowest pitch to highest, 
-          and if right to left, in the exact reverse of that order.
-          </p>
-
-          <p>
-          Once a marquee for play has been used, the same note sequence can be replayed using the replay button at the top right in the fretboard header bar.
-          Right click the replay button to put it into reverse play mode, after which each time replay is clicked the original selection will be played in reverse.
-          Alternatively, hold the Option key when clicking the replay button, and only that replay will be reversed. If the right click option just mentioned had
-          already put replay into reverse, the Option key click will reverse the reverse.
-          </p>
-
-          <figure class="gallery-figure">
-            <img src="/images/fretboard-replay-control.png"
-              alt="Frettler fretboard panel showing the Replay button"
-              class="gallery-image size-s" loading="lazy" />
-            <figcaption class="meta">
-              Fretboard header bar showing the Replay button
-            </figcaption>
-          </figure>
-          <br/>
-          
-          <p>
-          In the screenshots below showing marquee selections, the mouse pointer shows the end of the selection.
-          </p>
-
-          <figure class="gallery-figure">
-            <img src="/images/help-marquee-play-left.png"
-              alt="Frettler fretboard panel in play mode showing marquee selection with origin on the left"
-              class="gallery-image size-s" loading="lazy" />
-            <figcaption class="meta">
-              Fretboard play mode - marquee selection with left hand origin. Play order will be G,C,F,D,G.
-            </figcaption>
-          </figure>
-
-          <figure class="gallery-figure">
-            <img src="/images/help-marquee-play-right.png"
-              alt="Frettler fretboard panel in play mode showing marquee selection with origin on the right"
-              class="gallery-image size-s" loading="lazy" />
-            <figcaption class="meta">
-              Fretboard play mode - marquee selection with right hand origin. Play order will be G,D,F,C,G.
-            </figcaption>
-          </figure>
-        </li>
-
-        <li>
-          <h2 style="margin-top: 0;">Fretboard marking mode</h2>
-
-          <p>
-          When marking mode is enabled, an alternative to marking notes by clicking them individually is to use the mouse to perform a marquee action
-          around a set of notes. The direction of the marquee selection determines whether notes are marked (left to right) or unmarked (right to left).
-          </p>
-
-          <figure class="gallery-figure">
-            <img src="/images/help-marquee-marking-left.png"
-              alt="Frettler fretboard panel in marking mode showing marquee selection with origin on the left"
-              class="gallery-image size-s" loading="lazy" />
-            <figcaption class="meta">
-              Fretboard marking mode - marquee selection with left hand origin. Notes within the marquee will be marked.
-            </figcaption>
-          </figure>
-
-          <figure class="gallery-figure">
-            <img src="/images/help-marquee-marking-right.png"
-              alt="Frettler fretboard panel in marking mode showing marquee selection with origin on the right"
-              class="gallery-image size-s" loading="lazy" />
-            <figcaption class="meta">
-              Fretboard marking mode - marquee selection with right hand origin. Notes within the marquee will be unmarked.
-            </figcaption>
-          </figure>
-        </li>
-      </ul>
-    </section>
+      <section id="marking-mode">
+        <h2>Fretboard marking mode</h2>
+        <p>When marking mode is enabled, an alternative to marking notes by clicking them individually
+          is to use the mouse to perform a marquee action around a set of notes. The direction of the
+          marquee selection determines whether notes are marked (left to right) or unmarked (right to
+          left).</p>
+        <figure class="gallery-figure">
+          <img src="/images/help-marquee-marking-left.png"
+            alt="Frettler fretboard panel in marking mode showing marquee selection with origin on the left"
+            class="gallery-image size-s" loading="lazy" />
+          <figcaption class="meta">
+            Fretboard marking mode - marquee selection with left hand origin. Notes within the marquee will be marked.
+          </figcaption>
+        </figure>
+        <figure class="gallery-figure">
+          <img src="/images/help-marquee-marking-right.png"
+            alt="Frettler fretboard panel in marking mode showing marquee selection with origin on the right"
+            class="gallery-image size-s" loading="lazy" />
+          <figcaption class="meta">
+            Fretboard marking mode - marquee selection with right hand origin. Notes within the marquee will be unmarked.
+          </figcaption>
+        </figure>
+      </section>
+    </article>
 
     <!-- Shared lightbox overlay -->
     <div id="lightbox" class="lightbox" aria-hidden="true">
