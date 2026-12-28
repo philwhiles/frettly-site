@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="robots" content="noindex" />
+  <title>Chord organiser panels | Frettler Help</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description"
+    content="Learn how to use Frettler's chord organiser panels to build, edit and arrange chord collections, explore alternative voicings, add notes and move chords between documents." />
+  <link rel="stylesheet" href="../style.css" />
+    <link rel="canonical" href="https://frettler.app/help/chord-organiser-overview.html" />
+</head>
+
+<body>
+  <main>
+    <header>
+      <div class="logo">
+        <span class="logo-mark">F</span>
+        Frettler
+      </div>
+      <div class="pill">macOS · 14.0.0+</div>
+    </header>
+
+    <nav class="nav">
+      <a href="../index.html">Home</a>
+      <a href="../purchase-frettler.html">Purchase</a>
+        <a href="../changelog.html">Changelog</a>
+      <a href="../privacy.html">Privacy</a>
+      <a href="index.html" aria-current="page">User Guide</a>
+        <a href="../tutorials.html">Tutorials</a>
+    </nav>
+
+    <article class="card guide-article">
+      <h1>Chord organiser panels overview</h1>
+      <nav aria-label="On this page">
+        <a href="#introduction">Introduction</a>
+        <a href="#configuration">Organiser configuration</a>
+        <a href="#panel-controls">Organiser panel controls</a>
+        <a href="#navigation">Organiser navigation</a>
+        <a href="#chord-diagrams">Organiser chord diagrams</a>
+      </nav>
+
+      <section id="introduction">
+        <h2>Introduction</h2>
+        <p>Just as a Frettler document can contain many fretboard and tab jotter panels, it can also contain chord
+          organiser panels mixed with those panels. Whereas a fretboard panel is configured to
+          show a specific scale, mode or chord, and provides a configuration panel to change its nature,
+          chord organisers are generic containers for chords - they can contain whatever chords you
+          choose, up to a maximum of twelve.</p>
+        <p>Just as the other panels can be dragged within the same or another document, so too can chord
+          organiser panels. And just as a fretboard dragged or copy/pasted into another document, changes
+          to show the new documents instrument and/or tuning, so too do chord organisers.</p>
+      </section>
+
+      <section id="configuration">
+        <h2>Organiser configuration</h2>
+        <p>Chord organiser panels have an edit config button, like fretboard panels, but the only thing
+          that can be changed is the panels title.</p>
+        <p>Chord diagrams within an organiser also have an edit config button, which opens an edit sheet
+          within which the chords root note and pattern can be modified.</p>
+      </section>
+
+      <section id="panel-controls">
+        <h2>Organiser panel controls</h2>
+        <p>Chord organiser panels have two controls on their top right, similar to those in fretboard
+          panels:</p>
+        <figure class="gallery-figure">
+          <img src="../images/help-organiser-controls.png"
+            alt="Frettler chord organiser panel showing the Add Chord and notepad controls"
+            class="gallery-image size-vs" loading="lazy" />
+          <figcaption class="meta">
+            Chord organiser controls
+          </figcaption>
+        </figure>
+        <p>The first of those controls opens the 'Add chord' dialog, from where you choose the root note
+          and pattern type for the new chord:</p>
+        <figure class="gallery-figure">
+          <img src="../images/help-add-chord.png"
+            alt="Frettler Add Chord dialog for choosing a root note and chord pattern" class="gallery-image size-s"
+            loading="lazy" />
+          <figcaption class="meta">
+            Chord organiser add chord dialog
+          </figcaption>
+        </figure>
+        <p>Only twelve chords can be added per organiser panel - if more are needed, create another chord
+          organiser panel and place chords in that.</p>
+        <p>With Chord Organsisers, either the organiser itself or one of it's chord diagrams can have the
+          focus. Click the title of either to give it focus. Either can be deleted with the <kbd>Delete</kbd> key
+          (don't forget you have Undo), and chord diagrams can be dragged by their title to re-arrange
+          them within the organiser, or even be dragged into another organiser, in the current document or
+          another.</p>
+        <p>The second control is the notepad button, opening an editable area in which text can be added
+          for the panel. And like the fretboard panel notepad, it can then be hidden by clicking the
+          notepad button a second time.</p>
+      </section>
+
+      <section id="navigation">
+        <h2>Organiser navigation</h2>
+        <p>Clicking the title of a fretboard panel gives it the focus, and using <kbd>Up Arrow</kbd> or <kbd>Down Arrow</kbd>
+          moves that focus to adjacent panels. That focus can transfer to a chord organiser panel, or it
+          can be forced by clicking its title.</p>
+        <p>Once a chord organiser has the focus, pressing <kbd>Right Arrow</kbd> will move the focus to the
+          first chord diagram within it. Pressing <kbd>Left Arrow</kbd> instead would move the focus to the
+          last chord diagram. Use <kbd>Left Arrow</kbd> and <kbd>Right Arrow</kbd> to move between diagrams.</p>
+        <p>Chord diagrams may be moved to the left or right using <kbd>Option-Left Arrow</kbd> or <kbd>Option-Right Arrow</kbd>.</p>
+        <p>Clicking the diagram or pressing the <kbd>Space bar</kbd> plays a strummed preview of the focused chord.
+          The speed of the strum can be changed in the Chords tab in menu item “Frettler” → “Settings”.
+          The strum will default to play from the lowest pitched string to the highest, but can be
+          reversed by holding down the <kbd>Option</kbd> key as you click the chord diagram, or by pressing <kbd>Option-Space bar</kbd>.</p>
+      </section>
+
+      <section id="chord-diagrams">
+        <h2>Organiser chord diagrams</h2>
+        <p>When Frettler calculates the chord voicings shown in the diagrams within a chord organiser, it
+          looks at all the permutations of the chords notes across the entire fretboard and runs each
+          fingering through a complex scoring algorithm, trying to determine the merits of each ie would
+          it require too many fingers, is the fret span too large, would fingers be too contorted etc as
+          well as ranking the permutations by their musical correctness. It builds a list sorted by fret
+          and ranked by what it considers to be the playability of the voicing.</p>
+        <p>The diagrams will default to showing what Frettler considers to be the most appropriate voicing
+          at the top of the fretboard, and provides navigation controls within the chord diagram to enable
+          selection of alternative voicings.</p>
+        <p>By default it will filter out voicings containing inner muted strings, but if you want those to
+          be shown, there is an option to include them, within the Chords tab in menu item “Frettler” →
+          “Settings”.</p>
+        <p>Some voicings will naturally have a leading note other than the root. That leading note is
+          still a valid part of the chord, but as the chord strummed will not start with the root, it will
+          have a different audible characteristic. Those voicings are known as inversions and are
+          identified by a blue info symbol to their left, which when clicked will explain the inversion.
+          Note that the diagrams title changes to show the inversion also.</p>
+        <figure class="gallery-figure">
+          <img src="../images/chord-inversion.png"
+            alt="Frettler chord diagram showing inversion" class="gallery-image size-vvs"
+            loading="lazy" />
+          <figcaption class="meta">
+            Chord diagram showing inversion
+          </figcaption>
+        </figure>
+        <p>In the title bar of each chord diagram is a heart icon.</p>
+        <figure class="gallery-figure">
+          <img src="../images/chord-default.png"
+            alt="Frettler chord diagram in default state" class="gallery-image size-vvs"
+            loading="lazy" />
+          <figcaption class="meta">
+            Chord diagram in default state
+          </figcaption>
+        </figure>
+        <p>As Frettler can calculate so many variant voicings, and you may prefer one voicing over
+          another, you can choose to favourite a specific voicing, by clicking the heart icon. Clicking an
+          already favourited voicing will remove that favoured state. Frettler will remember your
+          favourite voicings for any instrument/tuning combo wherever it is used. Favourites set on a
+          guitar in standard tuning will be different to favourites on a guitar with drop D tuning,
+          because the voicings for the same chord will themselves be different, using the same instrument
+          and tuning combination. Each time a diagram is created for that chord, it will show your
+          favoured voicing immediately.</p>
+        <figure class="gallery-figure">
+          <img src="../images/chord-favourited.png"
+            alt="Frettler chord diagram showing favourited state" class="gallery-image size-vvs"
+            loading="lazy" />
+          <figcaption class="meta">
+            Chord diagram showing favourited state
+          </figcaption>
+        </figure>
+        <p>There are rare chords which to be musically faithful would require more frets to be fingered
+          than are possible, and for those chords it will fallback to selecting voicings which contain
+          what are considered to be the most important characteristics. i.e. it will sacrifice notes for
+          intervals which are considered to be less important than others. When it does this it will
+          display an orange warning '!' marker next to the diagram, and clicking that will show which
+          intervals have been sacrificed.</p>
+        <figure class="gallery-figure">
+          <img src="../images/chord-omitted.png"
+            alt="Frettler chord diagram showing omitted intervals" class="gallery-image size-vvs"
+            loading="lazy" />
+          <figcaption class="meta">
+            Chord diagram showing omitted intervals
+          </figcaption>
+        </figure>
+      </section>
+    </article>
+
+    <!-- Shared lightbox overlay -->
+    <div id="lightbox" class="lightbox" aria-hidden="true">
+      <div class="lightbox-inner">
+        <button class="lightbox-close" aria-label="Close">&times;</button>
+        <img id="lightbox-img" alt="" />
+        <p id="lightbox-caption"></p>
+      </div>
+    </div>
+
+
+    <footer>
+      &copy; <span id="year"></span> Efford Studio Limited. Frettler app and site content. All rights reserved.<br>
+      Registered in England and Wales • Company number 17037547<br>
+      Registered office: 128 City Road, London, United Kingdom, EC1V 2NX
+    </footer>
+    <script src="../lightbox.js"></script>
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </main>
+    <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "fde07d0eebe74c319cf50cc97c6c3ba8"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+
+</html>

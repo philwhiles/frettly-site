@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="robots" content="noindex" />
+  <title>Tab Jotter Panels in Frettler</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description"
+    content="Write and edit tablature in Frettler, loop a passage, add chords and symbols, and use the fretboard with a capo." />
+  <link rel="stylesheet" href="../style.css" />
+  <link rel="canonical" href="https://frettler.app/help/tab-jotter.html" />
+  <style>
+    .jotter .gallery-figure { display: block; max-width: 520px; }
+  </style>
+</head>
+
+<body>
+  <main>
+    <header>
+      <div class="logo">
+        <span class="logo-mark">F</span>
+        Frettler
+      </div>
+      <div class="pill">macOS · 14.0.0+</div>
+    </header>
+
+    <nav class="nav">
+      <a href="../index.html">Home</a>
+      <a href="../purchase-frettler.html">Purchase</a>
+      <a href="../changelog.html">Changelog</a>
+      <a href="../privacy.html">Privacy</a>
+      <a href="index.html" aria-current="page">User Guide</a>
+      <a href="../tutorials.html">Tutorials</a>
+    </nav>
+
+    <article class="card guide-article jotter">
+      <h1>Tab Jotter panels</h1>
+      <nav aria-label="On this page">
+        <a href="#introduction">Introduction</a>
+        <a href="#navigation">Navigating the editor</a>
+        <a href="#editing">Setting up a tab</a>
+        <a href="#playing">Playing tabs</a>
+        <a href="#symbols">Tab symbols</a>
+        <a href="#capo">Capo support</a>
+        <a href="#fretboard">Using the fretboard</a>
+        <a href="#shortcuts">Keyboard shortcuts</a>
+      </nav>
+
+      <section id="introduction">
+        <h2>Introduction</h2>
+        <p>Use a Tab Jotter to jot down a riff, keep a record of a particular fingering
+          or practise a passage a few columns at a time. You can enter fret numbers in
+          the editor or pick out the notes on the fretboard below it.</p>
+        <p>Choose your instrument and tuning in the document header, then click
+          <strong>Add Panel</strong> and choose <strong>Tab Jotter</strong>. Give the
+          jotter a name and set a capo if you use one. You can change the name and
+          capo position later using the sliders button beside the panel title.</p>
+        <p>The panel header shows the instrument and tuning the jotter was created with.
+          These stay with the tab, even if you change the document settings. For example,
+          if you write a riff in drop D and later switch the document to standard tuning,
+          the jotter still plays the sixth string as you wrote it.</p>
+        <p>Right-click the editor, fretboard or header controls and choose
+          <strong>Quick Help</strong> for a reminder of what you can do there.</p>
+      </section>
+
+      <section id="navigation">
+        <h2>Navigating the editor</h2>
+        <p>The tab runs from left to right in one continuous row. There’s a line for
+          each string, with string one at the top. The ruler shows column numbers
+          so you can find your place again in a long tab.</p>
+        <figure class="gallery-figure">
+          <img src="../images/tab-editor.png" alt="Tab Jotter grid with numbered columns and one line per string"
+            class="gallery-image size-s" loading="lazy" />
+          <figcaption class="meta">The Tab Jotter editor. Click to enlarge.</figcaption>
+        </figure>
+        <h3>Moving the cursor</h3>
+        <p>Click a cell, or select the expanded panel and press <kbd>Right Arrow</kbd> to enter
+          the first column. <kbd>Left Arrow</kbd> and <kbd>Right Arrow</kbd> move between columns. Keep moving
+          right to extend the tab. <kbd>Up Arrow</kbd> and <kbd>Down Arrow</kbd> move between strings and into
+          the annotation rows above and below them.</p>
+        <h3>Selecting a passage</h3>
+        <p>Drag across the columns, or click the first column and <kbd>Shift-click</kbd> the last.
+          Press <kbd>Shift-Left Arrow</kbd> or <kbd>Shift-Right Arrow</kbd> to adjust the selection. Press either
+          arrow on its own to go to that end of the selection.</p>
+        <p>To practise the next few notes, press <kbd>Option-Shift-Right Arrow</kbd>. The selection moves one column along without changing the tab.
+          <kbd>Option-Right Arrow</kbd> moves the music itself.</p>
+        <p>Press <kbd>Esc</kbd> to return to the column where you started the selection.
+          Use <kbd>Shift-Esc</kbd> to leave the editor and return to the panel.</p>
+      </section>
+
+      <section id="editing">
+        <h2>Setting up a tab with the editor</h2>
+        <h3>Entering notes</h3>
+        <p>Click a string cell and type the fret number. Use <kbd>0</kbd> for an
+          open string or <kbd>X</kbd> for a muted string. Press <kbd>Return</kbd> to accept
+          the entry or <kbd>Esc</kbd> to abandon the edit. To edit an existing value,
+          double-click the cell or press <kbd>Return</kbd>.</p>
+        <p>Put notes in successive columns to play them one after another. Put them
+          on different strings in the same column to hear them together. If you’ve
+          entered a fret on the wrong string, use <kbd>Option-Up Arrow</kbd> or <kbd>Option-Down Arrow</kbd> to move
+          the number to an empty cell on the adjacent string. The pitch may change.</p>
+        <h3>Annotations and notes</h3>
+        <p>Each column has room for up to three characters above the strings and three
+          below. Click either annotation cell and type a short reminder, a picking
+          direction or a symbol. You can use emoji too.</p>
+        <p>For longer notes or lyrics, open the panel’s <strong>Notepad</strong>.
+          You can add chords above the lyrics, hover over a chord to see its voicing
+          and click it to hear it.</p>
+        <h3>Inserting columns and chords</h3>
+        <p>Right-click in the grid and open <strong>Insert</strong>. Choose
+          <strong>Column before</strong> or <strong>Column after</strong> to make room.
+          To insert a chord, choose <strong>Chord before</strong> or <strong>Chord after</strong>,
+          then choose the root, chord family and chord type.</p>
+        <figure class="gallery-figure">
+          <img src="../images/tab-chord.png" alt="Tab Jotter grid showing an inserted chord and its voicing"
+            class="gallery-image size-vvs" loading="lazy" />
+          <figcaption class="meta">Tab Jotter grid showing an inserted chord and its voicing. Click to enlarge.</figcaption>
+        </figure>
+        <p>Frettler fills the new column with a playable voicing and adds a downstrum.
+          Hover over or click the diagram icon at the foot of the column to see the
+          fingering. You can change the strum under <a href="#symbols">Tab Symbols</a>.</p>
+        <h3>Reworking a passage</h3>
+        <ul>
+          <li><strong>Cut</strong> and <strong>Copy</strong> take whole columns.
+            Paste before or after the selection, or choose <strong>Paste over selection</strong>
+            to replace a range. To paste into another jotter, the instrument and tuning
+            must match and the frets must fit with its capo setting.</li>
+          <li><strong>Clear</strong> empties the selected columns, including their
+            annotations, symbols, chord labels and repeat marks. The space remains
+            available for you to rewrite the passage.</li>
+          <li><strong>Delete</strong> in the menu removes the columns and closes the gap.
+            The <kbd>Delete</kbd> key clears just the current cell when one column is
+            selected, but removes whole columns when you select a range.</li>
+        </ul>
+      </section>
+
+      <section id="playing">
+        <h2>Playing tabs</h2>
+        <p>Finish any cell edit with <kbd>Return</kbd> before you play. The two ways to start
+          playback differ in where they stop.</p>
+        <ul>
+          <li>The <kbd>Space bar</kbd> previews just the current column. Select several
+            columns and press the <kbd>Space bar</kbd> to play the passage from left to right, stopping
+            at the end of the selection.</li>
+          <li>Click <strong>Play</strong> in the jotter header or press
+            <kbd>Command-Return</kbd> (<kbd>Command-Enter</kbd> on a keypad) to play from
+            the cursor to the end of the tab, even if you’ve selected a range. With no column in focus, playback starts at the beginning.</li>
+        <figure class="gallery-figure">
+          <img src="../images/tab-play.png" alt="Tab play controls in the jotter's header bar"
+            class="gallery-image size-vs" loading="lazy" />
+          <figcaption class="meta">Tab play controls in the jotter's header bar. Click to enlarge.</figcaption>
+        </figure>
+        </ul>
+        <p>During playback, press the <kbd>Space bar</kbd> or <kbd>Command-Return</kbd>, or click the playback button,
+          to pause and resume. <kbd>Esc</kbd> stops playback and restores your starting position
+          and selection.</p>
+        <h3>Tempo and looping</h3>
+        <p>The jotter records fret positions and their order. Each column takes one
+          beat, including empty columns between notes. There are no separate note
+          lengths or time signatures. The <strong>BPM</strong> slider runs from 120 to
+          480 beats per minute in steps of 30.</p>
+        <p>To practise a tricky passage, select it, switch on the circular arrow beside
+          the BPM slider and press the <kbd>Space bar</kbd>. A short cue sounds before each new pass.
+          With <kbd>Command-Return</kbd> or Play, the loop runs from the starting column to the
+          end of the tab. Switch the circular arrow off to finish the current pass.</p>
+        <h3>Repeating a section a set number of times</h3>
+        <ol>
+          <li>Right-click the first column and choose <strong>Insert → Start repeat before</strong>.</li>
+          <li>Right-click the last column and choose <strong>Insert → End repeat after</strong>.</li>
+          <li>In the upper annotation cell of that last column, type <strong>x3</strong>
+            for three plays in total, then press <kbd>Return</kbd>.</li>
+
+        <figure class="gallery-figure">
+          <img src="../images/tab-repeat.png" alt="Tab editor showing a repeating section"
+            class="gallery-image size-vs" loading="lazy" />
+          <figcaption class="meta">Tab editor showing a repeating section. Click to enlarge.</figcaption>
+        </figure>
+        </ol>
+        <p>Include both marks in the passage you play. Without a count the section
+          plays once. You can nest one repeat inside another. A red mark has no partner.
+          Select either end of a pair to see both marks highlighted in green.
+          Right-click the corresponding column to remove a mark.</p>
+      </section>
+
+      <section id="symbols">
+        <h2>Tab symbols</h2>
+        <p>Right-click a fret cell and open <strong>Tab Symbols</strong>. The available
+          choices depend on the note and its neighbours. Strums affect playback.
+          The other symbols are playing reminders and don’t change the sound.</p>
+
+        <figure class="gallery-figure">
+          <img src="../images/tab-symbols.png" alt="Tab showing a selection of symbols"
+            class="gallery-image size-s" loading="lazy" />
+          <figcaption class="meta"> Tab showing a selection of symbols. Click to enlarge.</figcaption>
+        </figure>
+        <ul>
+          <li><strong>Strum</strong> applies to a whole column. Choose <strong>Down</strong>
+            or <strong>Up</strong> to hear the strings played in that order. Choose
+            the same direction again to remove the strum.</li>
+          <li><strong>Hammer on</strong> and <strong>Slide → Up</strong> link to a higher
+            fret in the next column on the same string. <strong>Pull off</strong>,
+            <strong>Slide → Down</strong> and <strong>Tap</strong> need a lower fret there.
+            A ghost note or harmonic can’t be the destination. If an edit breaks the
+            link, Frettler removes the symbol.</li>
+          <li><strong>Bends</strong> apply to one note. Choose Bend, Bend and release,
+            Pre-bend or Pre-bend and release, then Full, Half or Quarter.</li>
+          <li><strong>Ghost note</strong>, <strong>Harmonic</strong>, <strong>Vibrato</strong>
+            and <strong>Let ring</strong> can each be added to an individual note.</li>
+        </ul>
+        <p>Use <strong>Tab Symbols → Clear</strong> to remove symbols from a cell or
+          selected passage while keeping the fret numbers and annotations.</p>
+      </section>
+
+      <section id="capo">
+        <h2>Capo support</h2>
+        <p>Set the capo when you create the jotter or use the sliders button in its
+          header. The tab counts frets from the capo. With a capo at fret 2, an open
+          string is still written as 0 and a 3 means the fifth fret on the instrument.</p>
+        <p>Moving the capo keeps your fret numbers and chord shapes. The notes you
+          hear change accordingly. Chord names in the notepad are relative to the
+          capo too. Frettler checks that the tab still fits on the fretboard before
+          accepting a new capo position. Capos are unavailable on banjos.</p>
+        <p>With a capo fitted, use the note and house button in the header to switch
+          the fretboard display between two views.</p>
+        <ul>
+          <li><strong>Concert pitch</strong> is the default. Note names and colours
+            show what you hear. With the capo at fret 3 on a standard guitar, the
+            open second string sounds and displays D.</li>
+
+        <figure class="gallery-figure">
+          <img src="../images/tab-concert.png" alt="Tab showing capo placement in Concert pitch"
+            class="gallery-image size-s" loading="lazy" />
+          <figcaption class="meta">Tab showing capo placement in Concert pitch. Click to enlarge.</figcaption>
+        </figure>
+          <li><strong>Relative pitch</strong> treats the capo as the nut. The same
+            string displays B and still sounds D. The fretboard background changes
+            colour to remind you which view you’re using.</li>
+
+        <figure class="gallery-figure">
+          <img src="../images/tab-relative.png" alt="Tab showing capo placement in Relative pitch"
+            class="gallery-image size-s" loading="lazy" />
+          <figcaption class="meta">Tab showing capo placement in Relative pitch. Click to enlarge.</figcaption>
+        </figure>
+        </ul>
+      </section>
+
+      <section id="fretboard">
+        <h2>Using the fretboard</h2>
+        <p>The fretboard below the editor lets you try a note before adding it to
+          the tab. Click a string at any playable fret to hear it. To give the grid
+          more room, click <strong>Hide fretboard</strong> in the header. Click the
+          same button again to bring it back.</p>
+        <h3>Which notes are shown?</h3>
+        <p>By default, the fretboard shows the notes in the current column, or all
+          the positions used in the selected range. With no active selection it shows
+          no tab notes. During playback the cursor follows the music. If you selected a range,
+          its notes stay visible as the individual notes sound.</p>
+        <p>With the grid in focus, hover over a position on the fretboard to find the
+          matching cells in your selection. This is useful when a note occurs several
+          times in a passage.</p>
+
+        <figure class="gallery-figure">
+          <img src="../images/tab-highlight.png" alt="Tab showing highlighting of a fretboard selected note"
+            class="gallery-image size-l" loading="lazy" />
+          <figcaption class="meta">Tab showing highlighting of a fretboard selected note. Click to enlarge.</figcaption>
+        </figure>
+        <p>Click <strong>Show all notes</strong> to keep every position used in the
+          tab visible, even when the editor loses focus. While playback is stopped,
+          the selected positions are highlighted among them. Click the same button
+          to return to the selection view.</p>
+        <h3>Entering notes from the fretboard</h3>
+        <p>Select a column in the grid and finish any cell edit. <kbd>Command-click</kbd> a fretboard position to enter it in that column. <kbd>Command-click</kbd> it
+          again to remove it, or choose another fret on the same string to replace
+          it. To build a chord, <kbd>Command-click</kbd> positions on several strings before
+          moving to the next column.</p>
+      </section>
+
+      <section id="shortcuts">
+        <h2>Keyboard shortcuts</h2>
+        <p>See <a href="keyboard-mappings.html#tab-jotter">Tab Jotter shortcuts</a> for
+          navigation, editing and playback. When the panel itself has focus, use the
+          <a href="keyboard-mappings.html#panels">panel shortcuts</a>.</p>
+      </section>
+    </article>
+
+    <!-- Shared lightbox overlay -->
+    <div id="lightbox" class="lightbox" aria-hidden="true">
+      <div class="lightbox-inner">
+        <button class="lightbox-close" aria-label="Close">&times;</button>
+        <img id="lightbox-img" alt="" />
+        <p id="lightbox-caption"></p>
+      </div>
+    </div>
+
+    <footer>
+      &copy; <span id="year"></span> Efford Studio Limited. Frettler app and
+      site content. All rights reserved.<br />
+      Registered in England and Wales • Company number 17037547<br />
+      Registered office: 128 City Road, London, United Kingdom, EC1V 2NX
+    </footer>
+
+    <script src="../lightbox.js"></script>
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </main>
+    <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "fde07d0eebe74c319cf50cc97c6c3ba8"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+
+</html>
+

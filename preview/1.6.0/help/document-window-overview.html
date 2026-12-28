@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="robots" content="noindex" />
+  <title>Frettler – Document window overview</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description"
+    content="Learn how Frettler’s document windows work, including play modes, panel focus and navigation, arranging fretboards and chord organisers, and adding new panels." />
+  <link rel="stylesheet" href="../style.css" />
+    <link rel="canonical" href="https://frettler.app/help/document-window-overview.html" />
+</head>
+
+<body>
+  <main>
+    <header>
+      <div class="logo">
+        <span class="logo-mark">F</span>
+        Frettler
+      </div>
+      <div class="pill">macOS · 14.0.0+</div>
+    </header>
+
+    <nav class="nav">
+      <a href="../index.html">Home</a>
+      <a href="../purchase-frettler.html">Purchase</a>
+        <a href="../changelog.html">Changelog</a>
+      <a href="../privacy.html">Privacy</a>
+      <a href="index.html" aria-current="page">User Guide</a>
+        <a href="../tutorials.html">Tutorials</a>
+    </nav>
+
+    <article class="card guide-article">
+      <h1>Document window overview</h1>
+      <nav aria-label="On this page">
+        <a href="#introduction">Introduction</a>
+        <a href="#document-level-controls">Document-level controls</a>
+        <a href="#document-settings">Document settings</a>
+        <a href="#print-document">Print document</a>
+        <a href="#document-zoom">Document zoom</a>
+        <a href="#editing-undo-and-redo">Editing undo and redo</a>
+        <a href="#play-mode">Play mode</a>
+        <a href="#delete-favourites">Delete favourites</a>
+        <a href="#add-panel">Add panel</a>
+        <a href="#help">Help</a>
+        <a href="#application-settings">Application settings</a>
+      </nav>
+
+      <section id="introduction">
+        <h2>Introduction</h2>
+        <p>
+          Frettler is built around the macOS document model — similar to Pages. Rather than showing a single fretboard that
+          resets each time the app is opened,
+          Frettler lets you create documents and collect your chosen fretboards inside them.
+        </p>
+
+        <p>
+          These document files become your notebooks for learning, projects, and discovery: collect the blues scales you
+          want to learn,
+          the minor chords you want to practise, and so on. Because Frettler uses documents, they can be moved, duplicated,
+          shared, and even reverted using Time Machine.
+        </p>
+
+        <p>
+          If you create two documents — one for guitar and the other for bass — you can switch between them and Frettler
+          will play notes using each document’s configured instrument.
+          Don’t forget to explore the macOS menu bar’s <em>File</em> menu.
+        </p>
+
+
+      </section>
+
+      <section id="document-level-controls">
+        <h2>Document-level controls</h2>
+        <p>
+          The controls in the top of a document window affect Frettler’s overall behaviour and display throughout
+          the current document,
+          while fretboard controls are shown per fretboard.
+        </p>
+
+        <figure class="gallery-figure">
+          <img src="../images/help-document-controls.png"
+              alt="Frettler document toolbar showing setings, print, zoom, undo, play mode, delete favourites, add panel, settings and help controls"
+            class="gallery-image size-l" loading="lazy" />
+          <figcaption class="meta">
+            Frettler document-level controls
+          </figcaption>
+        </figure>
+        <p>
+          From left to right, the highlighted controls are described below.
+        </p>
+      </section>
+
+      <section id="document-settings">
+        <h2>Document settings</h2>
+        <p>Change the document’s instrument, tuning and handedness here. Fretboards and chord
+          organisers follow the document settings. Each Tab Jotter keeps the instrument and
+          tuning it had when you created it.</p>
+      </section>
+
+      <section id="print-document">
+        <h2>Print document</h2>
+        <p>Print either the entire document or individual fretboards, fretboard marking groups or chord organisers.
+        The current view mode (notes or intervals will be echoed by the print screen).</p>
+      </section>
+
+      <section id="document-zoom">
+        <h2>Document zoom</h2>
+        <p>Use the zoom menu in the document header, or press <kbd>Command-Plus Sign (+)</kbd> to zoom in and <kbd>Command-Minus Sign (-)</kbd> to zoom out.</p>
+      </section>
+
+      <section id="editing-undo-and-redo">
+        <h2>Editing undo and redo</h2>
+        <p>All documents edits can be undone and redone, which is why there are so few 'Are you sure?' questions in Frettler, because all edits are easily undone.</p>
+      </section>
+
+      <section id="play-mode">
+        <h2>Play mode</h2>
+        <p>
+          Frettler has three different ways of playing notes you click within fretboards:
+        </p>
+
+        <ul>
+          <li>
+            <strong>Sustained play</strong> — each clicked note plays for a few seconds before fading. Multiple notes
+            can be played in quick succession
+            to get a feel for how they sound together, helping you hear the relationship between intervals.
+          </li>
+          <li>
+            <strong>Single play</strong> — click and hold to hear a note; on release, the note stops. This mode lets
+            you train your ear to a single note
+            or interval without other notes ringing.
+          </li>
+          <li>
+            <strong>Pattern play</strong> — click the root note of a pattern and Frettler plays the notes in that
+            fretboard’s pattern along the string.
+            For a scale, you will hear seven notes (assuming you have not hidden any — see the fretboard help for
+            hiding notes).
+            For a chord, Frettler plays the chord tones in sequence (again, assuming none are hidden), then finishes
+            with a strum of all notes.
+            So assuming the chord is Emaj and you click the E on the nut of string 6, the sequence you hear will start
+            with that E, followed by the G# on fret
+            4 and B on fret 7, of the same string, followed by a strum of those three together.
+            <br />
+            The strum is not intended to represent a specific chord voicing/fingering, as no fingering is determined.
+            To hear actual voicings strummed, see chord organisers.
+          </li>
+        </ul>
+      </section>
+
+      <section id="delete-favourites">
+        <h2>Delete favourites</h2>
+        <p>
+        Chord diagrams in Chord Organiser panels present multiple voicings per chord. Those voicings may be favourited, meaning next time a chord diagram is created for that chord (for the same instrument/tuning combo, that will be the voicing initially shown. The Delete Favourites button allows you to delete all favourites for the current document's instrument/tuning combo.
+        </p>
+        <p>
+        The deletion of favourites is an application wide deletion and cannot be undone as it is not deleting favourites from the document, but from the application, which is out of the undo scope. Because of this you are first shown the chords having favourites, and have the option to cancel the deletion.
+        </p>
+      </section>
+
+      <section id="add-panel">
+        <h2>Add panel</h2>
+        <p>
+          Click <strong>Add Panel</strong> to add a fretboard, chord organiser or
+          <a href="tab-jotter.html">Tab Jotter</a>. The new panel appears immediately after
+          the selected panel. If no panel is selected, it goes at the end of the document.
+        </p>
+        <p>
+          Give a chord organiser a title. For a Tab Jotter, enter a title and choose a capo
+          position if you use one. For a fretboard, choose a scale, mode or chord, then
+          select a root note and pattern. Frettler uses these choices to name the fretboard
+          automatically. You can’t edit its title.
+        </p>
+
+        <figure class="gallery-figure">
+          <img src="../images/help-add-fretboard.png"
+            alt="Frettler Add Fretboard dialog for choosing content type, root note and pattern"
+            class="gallery-image size-s" loading="lazy" />
+          <figcaption class="meta">
+            Add fretboard dialog
+          </figcaption>
+        </figure>
+      </section>
+
+      <section id="help">
+        <h2>Help</h2>
+        <p>
+          The Help button opens Frettler’s lightweight in-app help. The macOS menu bar “Help” → “Frettler Help”
+          opens the content you are reading right now in your browser.
+        </p>
+      </section>
+
+      <section id="application-settings">
+        <h2>Application settings</h2>
+        <p>
+        Choose Frettler → Settings or press <kbd>Command-Comma (,)</kbd>.
+        </p>
+      </section>
+    </article>
+
+    <!-- Shared lightbox overlay -->
+    <div id="lightbox" class="lightbox" aria-hidden="true">
+      <div class="lightbox-inner">
+        <button class="lightbox-close" aria-label="Close">&times;</button>
+        <img id="lightbox-img" alt="" />
+        <p id="lightbox-caption"></p>
+      </div>
+    </div>
+
+
+    <footer>
+      &copy; <span id="year"></span> Efford Studio Limited. Frettler app and site content. All rights reserved.<br>
+      Registered in England and Wales • Company number 17037547<br>
+      Registered office: 128 City Road, London, United Kingdom, EC1V 2NX
+    </footer>
+    <script src="../lightbox.js"></script>
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </main>
+    <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "fde07d0eebe74c319cf50cc97c6c3ba8"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+
+</html>
+
